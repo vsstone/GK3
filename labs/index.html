@@ -1,156 +1,192 @@
-
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102a43">
-<meta name="description" content="Try GK3 Intelligence Agent free, discover upcoming tools and connect with independent developers.">
+<meta name="description" content="Explore GK3 Intelligence Agent and GrowIQ, test free business intelligence tools, and discover upcoming agents from GK3 Labs.">
 <meta property="og:title" content="GK3 Labs — AI Agent Marketplace">
-<meta property="og:description" content="Try GK3 Intelligence Agent free, discover upcoming tools and connect with independent developers.">
+<meta property="og:description" content="Explore GK3 Intelligence Agent and GrowIQ, test free business intelligence tools, and discover upcoming agents from GK3 Labs.">
 <link rel="canonical" href="https://g-k-3.com/labs/">
 <title>GK3 Labs — AI Agent Marketplace</title>
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/favicon.png" type="image/png">
+<style>
+/* Scoped marketplace layout: shared site styles and scripts remain unchanged. */
+.labs-hero{padding:58px 0 62px}
+.labs-hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.labs-preview{border:1px solid #ffffff27;background:#ffffff0c;border-radius:12px;padding:20px;box-shadow:0 24px 48px #00122024}
+.preview-header{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#fff;padding:0 2px 15px;font-size:15px}
+.preview-header span{font-size:12px;color:#f2d48c}
+.preview-tool{display:grid;grid-template-columns:48px minmax(0,1fr) 22px;align-items:center;gap:14px;background:#fff;color:var(--ink);padding:15px;border-radius:8px;margin:0 0 10px;border:1px solid #fff;transition:transform .18s,border-color .18s}
+.preview-tool:hover{transform:translateY(-2px);border-color:var(--gold);text-decoration:none}
+.preview-tool:focus-visible,.live-agent .launch:focus-visible{outline:3px solid var(--goldlight);outline-offset:3px}
+.preview-tool .symbol{margin:0;color:#916a21}
+.preview-tool small,.agent-id{display:block;font-size:10px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.preview-tool h3{margin:2px 0;font-size:21px;line-height:1.2;letter-spacing:-.025em;color:var(--navy)}
+.preview-tool div>span{font-size:13px;color:var(--muted)}
+.preview-arrow{font-size:23px;color:#916a21;text-align:right}
+.preview-foot{font-size:12px;color:#c5d4df;line-height:1.6;padding:5px 2px 0}
+.available-section{background:#faf9f5;padding:54px 0 64px}
+.available-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.live-agent{position:relative;padding:29px;border-top:3px solid var(--navy);min-height:410px}
+.live-agent.grow-card{border-top-color:var(--gold)}
+.agent-head{display:flex;justify-content:space-between;align-items:flex-start;width:100%;gap:10px}
+.agent-head .symbol{margin:15px 0 0}
+.agent-status{background:#eaf3ee;color:#28684d;border:1px solid #d8e9dd;padding:6px 9px;border-radius:4px;font-size:11px;font-weight:700;white-space:nowrap}
+.live-agent h3{font-size:clamp(28px,3vw,37px);margin:16px 0 4px;line-height:1.12;color:var(--navy)}
+.iq{color:#916a21}
+.live-agent .agent-category{margin:0 0 15px;color:#886524;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.live-agent>p:not(.agent-category){min-height:68px}
+.agent-features{margin:1px 0 24px;padding:0;list-style:none;width:100%;border-top:1px solid var(--line)}
+.agent-features li{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4;font-size:14px}
+.agent-features li span{color:#287354;font-weight:750;flex-shrink:0}
+.live-agent .launch{width:100%;justify-content:space-between;margin-top:auto}
+.privacy-note{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.65;max-width:1050px}
+.privacy-note strong{color:var(--navy)}
+@media(max-width:900px){.labs-hero-inner{grid-template-columns:1fr;gap:26px}.labs-hero{padding:42px 0}.labs-preview{max-width:670px}.available-section{padding:46px 0}.live-agent{padding:21px}.agent-status{white-space:normal;text-align:center;flex-shrink:0;max-width:100px}}
+@media(max-width:640px){.available-grid{grid-template-columns:1fr}.live-agent{min-height:0}.live-agent>p:not(.agent-category){min-height:0}.preview-header{font-size:14px}.labs-preview{padding:12px}.preview-tool{padding:12px;gap:10px}.agent-id{letter-spacing:.06em;line-height:1.55}.preview-tool h3{font-size:18px}.preview-tool div>span{font-size:12px}}
+</style>
 </head>
-
 <body>
-
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="navhead">
 <div class="wrap navinner">
-
 <a class="brand" href="../" aria-label="GK3 home">
 <img src="../assets/gk3-logo.webp" alt="GK3 Marketing &amp; Intelligence">
 </a>
-
 <nav class="navlinks" aria-label="Main navigation">
-<a href="../">Home</a>
-<a href="../local/">Local</a>
-<a href="../intelligence/">Intelligence</a>
-<a href="../labs/" aria-current="page">Labs</a>
-<a href="../partners/">Partners</a>
-<button class="btn navy" type="button" data-contact>Get started</button>
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
 </nav>
-
 <button id="menubtn" class="menubtn" aria-label="Open navigation" aria-controls="mobilemenu" aria-expanded="false">☰</button>
-
 </div>
-
 <nav id="mobilemenu" class="mobilemenu" aria-label="Mobile navigation">
-<a href="../">Home</a>
-<a href="../local/">Local</a>
-<a href="../intelligence/">Intelligence</a>
-<a href="../labs/" aria-current="page">Labs</a>
-<a href="../partners/">Partners</a>
-<button class="btn navy" type="button" data-contact>Get started</button>
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
 </nav>
 </header>
-
 <main id="main">
-
-<section class="subhero">
-<div class="wrap split">
-
-<div>
-
-<div class="eyebrow light">GK3 Labs · Agent marketplace</div>
-
-<h1>Practical AI.<br>
+<section class="subhero labs-hero">
+  <div class="wrap labs-hero-inner">
+    <div>
+      <div class="eyebrow light">GK3 Labs · Agent marketplace</div>
+      <h1>Practical AI.<br>
 <em>Real business value.</em>
 </h1>
-
-<p>Discover, test and adopt practical tools for growth and intelligence. Start with our first free CRM intelligence tool, developed by GK3 Labs.</p>
-
-<div class="actions">
-<a class="btn gold" href="../intelligence-agent.html">Launch free Intelligence Agent →</a>
-<a class="btn outline" href="../partners/#developers">Build with GK3</a>
+      <p>Discover intelligent tools that help businesses understand their customers, identify growth opportunities and make better decisions.</p>
+      <div class="actions">
+        <a class="btn gold" href="#available">Explore free tools →</a>
+        <a class="btn outline" href="../partners/#developers">Build with GK3</a>
+      </div>
+    </div>
+    <div class="labs-preview">
+      <div class="preview-header">
+<strong>Available tools</strong>
+<span>Free to explore</span>
 </div>
-
+      <a class="preview-tool" href="../intelligence-agent.html">
+        <div class="symbol" aria-hidden="true">◎</div>
+        <div>
+<small>AGENT 001</small>
+<h3>Intelligence Agent</h3>
+<span>Understand your customers.</span>
 </div>
-
-<article class="sample" id="featured-agent" aria-labelledby="featured-title">
-
-<div class="sample-head">
-
-<div>
-<small>AGENT 001 · DEVELOPED BY GK3 LABS</small>
-<h3 id="featured-title">Intelligence Agent</h3>
-<small>CRM Intelligence · V0.1</small>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="preview-tool" href="growiq.html">
+        <div class="symbol" aria-hidden="true">↗</div>
+        <div>
+<small>AGENT 002</small>
+<h3>GrowIQ</h3>
+<span>Know where to grow.</span>
 </div>
-
-<span class="status">Free beta</span>
-
-</div>
-
-<div class="portal-row">
-<div>Customer intelligence<br>
-<small>Understand activity, spending and repeat purchases</small>
-</div>
-<span class="symbol" aria-hidden="true">◎</span>
-</div>
-
-<div class="portal-row">
-<div>Reactivation opportunities<br>
-<small>Identify dormant customer segments</small>
-</div>
-<span class="symbol" aria-hidden="true">↗</span>
-</div>
-
-<div class="portal-row">
-<div>Actionable report<br>
-<small>Generate insights from an authorized CRM export</small>
-</div>
-<span class="symbol" aria-hidden="true">✓</span>
-</div>
-
-<div class="recommend" style="margin-top:18px">
-Start with simulated data. The rule-based beta runs locally in your browser, with no customer-data upload, no account and no paid API.
-</div>
-
-<a class="btn navy" style="margin-top:18px;width:100%" href="../intelligence-agent.html">
-Launch free beta →
-</a>
-
-<p style="margin:10px 0 0;font-size:12px;color:var(--muted);line-height:1.5">
-Use only authorized, preferably de-identified customer-level exports. No live CRM integration or autonomous AI actions yet.
-</p>
-
-</article>
-
-</div>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
+      <div class="preview-foot">Start with sample data or an authorized business export. No account required for these two prototypes.</div>
+    </div>
+  </div>
 </section>
-
+<section class="section available-section" id="available">
+  <div class="wrap">
+    <div class="sectionhead">
+      <h2>Available now.</h2>
+      <p class="lead">Explore our first two working intelligence tools. Free to test, with no paid API or software connection required.</p>
+    </div>
+    <div class="available-grid">
+      <article class="card live-agent" id="agent-001">
+        <div class="agent-head">
+          <div>
+<div class="agent-id">Agent 001 · Developed by GK3 Labs</div>
+<div class="symbol" aria-hidden="true">◎</div>
+</div>
+          <span class="agent-status">Free beta · V0.1</span>
+        </div>
+        <h3>Intelligence Agent</h3>
+        <p class="agent-category">Customer &amp; CRM intelligence</p>
+        <p>Turn a customer list into a clearer picture of customer activity, repeat business and potential reactivation opportunities.</p>
+        <ul class="agent-features">
+          <li>
+<span aria-hidden="true">✓</span> Customer activity and spending patterns</li>
+          <li>
+<span aria-hidden="true">✓</span> Dormant and repeat customer segments</li>
+          <li>
+<span aria-hidden="true">✓</span> CRM insights from authorized CSV exports</li>
+        </ul>
+        <a class="btn navy launch" href="../intelligence-agent.html">Launch Intelligence Agent <span aria-hidden="true">→</span>
+</a>
+      </article>
+      <article class="card live-agent grow-card" id="agent-002">
+        <div class="agent-head">
+          <div>
+<div class="agent-id">Agent 002 · Developed by GK3 Labs</div>
+<div class="symbol grow-symbol" aria-hidden="true">↗</div>
+</div>
+          <span class="agent-status">Free alpha · V1</span>
+        </div>
+        <h3>Grow<span class="iq">IQ</span>
+</h3>
+        <p class="agent-category">Business growth intelligence</p>
+        <p>
+<strong>Know where to grow.</strong> Analyze service territories, customer history and job economics to identify promising areas for measured growth.</p>
+        <ul class="agent-features">
+          <li>
+<span aria-hidden="true">✓</span> Territory rankings &amp; ZIP-level insights</li>
+          <li>
+<span aria-hidden="true">✓</span> Revenue, contribution &amp; quote performance</li>
+          <li>
+<span aria-hidden="true">✓</span> Prioritized growth plans &amp; campaign economics</li>
+        </ul>
+        <a class="btn gold launch" href="growiq.html">Launch GrowIQ <span aria-hidden="true">→</span>
+</a>
+      </article>
+    </div>
+    <div class="privacy-note">
+<strong>Your business data stays in your browser.</strong> These two experimental, rule-based tools process uploaded CSVs locally. Use only authorized, preferably de-identified records. They do not connect to your CRM automatically or take autonomous actions. GrowIQ's recommendations are decision support, not forecasts.</div>
+  </div>
+</section>
 <section class="section cream" id="catalog">
 <div class="wrap">
-
 <div class="sectionhead">
 <h2>Explore upcoming agent concepts.</h2>
-<p class="lead">Beyond our live Intelligence Agent beta, these are priority concepts for future validation. Tell us which ones would solve a real problem for your business.</p>
+<p class="lead">Our future tool concepts focus on measurable business outcomes. Tell us which ones would solve a real problem for your business.</p>
 </div>
-
 <div class="filterbar" role="group" aria-label="Filter agent concepts">
-
 <button class="filter" aria-pressed="true" data-filter="all">All tools</button>
 <button class="filter" aria-pressed="false" data-filter="growth">Growth</button>
 <button class="filter" aria-pressed="false" data-filter="intelligence">Intelligence</button>
 <button class="filter" aria-pressed="false" data-filter="operations">Operations</button>
-
 </div>
-
-<p class="sr-only" id="filter-status" aria-live="polite">6 agent concepts shown.</p>
-
+<p class="sr-only" id="filter-status" aria-live="polite">5 agent concepts shown.</p>
 <div class="grid three">
-
-<article class="card agent-card" data-category="intelligence">
-<span class="card-tag">Concept · early access</span>
-<span class="symbol" aria-hidden="true">◎</span>
-<h3>Growth intelligence</h3>
-<p>Weekly business visibility, competitive signals and prioritized recommendations.</p>
-<button class="btn ghost" data-agent type="button">View concept</button>
-</article>
-
 <article class="card agent-card" data-category="growth">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">↗</span>
@@ -158,7 +194,6 @@ Use only authorized, preferably de-identified customer-level exports. No live CR
 <p>Capture incoming inquiries, answer approved questions and route to a human when needed.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
-
 <article class="card agent-card" data-category="growth">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">✓</span>
@@ -166,7 +201,6 @@ Use only authorized, preferably de-identified customer-level exports. No live CR
 <p>Help businesses follow up on outstanding estimates with approved messaging.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
-
 <article class="card agent-card" data-category="intelligence">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">◇</span>
@@ -174,7 +208,6 @@ Use only authorized, preferably de-identified customer-level exports. No live CR
 <p>Monitor authorized public business signals and identify relevant opportunities.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
-
 <article class="card agent-card" data-category="operations">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">✦</span>
@@ -182,7 +215,6 @@ Use only authorized, preferably de-identified customer-level exports. No live CR
 <p>Reduce repetitive administrative tasks with scoped, human-supervised automation.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
-
 <article class="card agent-card" data-category="growth">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">♡</span>
@@ -190,139 +222,96 @@ Use only authorized, preferably de-identified customer-level exports. No live CR
 <p>Identify opportunities for repeat business and permission-based follow-up.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
-
 </div>
-
-<div class="notice">
-Agent 001 is available as a free beta today. Other tools will offer a defined test before a paid subscription when vetted and available. Availability, trial scope and terms depend on the developer and pilot.
-</div>
-
+<div class="notice">Agents 001 and 002 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
 </div>
 </section>
-
-<section class="section">
+<section class="section " >
 <div class="wrap">
-
 <div class="sectionhead">
 <h2>Try before you commit.</h2>
 <p class="lead">A simple process for matching businesses to useful technology.</p>
 </div>
-
-<div class="grid three">
-
+<div class="grid three ">
 <article class="card">
 <span class="symbol" aria-hidden="true">◎</span>
 <h3>Discover</h3>
 <p>Tell us what outcome you need, and we’ll evaluate relevant products.</p>
 </article>
-
 <article class="card">
 <span class="symbol" aria-hidden="true">◇</span>
 <h3>Test</h3>
 <p>When a suitable tool is available, agree to a limited trial and clear success criteria.</p>
 </article>
-
 <article class="card">
 <span class="symbol" aria-hidden="true">✓</span>
 <h3>Subscribe</h3>
 <p>If the product delivers measurable value, choose whether to subscribe.</p>
 </article>
-
 </div>
 </div>
 </section>
-
 <section class="cta">
 <div class="wrap ctagrid">
-
 <div>
 <h2>Build something useful?</h2>
 <p>GK3 welcomes independent developers with working agents that solve measurable small-business problems.</p>
 </div>
-
-<a class="btn navy" href="../partners/#developers">Explore developer partnerships</a>
-
+<a class="btn navy" href="../partners/#developers" >Explore developer partnerships</a>
 </div>
 </section>
-
 </main>
-
 <footer class="footer">
 <div class="wrap">
 <div class="footergrid">
-
 <div>
-
-<a href="../" class="wordmark" aria-label="GK3 home">GK<b>3</b></a>
-
+<a href="../" class="wordmark" aria-label="GK3 home">GK<b>3</b>
+</a>
 <p>
 <strong>MARKETING &amp; INTELLIGENCE</strong>
-<br>Growth through partnership. Intelligence through connection.
-</p>
-
+<br>Growth through partnership. Intelligence through connection.</p>
 <p>Charleston, South Carolina</p>
-
 </div>
-
 <div>
 <h3>Explore</h3>
 <a href="../local/">GK3 Local</a>
 <a href="../intelligence/">GK3 Intelligence</a>
 <a href="../labs/">GK3 Labs</a>
 <a href="../intelligence-agent.html">Intelligence Agent</a>
+<a href="growiq.html">GrowIQ</a>
 </div>
-
 <div>
 <h3>Connect</h3>
 <a href="../partners/">GK3 Partners</a>
 <a href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3</a>
 <a href="../local/#rewards">Local rewards</a>
 </div>
-
 </div>
-
-<div class="copyright">
-© <span class="year">2026</span> Gold Key Partners LLC. All rights reserved.
-</div>
-
+<div class="copyright">© <span class="year">2026</span> Gold Key Partners LLC. All rights reserved.</div>
 </div>
 </footer>
-
 <dialog id="contact-dialog" aria-labelledby="contact-title">
-
 <button class="close" data-close aria-label="Close" type="button">×</button>
-
 <h2 id="contact-title">What would you like to explore?</h2>
 <p>Choose a path to discover the right opportunity for you.</p>
-
 <div class="chooser">
 <a href="../local/">Local marketing &amp; sponsorship</a>
 <a href="../intelligence/">Business intelligence</a>
 <a href="../labs/">AI agents &amp; technology</a>
 <a href="../partners/">Partner opportunities</a>
 </div>
-
-<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3 directly</a>
-
+<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Contact GK3 directly</a>
 </dialog>
-
 <dialog id="agent-dialog" aria-labelledby="agent-title">
-
 <button class="close" data-close type="button" aria-label="Close">×</button>
-
 <span class="card-tag">Agent concept</span>
-
 <h2 id="agent-title">Agent concept</h2>
-
-<p class="agent-desc"></p>
-
+<p class="agent-desc">
+</p>
 <p>Early access interest only: this tool is not currently available for live trial or purchase through GK3. A qualified pilot would establish scope, permissions, cost and success criteria.</p>
-
-<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Request early access</a>
-
+<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Request early access</a>
 </dialog>
-
-<script src="../assets/app.js" defer></script>
-
+<script src="../assets/app.js" defer>
+</script>
 </body>
 </html>
