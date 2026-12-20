@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102a43">
-<meta name="description" content="Explore GK3 Intelligence Agent and GrowIQ, test free business intelligence tools, and discover upcoming agents from GK3 Labs.">
+<meta name="description" content="Explore Intelligence Agent, GrowIQ and DataReady — free tools for customer intelligence, geographic growth and CRM preparation from GK3 Labs.">
 <meta property="og:title" content="GK3 Labs — AI Agent Marketplace">
-<meta property="og:description" content="Explore GK3 Intelligence Agent and GrowIQ, test free business intelligence tools, and discover upcoming agents from GK3 Labs.">
+<meta property="og:description" content="Explore Intelligence Agent, GrowIQ and DataReady — free tools for customer intelligence, geographic growth and CRM preparation from GK3 Labs.">
 <link rel="canonical" href="https://g-k-3.com/labs/">
 <title>GK3 Labs — AI Agent Marketplace</title>
 <link rel="stylesheet" href="../assets/style.css">
@@ -28,12 +28,13 @@
 .preview-arrow{font-size:23px;color:#916a21;text-align:right}
 .preview-foot{font-size:12px;color:#c5d4df;line-height:1.6;padding:5px 2px 0}
 .available-section{background:#faf9f5;padding:54px 0 64px}
-.available-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.available-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .live-agent{position:relative;padding:29px;border-top:3px solid var(--navy);min-height:410px}
 .live-agent.grow-card{border-top-color:var(--gold)}
+.live-agent.dataready-card{border-top-color:#37765a}
 .agent-head{display:flex;justify-content:space-between;align-items:flex-start;width:100%;gap:10px}
 .agent-head .symbol{margin:15px 0 0}
-.agent-status{background:#eaf3ee;color:#28684d;border:1px solid #d8e9dd;padding:6px 9px;border-radius:4px;font-size:11px;font-weight:700;white-space:nowrap}
+.agent-status{flex-shrink:0;background:#eaf3ee;color:#28684d;border:1px solid #d8e9dd;padding:6px 9px;border-radius:4px;font-size:11px;font-weight:700;white-space:normal;max-width:105px;text-align:center}
 .live-agent h3{font-size:clamp(28px,3vw,37px);margin:16px 0 4px;line-height:1.12;color:var(--navy)}
 .iq{color:#916a21}
 .live-agent .agent-category{margin:0 0 15px;color:#886524;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
@@ -44,8 +45,9 @@
 .live-agent .launch{width:100%;justify-content:space-between;margin-top:auto}
 .privacy-note{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.65;max-width:1050px}
 .privacy-note strong{color:var(--navy)}
+@media(max-width:1050px){.available-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.live-agent.dataready-card{grid-column:1/-1}.live-agent.dataready-card>p:not(.agent-category){min-height:0}}
 @media(max-width:900px){.labs-hero-inner{grid-template-columns:1fr;gap:26px}.labs-hero{padding:42px 0}.labs-preview{max-width:670px}.available-section{padding:46px 0}.live-agent{padding:21px}.agent-status{white-space:normal;text-align:center;flex-shrink:0;max-width:100px}}
-@media(max-width:640px){.available-grid{grid-template-columns:1fr}.live-agent{min-height:0}.live-agent>p:not(.agent-category){min-height:0}.preview-header{font-size:14px}.labs-preview{padding:12px}.preview-tool{padding:12px;gap:10px}.agent-id{letter-spacing:.06em;line-height:1.55}.preview-tool h3{font-size:18px}.preview-tool div>span{font-size:12px}}
+@media(max-width:640px){.available-grid{grid-template-columns:1fr}.live-agent.dataready-card{grid-column:auto}.live-agent{min-height:0}.live-agent>p:not(.agent-category){min-height:0}.preview-header{font-size:14px}.labs-preview{padding:12px}.preview-tool{padding:12px;gap:10px}.agent-id{letter-spacing:.06em;line-height:1.55}.preview-tool h3{font-size:18px}.preview-tool div>span{font-size:12px}}
 </style>
 </head>
 <body>
@@ -111,7 +113,12 @@
 </div>
         <span class="preview-arrow" aria-hidden="true">→</span>
       </a>
-      <div class="preview-foot">Start with sample data or an authorized business export. No account required for these two prototypes.</div>
+      <a class="preview-tool" href="dataready.html">
+        <div class="symbol" aria-hidden="true">≡</div>
+        <div><small>AGENT 003</small><h3>DataReady</h3><span>Clean and prepare customer data.</span></div>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
+      <div class="preview-foot">Start with sample data or an authorized business export. No account required for these three prototypes.</div>
     </div>
   </div>
 </section>
@@ -119,7 +126,7 @@
   <div class="wrap">
     <div class="sectionhead">
       <h2>Available now.</h2>
-      <p class="lead">Explore our first two working intelligence tools. Free to test, with no paid API or software connection required.</p>
+      <p class="lead">Explore three working growth and intelligence tools. Free to test, with no paid API or software connection required.</p>
     </div>
     <div class="available-grid">
       <article class="card live-agent" id="agent-001">
@@ -168,9 +175,24 @@
         <a class="btn gold launch" href="growiq.html">Launch GrowIQ <span aria-hidden="true">→</span>
 </a>
       </article>
+      <article class="card live-agent dataready-card" id="agent-003">
+        <div class="agent-head">
+          <div><div class="agent-id">Agent 003 · Developed by GK3 Labs</div><div class="symbol" aria-hidden="true">≡</div></div>
+          <span class="agent-status">Free beta · V1</span>
+        </div>
+        <h3>Data<span class="iq">Ready</span></h3>
+        <p class="agent-category">CRM data preparation &amp; activation</p>
+        <p>Turn messy customer records into clean, reviewable data and permission-aware campaign candidates.</p>
+        <ul class="agent-features">
+          <li><span aria-hidden="true">✓</span> Normalize contact fields &amp; review duplicate matches</li>
+          <li><span aria-hidden="true">✓</span> Identify data quality issues and consent exclusions</li>
+          <li><span aria-hidden="true">✓</span> Export cleaned records and campaign candidate lists</li>
+        </ul>
+        <a class="btn navy launch" href="dataready.html">Launch DataReady <span aria-hidden="true">→</span></a>
+      </article>
     </div>
     <div class="privacy-note">
-<strong>Your business data stays in your browser.</strong> These two experimental, rule-based tools process uploaded CSVs locally. Use only authorized, preferably de-identified records. They do not connect to your CRM automatically or take autonomous actions. GrowIQ's recommendations are decision support, not forecasts.</div>
+<strong>Your business data stays in your browser.</strong> These three experimental, rule-based tools process uploaded CSVs locally. Use only authorized, preferably de-identified records. They do not connect to your CRM automatically or take autonomous actions. GrowIQ's recommendations are decision support, not forecasts.</div>
   </div>
 </section>
 <section class="section cream" id="catalog">
@@ -223,7 +245,7 @@
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
 </div>
-<div class="notice">Agents 001 and 002 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
+<div class="notice">Agents 001, 002 and 003 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
 </div>
 </section>
 <section class="section " >
@@ -278,7 +300,7 @@
 <a href="../intelligence/">GK3 Intelligence</a>
 <a href="../labs/">GK3 Labs</a>
 <a href="../intelligence-agent.html">Intelligence Agent</a>
-<a href="growiq.html">GrowIQ</a>
+<a href="growiq.html">GrowIQ</a><a href="dataready.html">DataReady</a>
 </div>
 <div>
 <h3>Connect</h3>
