@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102a43">
-<meta name="description" content="Explore Intelligence Agent, GrowIQ and DataReady — free tools for customer intelligence, geographic growth and CRM preparation from GK3 Labs.">
+<meta name="description" content="Explore Intelligence Agent, GrowIQ, DataReady and PropertyIQ — free experimental tools for customer intelligence, geographic growth, CRM preparation and property research from GK3 Labs.">
 <meta property="og:title" content="GK3 Labs — AI Agent Marketplace">
-<meta property="og:description" content="Explore Intelligence Agent, GrowIQ and DataReady — free tools for customer intelligence, geographic growth and CRM preparation from GK3 Labs.">
+<meta property="og:description" content="Explore Intelligence Agent, GrowIQ, DataReady and PropertyIQ — free experimental tools for customer intelligence, geographic growth, CRM preparation and property research from GK3 Labs.">
 <link rel="canonical" href="https://g-k-3.com/labs/">
 <title>GK3 Labs — AI Agent Marketplace</title>
 <link rel="stylesheet" href="../assets/style.css">
@@ -28,10 +28,13 @@
 .preview-arrow{font-size:23px;color:#916a21;text-align:right}
 .preview-foot{font-size:12px;color:#c5d4df;line-height:1.6;padding:5px 2px 0}
 .available-section{background:#faf9f5;padding:54px 0 64px}
-.available-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.available-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .live-agent{position:relative;padding:29px;border-top:3px solid var(--navy);min-height:410px}
 .live-agent.grow-card{border-top-color:var(--gold)}
 .live-agent.dataready-card{border-top-color:#37765a}
+.live-agent.property-card{border-top-color:#536e94}
+.live-agent .agent-category{min-height:0}
+.live-agent.property-card .agent-category{color:#4d6483}
 .agent-head{display:flex;justify-content:space-between;align-items:flex-start;width:100%;gap:10px}
 .agent-head .symbol{margin:15px 0 0}
 .agent-status{flex-shrink:0;background:#eaf3ee;color:#28684d;border:1px solid #d8e9dd;padding:6px 9px;border-radius:4px;font-size:11px;font-weight:700;white-space:normal;max-width:105px;text-align:center}
@@ -45,7 +48,7 @@
 .agent-actions{width:100%;display:grid;gap:8px;margin-top:auto}.agent-actions .btn{width:100%;justify-content:space-between;margin-top:0}.agent-actions .details{min-height:42px;padding:11px 16px}
 .privacy-note{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.65;max-width:1050px}
 .privacy-note strong{color:var(--navy)}
-@media(max-width:1050px){.available-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.live-agent.dataready-card{grid-column:1/-1}.live-agent.dataready-card>p:not(.agent-category){min-height:0}}
+@media(max-width:1050px){.available-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.labs-hero-inner{grid-template-columns:1fr;gap:26px}.labs-hero{padding:42px 0}.labs-preview{max-width:670px}.available-section{padding:46px 0}.live-agent{padding:21px}.agent-status{white-space:normal;text-align:center;flex-shrink:0;max-width:100px}}
 @media(max-width:640px){.available-grid{grid-template-columns:1fr}.live-agent.dataready-card{grid-column:auto}.live-agent{min-height:0}.live-agent>p:not(.agent-category){min-height:0}.preview-header{font-size:14px}.labs-preview{padding:12px}.preview-tool{padding:12px;gap:10px}.agent-id{letter-spacing:.06em;line-height:1.55}.preview-tool h3{font-size:18px}.preview-tool div>span{font-size:12px}}
 .agent-quickstart{border:1px solid var(--line);border-radius:7px;padding:11px 14px;color:var(--navy);font-size:13px}.agent-quickstart summary{cursor:pointer;font-weight:700;line-height:1.4}.agent-quickstart p{font-size:12px;line-height:1.6;margin:10px 0 0}.agent-legacy{font-size:11px;line-height:1.5;color:var(--muted);padding:2px 0}.agent-legacy a{color:var(--muted);text-decoration:underline}.agent-actions .launch{white-space:normal}
@@ -85,7 +88,7 @@
       <h1>Practical AI.<br>
 <em>Real business value.</em>
 </h1>
-      <p>Discover intelligent tools that help businesses understand their customers, identify growth opportunities and make better decisions.</p>
+      <p>Discover intelligent tools that help businesses understand customers, identify growth opportunities, prepare data and research real estate.</p>
       <div class="actions">
         <a class="btn gold" href="#available">Explore free tools →</a>
         <a class="btn outline" href="../bounties/">Request a solution</a>
@@ -119,7 +122,12 @@
         <div><small>AGENT 003</small><h3>DataReady</h3><span>Clean and prepare customer data.</span></div>
         <span class="preview-arrow" aria-hidden="true">→</span>
       </a>
-      <div class="preview-foot">Start with sample data or an authorized business export. No account required for these three prototypes.</div>
+      <a class="preview-tool" href="propertyiq.html">
+        <div class="symbol" aria-hidden="true">⌂</div>
+        <div><small>AGENT 004</small><h3>PropertyIQ</h3><span>Know the property. Understand the opportunity.</span></div>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
+      <div class="preview-foot">Start with sample data or your own authorized inputs. No GK3 account required.</div>
     </div>
   </div>
 </section>
@@ -127,7 +135,7 @@
   <div class="wrap">
     <div class="sectionhead">
       <h2>Available now.</h2>
-      <p class="lead">Explore three working growth and intelligence tools. Free to test, with product guides and tutorials. No paid API or software connection required.</p>
+      <p class="lead">Explore four experimental growth and intelligence tools. Free to test, with product guides and tutorials. PropertyIQ also offers a manual research handoff to your own AI provider.</p>
     </div>
     <div class="available-grid">
       <article class="card live-agent" id="agent-001">
@@ -191,9 +199,24 @@
         </ul>
         <div class="agent-actions"><a class="btn navy launch" href="dataready.html">Launch DataReady <span aria-hidden="true">→</span></a><a class="btn ghost details" href="dataready-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
       </article>
+      <article class="card live-agent property-card" id="agent-004">
+        <div class="agent-head">
+          <div><div class="agent-id">Agent 004 · Developed by GK3 Labs</div><div class="symbol" aria-hidden="true">⌂</div></div>
+          <span class="agent-status">Free preview · V1</span>
+        </div>
+        <h3>Property<span class="iq">IQ</span></h3>
+        <p class="agent-category">Real estate intelligence</p>
+        <p>Know the property. Understand the opportunity. Organize property evidence, compare sales, model ownership and rental scenarios, and create an AI-assisted research report.</p>
+        <ul class="agent-features">
+          <li><span aria-hidden="true">✓</span> Property research directory &amp; comparable sale analysis</li>
+          <li><span aria-hidden="true">✓</span> Ownership costs, rental economics &amp; sensitivity tests</li>
+          <li><span aria-hidden="true">✓</span> Local knowledge library, AI research handoff &amp; report export</li>
+        </ul>
+        <div class="agent-actions"><a class="btn gold launch" href="propertyiq.html">Launch PropertyIQ <span aria-hidden="true">→</span></a><a class="btn ghost details" href="propertyiq-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
+      </article>
     </div>
     <div class="privacy-note">
-<strong>Your business data stays in your browser.</strong> These three experimental, rule-based tools process uploaded CSVs locally. Use only authorized, preferably de-identified records. They do not connect to your CRM automatically or take autonomous actions. GrowIQ's recommendations are decision support, not forecasts.</div>
+<strong>Local processing and optional external research.</strong> Agents 001–003 process authorized CSVs locally and do not automatically connect to your CRM. PropertyIQ calculations and project data remain in the browser unless you explicitly use an external lookup, open research sources, submit a research packet to your AI provider, or export/share a file. Use only authorized, nonconfidential data. All outputs support research and decisions; they are not guarantees, forecasts or appraisals.</div>
   </div>
 </section>
 <section class="section cream" id="catalog">
@@ -246,7 +269,7 @@
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
 </div>
-<div class="notice">Agents 001, 002 and 003 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
+<div class="notice">Agents 001–004 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
 </div>
 </section>
 <section class="section " >
@@ -302,6 +325,7 @@
 <a href="../labs/">GK3 Labs</a><a href="../vetted/">GK3 Vetted</a><a href="../bounties/">GK3 Bounties</a>
 <a href="../intelligence-agent-v2.html">Intelligence Agent V2</a>
 <a href="growiq.html">GrowIQ</a><a href="dataready.html">DataReady</a>
+<a href="propertyiq.html">PropertyIQ</a>
 </div>
 <div>
 <h3>Connect</h3>

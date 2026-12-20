@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43"><meta name="description" content="PropertyIQ helps real estate professionals, buyers and investors assemble source-backed property research, model ownership and rental economics, and create AI-assisted reports.">
+<meta property="og:title" content="PropertyIQ | Product Guide — GK3 Labs"><meta property="og:description" content="PropertyIQ helps real estate professionals, buyers and investors assemble source-backed property research, model ownership and rental economics, and create AI-assisted reports.">
+<link rel="canonical" href="https://www.g-k-3.com/labs/propertyiq-overview.html"><title>PropertyIQ | Product Guide — GK3 Labs</title>
+<link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/favicon.png" type="image/png"><style>
+:root{--guide-green:#37765a}
+.guide-hero{padding:51px 0 58px}
+.guide-hero .guide-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:52px}
+.guide-back{display:inline-flex;margin:0 0 25px;color:#d5e0e8;font-size:13px;font-weight:700;gap:8px;text-decoration:underline;text-underline-offset:4px}
+.guide-hero h1{font-size:clamp(42px,5vw,66px);margin-bottom:10px}
+.guide-hero h1 span{color:var(--goldlight)}
+.guide-hero .tagline{font-size:23px;color:white;font-weight:650;margin:0 0 15px;line-height:1.4}
+.guide-hero .actions{margin-top:24px}
+.guide-hero .version{margin-top:18px;font-size:12px;color:#d5e0e8}
+.sample-panel{padding:22px;border-radius:12px;border:1px solid #ffffff30;background:#ffffff0b}
+.sample-panel h2{font-size:21px;letter-spacing:-.025em;line-height:1.3;margin:0 0 6px;color:white}
+.sample-panel .sample-note{font-size:12px;line-height:1.6;margin:0 0 16px;color:#c3d2de}
+.metric-list{display:grid;gap:10px}
+.sample-metric{display:grid;grid-template-columns:minmax(100px,auto) 1fr;align-items:center;gap:15px;border:1px solid #ffffff24;border-radius:7px;padding:15px;background:#fff;color:var(--navy)}
+.sample-metric strong{font-size:clamp(23px,3vw,34px);letter-spacing:-.045em;font-variant-numeric:tabular-nums;line-height:1}
+.sample-metric span{font-size:13px;font-weight:650;color:var(--muted);line-height:1.4}
+.sample-panel .disclaimer{font-size:12px;color:#c3d2de;margin:13px 0 0}
+.guide-jump{border-bottom:1px solid var(--line);background:white}
+.guide-jump .wrap{display:flex;gap:14px 25px;align-items:center;flex-wrap:wrap;padding:15px 0}
+.guide-jump a{font-size:13px;font-weight:700;color:var(--navy);padding:4px 0}
+.guide-jump a:hover{text-decoration:underline;text-underline-offset:4px}
+.guide-section{padding:53px 0}
+.guide-section h2{font-size:clamp(28px,3.1vw,42px);line-height:1.1;letter-spacing:-.04em;margin:0 0 21px}
+.guide-section h3{color:var(--navy);font-size:19px;line-height:1.35;letter-spacing:-.025em;margin:0 0 8px}
+.guide-section p{font-size:15px;line-height:1.7;margin:0;color:var(--muted)}
+.guide-section .sectionhead{margin-bottom:25px}
+.guide-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.guide-feature-grid .card{padding:24px;border-top:3px solid var(--gold)}
+.guide-feature-grid .card p{margin:0}
+.guide-uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.guide-uses .card{padding:24px}
+.guide-uses .card p{margin:0}
+.guide-data{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.guide-data article{padding:24px;border:1px solid var(--line);background:#fff;border-radius:8px}
+.guide-data article p{margin:0}
+.guide-workflow{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:step}
+.guide-workflow li{counter-increment:step;display:grid;grid-template-columns:46px minmax(0,1fr);align-items:start;gap:18px;background:white;border:1px solid var(--line);border-radius:8px;padding:20px 24px}
+.guide-workflow li:before{content:counter(step);display:grid;place-items:center;border-radius:6px;width:42px;height:42px;background:var(--navy);color:#fff;font-size:19px;font-weight:750}
+.guide-workflow h3{margin:1px 0 5px}
+.guide-example{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.guide-example article{border-radius:9px;background:#fff;border:1px solid var(--line);padding:26px}
+.guide-example article:last-child{border-left:4px solid var(--gold)}
+.guide-safety{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.guide-safety article{border-top:2px solid var(--line);padding-top:17px}
+.guide-cta{background:#f1e5c7;padding:35px 0}
+.guide-cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.guide-cta h2{font-size:30px;letter-spacing:-.035em;margin:0 0 7px}
+.guide-cta p{font-size:15px;color:#4d6170;margin:0}
+.guide-cta .actions{margin:0;flex-shrink:0}
+@media(max-width:900px){.guide-hero .guide-inner{grid-template-columns:1fr;gap:28px}.guide-uses{grid-template-columns:1fr}.guide-cta .wrap{flex-direction:column;align-items:flex-start}.guide-section{padding:42px 0}}
+@media(max-width:640px){.guide-hero{padding:35px 0}.guide-feature-grid,.guide-data,.guide-example,.guide-safety{grid-template-columns:1fr}.guide-workflow li{padding:16px;gap:12px;grid-template-columns:34px 1fr}.guide-workflow li:before{width:32px;height:32px;font-size:16px}.guide-jump .wrap{gap:10px 16px}.sample-panel{padding:17px}.guide-cta .actions{flex-shrink:1}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="navhead">
+<div class="wrap navinner">
+<a class="brand" href="../" aria-label="GK3 home">
+<img src="../assets/gk3-logo.webp" alt="GK3 Marketing &amp; Intelligence">
+</a>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../vetted/">Vetted</a><a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
+</nav>
+<button id="menubtn" class="menubtn" aria-label="Open navigation" aria-controls="mobilemenu" aria-expanded="false">☰</button>
+</div>
+<nav id="mobilemenu" class="mobilemenu" aria-label="Mobile navigation">
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../vetted/">Vetted</a><a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
+</nav>
+</header>
+
+<main id="main">
+<section class="subhero guide-hero"><div class="wrap guide-inner"><div>
+<a class="guide-back" href="./">← Back to GK3 Labs</a>
+<div class="eyebrow light">Agent 004 · Real estate intelligence</div>
+<h1>Property<span>IQ</span></h1>
+<p class="tagline">Know the property. Understand the opportunity.</p>
+<p>Turn a property address, documented evidence and financial assumptions into a structured research brief. Compare closed sales, explore ownership costs, test rental scenarios and use your preferred AI research provider to fill in the unanswered questions.</p>
+<div class="actions"><a class="btn gold" href="propertyiq.html">Launch PropertyIQ →</a><a class="btn outline" href="GK3-propertyiq-guide.pdf" download>Download PDF guide ↓</a></div>
+<div class="version">Developed by GK3 Labs · V1 research preview · Free to test · No GK3 account required</div>
+</div><aside class="sample-panel" aria-label="Simulated PropertyIQ output">
+<h2>Inside a PropertyIQ report</h2>
+<p class="sample-note">Example from the built-in fictional property. All inputs are illustrative, not observed market data.</p>
+<div class="metric-list"><div class="sample-metric"><strong>$475,000</strong><span>Scenario purchase price</span></div><div class="sample-metric"><strong>$3,075</strong><span>Modeled monthly ownership cost</span></div><div class="sample-metric"><strong>−$830</strong><span>Modeled monthly rental cash flow</span></div></div>
+<p class="disclaimer">The demonstration uses assumed financing, costs, rent and occupancy. It is not a real listing, appraisal or investment forecast.</p></aside>
+</div></section>
+<nav class="guide-jump" aria-label="Product guide sections"><div class="wrap">
+<a href="#capabilities">Capabilities</a><a href="#use-cases">Use cases</a><a href="#data">Data requirements</a><a href="#tutorial">How to use</a><a href="#example">Interpret results</a><a href="#local">Local intelligence</a><a href="#limits">Privacy &amp; limits</a>
+</div></nav>
+<section class="guide-section" id="capabilities"><div class="wrap"><h2>What PropertyIQ does</h2><div class="guide-feature-grid">
+<article class="card"><h3>Organize property evidence</h3><p>Capture an address, property characteristics, buying objective, listing or parcel details and dated source links. Navigate public research resources, including a Charleston-area source directory.</p></article>
+<article class="card"><h3>Compare sale prices</h3><p>Screen user-entered, comparable closed sales for recency, uniqueness, size and documented sources. Calculate price per square foot and an unadjusted reference range when enough eligible sales are supplied.</p></article>
+<article class="card"><h3>Model ownership and investment</h3><p>Estimate loan payment, monthly ownership cost, upfront cash, rental net operating income, cap rate, cash flow, cash-on-cash return and break-even occupancy from entered assumptions.</p></article>
+<article class="card"><h3>Test what could change</h3><p>Compare downside, base and upside rental scenarios. Enter annual value-growth assumptions to examine hypothetical future values. These are calculations, not market predictions.</p></article>
+<article class="card"><h3>Extend research with AI</h3><p>Generate a detailed, source-aware research packet for ChatGPT, Claude or Gemini. Run the packet in your own AI session and import its structured JSON response.</p></article>
+<article class="card"><h3>Deliver an evidence-led report</h3><p>Review prioritized due diligence, model outputs, cited evidence, optional local knowledge and imported AI findings. Print to PDF or save the text report and project file.</p></article>
+</div></div></section>
+<section class="guide-section cream" id="use-cases"><div class="wrap"><h2>Who can use it</h2><div class="guide-uses">
+<article class="card"><h3>Real estate professionals</h3><p>Prepare a consistent research brief for a seller or buyer. Explain price-reference limitations, source gaps, ownership assumptions and the next verification steps.</p></article>
+<article class="card"><h3>Homebuyers and homeowners</h3><p>Understand what is known about a property, what the costs could be, and what to investigate before speaking with an agent, lender, insurer or inspector.</p></article>
+<article class="card"><h3>Investors and property managers</h3><p>Compare evidence-backed purchase scenarios, expenses and rental economics. Test sensitivity to rent and occupancy without implying guaranteed returns or permission to rent.</p></article>
+</div></div></section>
+<section class="guide-section" id="data"><div class="wrap"><h2>What you'll need</h2><div class="guide-data">
+<article><h3>Start with a full address</h3><p>A street address including city, state and ZIP is enough to start a project or request research from your own AI service. Verify the actual parcel, unit and government jurisdiction. Enter asking price, property type, living area, condition and listing details if known.</p></article>
+<article><h3>For stronger analysis</h3><p>Use dated, source-linked property records, at least three relevant closed sales, tax and insurance figures, mortgage and closing assumptions, rent, occupancy and expenses. Add zoning, permit, flood and other evidence. Leave unknown inputs blank; enter zero only when a cost really does not apply.</p></article>
+</div></div></section>
+<section class="guide-section cream" id="tutorial"><div class="wrap"><h2>How to use PropertyIQ</h2>
+<p style="margin-bottom:20px">Start with the demo, or jump directly to AI research with a real address. For a full report, follow the five workspace tabs.</p>
+<ol class="guide-workflow">
+<li><div><h3>Launch and explore the demo</h3><p>Open PropertyIQ and select <strong>Explore a simulated property</strong>. The example is entirely fictional. Click Financial analysis and Report to see the model and its outputs. Click <strong>New property</strong> when you're ready to work with real data.</p></div></li>
+<li><div><h3>Property · Start research</h3><p>Enter the full address and click <strong>Start research</strong>. Select the county and research goal. Add the property facts you already know. <strong>Look up address</strong> optionally sends the address to the U.S. Census Geocoder; a match is approximate, not a verified parcel. If it fails, use the manual source link.</p></div></li>
+<li><div><h3>Research &amp; evidence · Verify facts</h3><p>Open the appropriate public or authorized records. Choose <strong>+ Add evidence</strong> to enter each fact, source link, date and evidence status. Choose <strong>+ Add comparable</strong> for closed sales. Mark similarity only after checking it. Don't use asking prices as sold prices. Add relevant, sourced local context if available.</p></div></li>
+<li><div><h3>Financial analysis · Enter assumptions</h3><p>Fill in ownership costs, financing, rental income/occupancy and expenses as appropriate. Review the unadjusted comparable range, mortgage payment, all-in monthly costs, NOI, cap rate and rental cash flow. Test sensitivity. Related metrics stay blank when required data is missing.</p></div></li>
+<li><div><h3>AI research · Generate and copy</h3><p>Open <strong>AI research</strong>, click <strong>Generate research packet</strong> and select <strong>Copy packet</strong>. Open ChatGPT, Claude or Gemini using its link. Paste the packet into your own AI session with web research enabled if available. The packet includes your address, inputs, applicable evidence and detailed research instructions. No AI API is connected.</p></div></li>
+<li><div><h3>AI research · Import the response</h3><p>Ask the AI to return the exact JSON format requested in the packet, including its address and packet ID. Copy the full JSON response into <strong>Import AI findings</strong> and click <strong>Validate and import report</strong>. If the app rejects it, request corrected JSON. Imported claims and links are AI-reported and still need verification. Regenerate the packet if inputs change.</p></div></li>
+<li><div><h3>Report · Review, export and save</h3><p>Open <strong>Report</strong>. Review the findings, source links, assumptions and open questions. Select <strong>Print / Save PDF</strong> and choose Save as PDF in your browser's print dialog, or select <strong>Save report text</strong>. Use <strong>Save project</strong> to retain the research as a private JSON file; reopen it with <strong>Open project</strong>. Previously imported AI findings are marked stale on reopening.</p></div></li>
+</ol></div></section>
+<section class="guide-section" id="example"><div class="wrap"><h2>How to interpret the results</h2><div class="guide-example">
+<article><h3>Sample financial interpretation</h3><p>The fictional demo assumes a $475,000 price, 25% down, a 30-year loan at 6.5%, $2,850 monthly rent and 94% occupancy. The entered costs produce approximately $3,075 monthly ownership cost, $18,736 annual NOI, a 3.9% cap rate and negative $830 modeled monthly rental cash flow after debt and capital reserves. These figures are illustrative; they are not Charleston market statistics.</p></article>
+<article><h3>Evidence, not a verdict</h3><p>NOI excludes loan payments, mortgage insurance and capital reserves; modeled cash flow deducts them. The comparable range is an unadjusted price-per-square-foot reference, not an appraisal. Review why sales were excluded, verify the source data and update the assumptions. Evidence readiness shows research areas covered, not probability that the report is correct.</p></article>
+</div></div></section>
+<section class="guide-section cream" id="local"><div class="wrap"><h2>Build a reusable local intelligence library</h2><div class="guide-data">
+<article><h3>Add dated, linked local findings</h3><p>Under Research &amp; evidence, click <strong>+ Add local insight</strong>. Give it a geographic scope such as a city, county, neighborhood or ZIP, select a category, and record a dated factual finding with its source URL. Include infrastructure, documented development activity, amenities or market context. Avoid names, household profiles or confidential customer data.</p></article>
+<article><h3>Carry the knowledge forward</h3><p>Use <strong>Export local knowledge pack</strong> and <strong>Import knowledge pack</strong> to exchange records between projects. Only dated, linked records matching the project's geographic scope or address text enter the research packet. The library starts empty: GK3's future local intelligence must be collected, authorized, verified and refreshed. This is not a central synced database yet.</p></article>
+</div></div></section>
+<section class="guide-section" id="limits"><div class="wrap"><h2>Privacy &amp; current limitations</h2><div class="guide-safety">
+<article><h3>What stays local</h3><p>Calculations, research inputs and reports are handled in your browser. Project/knowledge files are saved locally when you export them. Save before closing or refreshing. Public source links and address lookups contact external sites; AI providers receive any packet you choose to submit. Avoid confidential CRM data, personal profiles and private documents.</p></article>
+<article><h3>What V1 does not do</h3><p>No automated MLS, assessor or listing-feed integration, web scraping, background monitoring, appraisal, source authentication or autonomous underwriting. The optional lookup can fail; use manual sources. AI providers have their own access, terms and limitations. Verify material facts with records and qualified professionals. This is a research preview, not professional appraisal, financial, insurance or legal advice.</p></article>
+</div></div></section>
+<section class="guide-cta"><div class="wrap"><div><h2>Research a property with PropertyIQ.</h2><p>Try the fictional example, then build your own research brief.</p></div><div class="actions"><a class="btn navy" href="propertyiq.html">Launch PropertyIQ →</a><a class="btn ghost" href="GK3-propertyiq-guide.pdf" download>Download PDF guide ↓</a></div></div></section>
+</main>
+<footer class="footer">
+<div class="wrap">
+<div class="footergrid">
+<div>
+<a href="../" class="wordmark" aria-label="GK3 home">GK<b>3</b>
+</a>
+<p>
+<strong>MARKETING &amp; INTELLIGENCE</strong>
+<br>Growth through partnership. Intelligence through connection.</p>
+<p>Charleston, South Carolina</p>
+</div>
+<div>
+<h3>Explore</h3>
+<a href="../local/">GK3 Local</a>
+<a href="../intelligence/">GK3 Intelligence</a>
+<a href="../labs/">GK3 Labs</a><a href="../vetted/">GK3 Vetted</a><a href="../bounties/">GK3 Bounties</a>
+<a href="../intelligence-agent-v2.html">Intelligence Agent V2</a>
+<a href="growiq.html">GrowIQ</a><a href="dataready.html">DataReady</a>
+<a href="propertyiq.html">PropertyIQ</a>
+</div>
+<div>
+<h3>Connect</h3>
+<a href="../partners/">GK3 Partners</a>
+<a href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3</a>
+<a href="../local/#rewards">Local rewards</a>
+</div>
+</div>
+<div class="copyright">© <span class="year">2026</span> Gold Key Partners LLC. All rights reserved.</div>
+</div>
+</footer>
+<dialog id="contact-dialog" aria-labelledby="contact-title">
+<button class="close" data-close aria-label="Close" type="button">×</button>
+<h2 id="contact-title">What would you like to explore?</h2>
+<p>Choose a path to discover the right opportunity for you.</p>
+<div class="chooser">
+<a href="../local/">Local marketing &amp; sponsorship</a>
+<a href="../intelligence/">Business intelligence</a>
+<a href="../labs/">AI agents &amp; technology</a>
+<a href="../vetted/">Verified talent &amp; specialist services</a><a href="../bounties/">Request a solution or post a bounty</a><a href="../partners/">Partner opportunities</a>
+</div>
+<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Contact GK3 directly</a>
+</dialog>
+
+<script src="../assets/app.js" defer></script></body></html>
