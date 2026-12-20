@@ -42,7 +42,7 @@
 .agent-features{margin:1px 0 24px;padding:0;list-style:none;width:100%;border-top:1px solid var(--line)}
 .agent-features li{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4;font-size:14px}
 .agent-features li span{color:#287354;font-weight:750;flex-shrink:0}
-.live-agent .launch{width:100%;justify-content:space-between;margin-top:auto}
+.agent-actions{width:100%;display:grid;gap:8px;margin-top:auto}.agent-actions .btn{width:100%;justify-content:space-between;margin-top:0}.agent-actions .details{min-height:42px;padding:11px 16px}
 .privacy-note{margin:18px 0 0;color:var(--muted);font-size:12px;line-height:1.65;max-width:1050px}
 .privacy-note strong{color:var(--navy)}
 @media(max-width:1050px){.available-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.live-agent.dataready-card{grid-column:1/-1}.live-agent.dataready-card>p:not(.agent-category){min-height:0}}
@@ -126,7 +126,7 @@
   <div class="wrap">
     <div class="sectionhead">
       <h2>Available now.</h2>
-      <p class="lead">Explore three working growth and intelligence tools. Free to test, with no paid API or software connection required.</p>
+      <p class="lead">Explore three working growth and intelligence tools. Free to test, with product guides and tutorials. No paid API or software connection required.</p>
     </div>
     <div class="available-grid">
       <article class="card live-agent" id="agent-001">
@@ -148,8 +148,8 @@
           <li>
 <span aria-hidden="true">✓</span> CRM insights from authorized CSV exports</li>
         </ul>
-        <a class="btn navy launch" href="../intelligence-agent.html">Launch Intelligence Agent <span aria-hidden="true">→</span>
-</a>
+        <div class="agent-actions"><a class="btn navy launch" href="../intelligence-agent.html">Launch Intelligence Agent <span aria-hidden="true">→</span>
+</a><a class="btn ghost details" href="intelligence-agent-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="card live-agent grow-card" id="agent-002">
         <div class="agent-head">
@@ -172,8 +172,8 @@
           <li>
 <span aria-hidden="true">✓</span> Prioritized growth plans &amp; campaign economics</li>
         </ul>
-        <a class="btn gold launch" href="growiq.html">Launch GrowIQ <span aria-hidden="true">→</span>
-</a>
+        <div class="agent-actions"><a class="btn gold launch" href="growiq.html">Launch GrowIQ <span aria-hidden="true">→</span>
+</a><a class="btn ghost details" href="growiq-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="card live-agent dataready-card" id="agent-003">
         <div class="agent-head">
@@ -188,7 +188,7 @@
           <li><span aria-hidden="true">✓</span> Identify data quality issues and consent exclusions</li>
           <li><span aria-hidden="true">✓</span> Export cleaned records and campaign candidate lists</li>
         </ul>
-        <a class="btn navy launch" href="dataready.html">Launch DataReady <span aria-hidden="true">→</span></a>
+        <div class="agent-actions"><a class="btn navy launch" href="dataready.html">Launch DataReady <span aria-hidden="true">→</span></a><a class="btn ghost details" href="dataready-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
       </article>
     </div>
     <div class="privacy-note">

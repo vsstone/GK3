@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43"><meta name="description" content="Business growth intelligence. Use recorded job, customer, quote and marketing data to compare service territories, investigate growth opportunities and plan measured marketing tests. Designed initially for home services, with a reusable approach for other job-based businesses.">
+<meta property="og:title" content="GrowIQ | Product Guide — GK3 Labs"><meta property="og:description" content="Business growth intelligence. Use recorded job, customer, quote and marketing data to compare service territories, investigate growth opportunities and plan measured marketing tests. Designed initially for home services, with a reusable approach for other job-based businesses.">
+<link rel="canonical" href="https://www.g-k-3.com/labs/growiq-overview.html"><title>GrowIQ | Product Guide — GK3 Labs</title>
+<link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/favicon.png" type="image/png"><style>
+:root{--guide-green:#37765a}
+.guide-hero{padding:51px 0 58px}
+.guide-hero .guide-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:52px}
+.guide-back{display:inline-flex;margin:0 0 25px;color:#d5e0e8;font-size:13px;font-weight:700;gap:8px;text-decoration:underline;text-underline-offset:4px}
+.guide-hero h1{font-size:clamp(42px,5vw,66px);margin-bottom:10px}
+.guide-hero h1 span{color:var(--goldlight)}
+.guide-hero .tagline{font-size:23px;color:white;font-weight:650;margin:0 0 15px;line-height:1.4}
+.guide-hero .actions{margin-top:24px}
+.guide-hero .version{margin-top:18px;font-size:12px;color:#d5e0e8}
+.sample-panel{padding:22px;border-radius:12px;border:1px solid #ffffff30;background:#ffffff0b}
+.sample-panel h2{font-size:21px;letter-spacing:-.025em;line-height:1.3;margin:0 0 6px;color:white}
+.sample-panel .sample-note{font-size:12px;line-height:1.6;margin:0 0 16px;color:#c3d2de}
+.metric-list{display:grid;gap:10px}
+.sample-metric{display:grid;grid-template-columns:minmax(100px,auto) 1fr;align-items:center;gap:15px;border:1px solid #ffffff24;border-radius:7px;padding:15px;background:#fff;color:var(--navy)}
+.sample-metric strong{font-size:clamp(23px,3vw,34px);letter-spacing:-.045em;font-variant-numeric:tabular-nums;line-height:1}
+.sample-metric span{font-size:13px;font-weight:650;color:var(--muted);line-height:1.4}
+.sample-panel .disclaimer{font-size:12px;color:#c3d2de;margin:13px 0 0}
+.guide-jump{border-bottom:1px solid var(--line);background:white}
+.guide-jump .wrap{display:flex;gap:14px 25px;align-items:center;flex-wrap:wrap;padding:15px 0}
+.guide-jump a{font-size:13px;font-weight:700;color:var(--navy);padding:4px 0}
+.guide-jump a:hover{text-decoration:underline;text-underline-offset:4px}
+.guide-section{padding:53px 0}
+.guide-section h2{font-size:clamp(28px,3.1vw,42px);line-height:1.1;letter-spacing:-.04em;margin:0 0 21px}
+.guide-section h3{color:var(--navy);font-size:19px;line-height:1.35;letter-spacing:-.025em;margin:0 0 8px}
+.guide-section p{font-size:15px;line-height:1.7;margin:0;color:var(--muted)}
+.guide-section .sectionhead{margin-bottom:25px}
+.guide-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.guide-feature-grid .card{padding:24px;border-top:3px solid var(--gold)}
+.guide-feature-grid .card p{margin:0}
+.guide-uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.guide-uses .card{padding:24px}
+.guide-uses .card p{margin:0}
+.guide-data{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.guide-data article{padding:24px;border:1px solid var(--line);background:#fff;border-radius:8px}
+.guide-data article p{margin:0}
+.guide-workflow{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:step}
+.guide-workflow li{counter-increment:step;display:grid;grid-template-columns:46px minmax(0,1fr);align-items:start;gap:18px;background:white;border:1px solid var(--line);border-radius:8px;padding:20px 24px}
+.guide-workflow li:before{content:counter(step);display:grid;place-items:center;border-radius:6px;width:42px;height:42px;background:var(--navy);color:#fff;font-size:19px;font-weight:750}
+.guide-workflow h3{margin:1px 0 5px}
+.guide-example{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.guide-example article{border-radius:9px;background:#fff;border:1px solid var(--line);padding:26px}
+.guide-example article:last-child{border-left:4px solid var(--gold)}
+.guide-safety{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.guide-safety article{border-top:2px solid var(--line);padding-top:17px}
+.guide-cta{background:#f1e5c7;padding:35px 0}
+.guide-cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.guide-cta h2{font-size:30px;letter-spacing:-.035em;margin:0 0 7px}
+.guide-cta p{font-size:15px;color:#4d6170;margin:0}
+.guide-cta .actions{margin:0;flex-shrink:0}
+@media(max-width:900px){.guide-hero .guide-inner{grid-template-columns:1fr;gap:28px}.guide-uses{grid-template-columns:1fr}.guide-cta .wrap{flex-direction:column;align-items:flex-start}.guide-section{padding:42px 0}}
+@media(max-width:640px){.guide-hero{padding:35px 0}.guide-feature-grid,.guide-data,.guide-example,.guide-safety{grid-template-columns:1fr}.guide-workflow li{padding:16px;gap:12px;grid-template-columns:34px 1fr}.guide-workflow li:before{width:32px;height:32px;font-size:16px}.guide-jump .wrap{gap:10px 16px}.sample-panel{padding:17px}.guide-cta .actions{flex-shrink:1}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="navhead">
+<div class="wrap navinner">
+<a class="brand" href="../" aria-label="GK3 home">
+<img src="../assets/gk3-logo.webp" alt="GK3 Marketing &amp; Intelligence">
+</a>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
+</nav>
+<button id="menubtn" class="menubtn" aria-label="Open navigation" aria-controls="mobilemenu" aria-expanded="false">☰</button>
+</div>
+<nav id="mobilemenu" class="mobilemenu" aria-label="Mobile navigation">
+<a href="../" >Home</a>
+<a href="../local/" >Local</a>
+<a href="../intelligence/" >Intelligence</a>
+<a href="../labs/" aria-current=page>Labs</a>
+<a href="../partners/" >Partners</a>
+<button class="btn navy" type="button" data-contact >Get started</button>
+</nav>
+</header>
+
+<main id="main">
+<section class="subhero guide-hero"><div class="wrap guide-inner">
+<div><a class="guide-back" href="./">← Back to GK3 Labs</a><div class="eyebrow light">Agent 002 · Business growth intelligence</div>
+<h1>GrowIQ</h1><p class="tagline">Know where to grow. Know why. Know what to do next.</p><p>Use recorded job, customer, quote and marketing data to compare service territories, investigate growth opportunities and plan measured marketing tests. Designed initially for home services, with a reusable approach for other job-based businesses.</p><div class="actions"><a class="btn gold" href="growiq.html">Launch GrowIQ →</a><a class="btn outline" href="GK3-growiq-guide.pdf" download>Download PDF guide ↓</a></div><div class="version">Developed by GK3 Labs · V1 alpha · Free alpha · No account required</div></div>
+<aside class="sample-panel" aria-label="Illustrative example report"><h2>Fictional Charleston HVAC business</h2><p class="sample-note">Illustrative built-in synthetic demonstration; 12-month report from the prototype test fixture. ZIP labels describe areas, not precise neighborhood boundaries.</p><div class="metric-list"><div class="sample-metric"><strong>8</strong><span>observed service ZIPs</span></div><div class="sample-metric"><strong>71/100</strong><span>Daniel Island relative score</span></div><div class="sample-metric"><strong>$544</strong><span>contribution / costed job</span></div></div><p class="disclaimer">Synthetic data only. Not customer results or a performance guarantee.</p></aside>
+</div></section>
+<nav class="guide-jump" aria-label="Product guide sections"><div class="wrap"><a href="#capabilities">Capabilities</a><a href="#use-cases">Use cases</a><a href="#data">Data requirements</a><a href="#tutorial">How to use</a><a href="#example">Example insights</a><a href="#limits">Privacy &amp; limitations</a></div></nav>
+<section class="guide-section" id="capabilities"><div class="wrap"><h2>What GrowIQ does</h2><div class="guide-feature-grid"><article class="card"><h3>Compare geographic markets</h3><p>Rank observed service ZIPs by completed jobs, recorded job revenue, average job value, contribution per costed job and quote acceptance.</p></article><article class="card"><h3>Understand your customers</h3><p>Review repeat business, recorded customer value, concentration and returning customers whose last recorded job was more than 180 days ago.</p></article><article class="card"><h3>Understand sales and service performance</h3><p>Compare service categories, quote status, open quoted value and recorded marketing spend and source-tagged revenue where supplied.</p></article><article class="card"><h3>Build a growth plan</h3><p>Prioritize defend/deepen, expansion tests or investigation. Model campaign assumptions and break-even job counts. Save aggregate baselines and compare future reports.</p></article></div></div></section>
+<section class="guide-section cream" id="use-cases"><div class="wrap"><h2>Who can use it</h2><div class="guide-uses"><article class="card"><h3>HVAC, plumbing or electrical</h3><p>Compare service ZIPs and completed-job economics. Test one territory, using actual job contribution and capacity as the decision criteria.</p></article><article class="card"><h3>Roofing or other project-based contractors</h3><p>Investigate territories with open quotes or weak acceptance; compare recorded project economics by service category.</p></article><article class="card"><h3>Other local service businesses</h3><p>Use compatible job- and quote-level exports with stable IDs and geographic fields. Test the method on your data before relying on recommendations.</p></article></div></div></section>
+<section class="guide-section" id="data"><div class="wrap"><h2>What data you'll need</h2><div class="guide-data"><article><h3>Start with these records</h3><p>Completed job CSV with a stable job ID, service ZIP, completion date and net job revenue. Include completed visits, not projected recurring-contract totals. Customer IDs, service-property IDs, direct costs, service categories and lead source materially improve the report.</p></article><article><h3>For deeper, more useful results</h3><p>Import separate quote data (one row per quote with stable ID, sent date and status); optional ZIP-level serviceable-property estimates and actual marketing spend by date, territory and source. Use a consistent analysis period and revenue definition. A customer name/phone list alone is insufficient. Jobber-style exports may need preparation; direct integration and exact real-export compatibility are not yet validated.</p></article></div></div></section>
+<section class="guide-section cream" id="tutorial"><div class="wrap"><h2>How to use GrowIQ</h2><ol class="guide-workflow"><li><div><h3>Explore the built-in demo</h3><p>Open GrowIQ to explore the synthetic data. Use Overview, Markets, Customers, Sales &amp; marketing and Growth plan.</p></div></li><li><div><h3>Prepare and import</h3><p>Go to Data &amp; imports, choose Use my data, and use the CSV templates for guidance. Import completed jobs first; add quote and optional context/spend files when available.</p></div></li><li><div><h3>Map and check data</h3><p>Confirm fields, statuses and units. Select the analysis window and as-of date. Review excluded records, missing costs and usable ZIP coverage.</p></div></li><li><div><h3>Compare markets and actions</h3><p>Open Markets. Review jobs, revenue, contribution, quote acceptance, score and evidence. In Growth plan, assess recommendations and change the campaign assumptions.</p></div></li><li><div><h3>Measure and repeat</h3><p>Export territory or action-plan CSVs; save an aggregate baseline JSON. Re-import updated reports later and compare equivalent periods. No automatic syncing.</p></div></li></ol></div></section>
+<section class="guide-section" id="example"><div class="wrap"><h2>How to interpret the results</h2><div class="guide-example"><article><h3>What the sample shows</h3><p>In the demo, Daniel Island area (29492) has 168 completed jobs, $249,398 recorded job revenue and 65.2% observed quote acceptance. The relative score of 71 reflects available comparative signals, not a probability of success. Hanahan has higher recorded revenue ($411,929), supporting a different retention-oriented test.</p></article><article><h3>What to do next</h3><p>Select one small, controlled market test. Define success using completed jobs and actual contribution after campaign cost. Compare it with a baseline. Neither low property coverage nor historical performance proves future demand.</p></article></div></div></section>
+<section class="guide-section cream" id="limits"><div class="wrap"><h2>Privacy &amp; current limitations</h2><div class="guide-safety"><article><h3>Data handling</h3><p>Uses local browser processing and aggregate exports. Close or refresh to clear imported data; baseline JSON stores aggregate metrics. Use authorized exports, stable IDs and redacted source/branch labels. No live CRM, Jobber API or AI inference in V1.</p></article><article><h3>What this version does not do</h3><p>Relative peer score: 40% contribution per costed job (revenue fallback where costs are not comparable), 35% observed quote acceptance, 25% estimated property headroom; missing signals reweight. Minimum 10 completed jobs and two eligible signals; cost, quote and property coverage rules apply. Contribution excludes overhead and marketing; revenue is not cash collected. No demand or ROI prediction, automatic ads or outreach.</p></article></div></div></section>
+<section class="guide-cta"><div class="wrap"><div><h2>Try GrowIQ free.</h2><p>Start with the fictional sample. See whether it solves a real problem for your business.</p></div><div class="actions"><a class="btn navy" href="growiq.html">Launch GrowIQ →</a><a class="btn ghost" href="GK3-growiq-guide.pdf" download>Download PDF guide ↓</a></div></div></section>
+</main>
+<footer class="footer">
+<div class="wrap">
+<div class="footergrid">
+<div>
+<a href="../" class="wordmark" aria-label="GK3 home">GK<b>3</b>
+</a>
+<p>
+<strong>MARKETING &amp; INTELLIGENCE</strong>
+<br>Growth through partnership. Intelligence through connection.</p>
+<p>Charleston, South Carolina</p>
+</div>
+<div>
+<h3>Explore</h3>
+<a href="../local/">GK3 Local</a>
+<a href="../intelligence/">GK3 Intelligence</a>
+<a href="../labs/">GK3 Labs</a>
+<a href="../intelligence-agent.html">Intelligence Agent</a>
+<a href="growiq.html">GrowIQ</a><a href="dataready.html">DataReady</a>
+</div>
+<div>
+<h3>Connect</h3>
+<a href="../partners/">GK3 Partners</a>
+<a href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3</a>
+<a href="../local/#rewards">Local rewards</a>
+</div>
+</div>
+<div class="copyright">© <span class="year">2026</span> Gold Key Partners LLC. All rights reserved.</div>
+</div>
+</footer>
+<dialog id="contact-dialog" aria-labelledby="contact-title">
+<button class="close" data-close aria-label="Close" type="button">×</button>
+<h2 id="contact-title">What would you like to explore?</h2>
+<p>Choose a path to discover the right opportunity for you.</p>
+<div class="chooser">
+<a href="../local/">Local marketing &amp; sponsorship</a>
+<a href="../intelligence/">Business intelligence</a>
+<a href="../labs/">AI agents &amp; technology</a>
+<a href="../partners/">Partner opportunities</a>
+</div>
+<a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Contact GK3 directly</a>
+</dialog>
+
+<script src="../assets/app.js" defer></script></body></html>
