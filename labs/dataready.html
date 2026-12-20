@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data:; worker-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DataReady | GK3 Labs — CRM Preparation &amp; Activation</title>
+<style>
+:root{--navy:#102a43;--deep:#0a2035;--gold:#d4a135;--gold-dark:#8a600d;--cream:#f7f5f0;--paper:#fffefa;--ink:#183248;--muted:#586c7c;--line:#dce4e8;--green:#276c53;--greenbg:#e9f4ed;--red:#98443d;--redbg:#fbeeed;--amber:#81570c;--amberbg:#fff5d9;--shadow:0 10px 30px #102a4310}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--cream);-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a,input,select{outline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #3476a6}a{color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.48}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-2px;line-height:1.04}h2{font-size:23px;letter-spacing:-.5px;line-height:1.22}h3{font-size:16px;line-height:1.3}small,.small{font-size:12px;color:var(--muted)}.muted{color:var(--muted)}.wrap{width:min(1240px,calc(100% - 52px));margin:auto}.head{background:var(--deep);color:white;border-bottom:3px solid var(--gold)}.top{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;gap:14px;align-items:center;text-decoration:none}.wordmark{font-size:32px;font-weight:780;letter-spacing:-2px;line-height:1}.wordmark span{color:var(--gold)}.brandtext{padding-left:14px;border-left:1px solid #ffffff44;font-size:13px;font-weight:650;letter-spacing:.2px}.top-right{display:flex;align-items:center;gap:14px}.top-note{font-size:12px;color:#c9d6df;display:flex;align-items:center;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:#75c89e}.button{border:1px solid transparent;border-radius:8px;background:var(--navy);color:white;padding:11px 17px;font-weight:650;display:inline-flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;white-space:normal;text-align:center}.button:hover:not(:disabled){filter:brightness(1.12)}.button.gold{background:var(--gold);color:var(--deep)}.button.ghost{background:transparent;border-color:var(--line);color:var(--ink)}.button.ghost:hover:not(:disabled){background:#eef2f3}.button.darkghost{background:transparent;border-color:#ffffff36;color:#eef5f8;font-weight:500;padding:7px 12px;font-size:13px}.button.smallbtn{padding:7px 11px;font-size:13px}.button.danger{background:var(--red)}.hero{background:var(--navy);color:white;padding:34px 0 35px}.hero-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:40px;align-items:center}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.65px;text-transform:uppercase;color:#f1c76d;margin-bottom:9px}.hero p{font-size:16px;color:#c9d8e3;margin-top:13px;max-width:650px}.hero-right{border-left:1px solid #ffffff25;padding-left:26px}.hero-right p{font-size:13px;line-height:1.6;margin-top:4px}.hero-right strong{color:white;font-size:14px;display:block}.hero-mini{display:flex;gap:11px;align-items:flex-start;margin-top:12px}.hero-mini:first-child{margin-top:0}.hero-mini b{color:var(--gold);font-weight:800}.stepbar{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.step{border:0;background:transparent;text-align:left;padding:14px 10px;color:var(--muted);display:flex;gap:10px;align-items:center;border-bottom:3px solid transparent}.step[aria-current=step]{color:var(--navy);font-weight:700;border-bottom-color:var(--gold)}.step .num{display:grid;place-items:center;width:26px;height:26px;border:1px solid var(--line);border-radius:50%;font-size:12px;flex:none}.step[aria-current=step] .num{background:var(--navy);color:white;border-color:var(--navy)}.step.done .num{background:var(--greenbg);color:var(--green);border-color:#b7d8c6}.main{padding:29px 0 60px;min-height:60vh}.page{display:none}.page.active{display:block}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:19px}.section-head p{color:var(--muted);margin-top:5px;font-size:14px}.grid2{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:23px}.panel h2{margin-bottom:8px}.panel h3{margin-bottom:7px}.panel p{color:var(--muted);font-size:14px}.panel+ .panel{margin-top:16px}.grid2>.panel+.panel{margin-top:0}.rule{height:1px;background:var(--line);margin:19px 0}.drop{border:2px dashed #a7bbc9;background:#f3f7f8;min-height:146px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:19px;cursor:pointer;transition:.15s}.drop.hover{border-color:var(--gold-dark);background:#fff7db}.drop b{font-size:17px}.drop small{margin-top:5px}.drop .plus{line-height:1;font-size:30px;color:var(--navy);font-weight:400;margin-bottom:5px}.file-list{display:flex;flex-direction:column;gap:8px;margin:13px 0}.file-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;background:#f5f7f7;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere}.file-row strong{font-size:13px;display:block}.file-row span{font-size:12px;color:var(--muted)}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:14px}.check{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:var(--ink);line-height:1.45}.check input{margin:3px 0 0;accent-color:var(--navy);width:17px;height:17px;flex:none}.notice{border:1px solid #d3e1e5;background:#eff6f7;border-radius:8px;padding:13px 15px;color:var(--ink);font-size:13px;line-height:1.55}.notice.warn{background:var(--amberbg);border-color:#e8d7a2;color:#67470c}.notice.ok{background:var(--greenbg);border-color:#c5ddcb;color:var(--green)}.notice.error{background:var(--redbg);border-color:#e7c1bd;color:var(--red)}.notice strong{display:block;margin-bottom:3px}.notice a{text-decoration:underline}.mini-list{margin:12px 0 0;padding:0;list-style:none}.mini-list li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.mini-list li:last-child{border:none}.mini-list b{color:var(--navy)}.tag{display:inline-flex;align-items:center;gap:5px;border-radius:999px;background:#e8eef1;color:var(--navy);font-size:11px;padding:4px 9px;font-weight:650;white-space:nowrap}.tag.demo{background:var(--amberbg);color:var(--amber)}.tag.ok{background:var(--greenbg);color:var(--green)}.tag.warn{background:var(--amberbg);color:var(--amber)}.tag.bad{background:var(--redbg);color:var(--red)}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600}.field small{font-weight:400}.field input,.field select,select,input[type=text],input[type=date],input[type=number]{min-width:0;border:1px solid #bccbd4;border-radius:7px;padding:10px 11px;background:white;color:var(--navy);width:100%;font-size:13px}.field input:focus,.field select:focus{border-color:#527c99}.field select{height:41px}.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px 14px;margin-top:17px}.map-file{margin-top:15px}.map-file summary{cursor:pointer;font-size:15px;font-weight:700;padding:7px 0;overflow-wrap:anywhere}.map-file .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0}.preview-box{margin:13px 0}.table-scroll{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:8px}.table-scroll table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;white-space:normal}.table-scroll th{background:#edf2f4;color:var(--navy);font-weight:700;white-space:nowrap}.table-scroll td,.table-scroll th{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}.table-scroll td{max-width:240px;overflow-wrap:anywhere}.table-scroll tr:last-child td{border-bottom:0}.table-scroll tbody tr:hover{background:#f1f5f6}.subhead{font-size:13px;color:var(--muted);margin-top:5px}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.metric{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:17px 18px;min-height:105px;box-shadow:var(--shadow)}.metric .label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;color:var(--muted)}.metric .value{font-size:32px;line-height:1.3;letter-spacing:-1.4px;font-variant-numeric:tabular-nums;font-weight:720;color:var(--navy)}.metric .detail{font-size:12px;color:var(--muted)}.metric.accent{background:var(--navy);border-color:var(--navy)}.metric.accent .label,.metric.accent .detail{color:#d4e4ec}.metric.accent .value{color:#f7d083}.result-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}.rtab{background:#e8edef;color:var(--navy);border:1px solid transparent;border-radius:7px;padding:9px 13px;font-size:13px;font-weight:650}.rtab[aria-selected=true]{background:var(--navy);color:white}.result-pane{display:none}.result-pane.active{display:block}.barrow{display:grid;grid-template-columns:160px minmax(0,1fr) 55px;align-items:center;gap:9px;padding:7px 0;font-size:13px}.bar{height:9px;background:#e9eef0;border-radius:10px;overflow:hidden}.bar b{display:block;background:#547b99;height:100%;border-radius:10px}.bar b.goldbar{background:var(--gold)}.barrow strong{text-align:right;font-size:12px;white-space:nowrap}.issue-list{margin-top:10px;display:flex;flex-direction:column;gap:8px}.issue{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.issue:last-child{border-bottom:0}.issue b{font-variant-numeric:tabular-nums}.group{border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0;background:#fff}.group-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:9px}.group h3{margin:0}.group p{margin:8px 0}.pagination{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-top:12px;font-size:13px}.seg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.seg{padding:12px;border:1px solid var(--line);border-radius:8px;background:white;text-align:left;color:var(--ink);min-width:0}.seg[aria-pressed=true]{border:2px solid var(--gold-dark);padding:11px;background:#fff8e7}.seg strong{font-size:23px;display:block;font-weight:700;color:var(--navy)}.seg span{font-size:12px;color:var(--muted);display:block}.seg .segname{font-size:13px;font-weight:650;color:var(--navy)}.exports{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}.export-card{border:1px solid var(--line);border-radius:10px;padding:16px;background:white;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.export-card .button{margin-top:auto}.export-card p{font-size:13px}.export-card .count{font-size:12px;color:var(--muted)}.footer{border-top:1px solid var(--line);padding:20px 0;background:var(--paper);font-size:12px;color:var(--muted)}.foot-flex{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.statusbar{position:fixed;bottom:18px;right:18px;z-index:40;box-shadow:0 10px 50px #102a4333;background:var(--deep);color:white;border:1px solid #446477;border-radius:10px;padding:13px 16px;max-width:min(420px,calc(100vw - 36px));display:none;align-items:center;gap:12px;font-size:13px}.statusbar.show{display:flex}.spin{width:17px;height:17px;border:2px solid #ffffff45;border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite;flex:none}@keyframes spin{to{transform:rotate(360deg)}}.hide{display:none!important}.errorbox{margin-bottom:14px}.label-muted{font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);font-weight:700}.numberline{display:flex;gap:13px;align-items:center;flex-wrap:wrap}.nowrap{white-space:nowrap}.inline-field{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}.inline-field select{width:auto;min-width:130px}.inline-field input{width:90px}.hint{padding-top:10px;color:var(--muted);font-size:12px}.spacer{margin-top:14px}
+@media(max-width:950px){.hero-grid{grid-template-columns:1fr}.hero-right{display:none}.grid2{grid-template-columns:1fr}.map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-grid{grid-template-columns:repeat(2,1fr)}.wrap{width:calc(100% - 34px)}}
+@media(max-width:600px){.wrap{width:calc(100% - 24px)}.top{height:60px}.brandtext{font-size:11px;padding-left:10px}.wordmark{font-size:27px}.top-note{display:none}.top-right{gap:5px}.button.darkghost{padding:6px 9px;font-size:12px}.hero{padding:26px 0}.hero p{font-size:14px}.step{padding:12px 3px;font-size:11px;gap:5px}.step .num{width:20px;height:20px;font-size:10px}.steps{gap:0}.main{padding:20px 0 40px}.section-head{flex-direction:column;gap:8px}.panel{padding:16px;border-radius:10px}.metric{padding:12px}.metric-grid{gap:8px}.metric .value{font-size:27px}.metric .label{font-size:10px}.form-grid,.map-grid,.exports{grid-template-columns:1fr}.seg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.barrow{grid-template-columns:112px minmax(0,1fr) 43px;font-size:12px}.barrow strong{font-size:11px}.result-tabs{gap:5px}.rtab{padding:8px 9px;font-size:12px}.file-row{padding:9px}.hero h1{letter-spacing:-1px}.footer .foot-flex{gap:5px}.statusbar{bottom:10px;right:10px}.panel .button{max-width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="head"><div class="wrap top"><div class="brand"><div class="wordmark">GK<span>3</span></div><div class="brandtext">LABS<br><span style="font-weight:400;color:#c9d6df">Marketing &amp; Intelligence</span></div></div><div class="top-right"><span class="top-note"><span class="dot"></span> Local processing</span><button class="button darkghost" id="reset">Clear session</button></div></div></header>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Agent 003 · V1.0 Beta</div><h1>DataReady<span style="color:var(--gold)">.</span></h1><p>Turn fragmented customer records into clean, reviewable data and permission-aware growth campaign candidates.</p></div><div class="hero-right"><div class="hero-mini"><b>✓</b><div><strong>Prepare, not just analyze</strong><p>Normalize records, reconcile duplicates and generate usable files.</p></div></div><div class="hero-mini"><b>✓</b><div><strong>Keep your data under your control</strong><p>No server upload, paid AI API or external CRM connection in this beta.</p></div></div></div></div></section>
+<nav class="stepbar" aria-label="Preparation steps"><div class="wrap steps"><button class="step" data-page="1" aria-current="step"><span class="num">1</span>Import</button><button class="step" data-page="2" disabled><span class="num">2</span>Map &amp; configure</button><button class="step" data-page="3" disabled><span class="num">3</span>Analyze &amp; review</button><button class="step" data-page="4" disabled><span class="num">4</span>Export</button></div></nav>
+<main class="wrap main" id="main">
+<div id="error" class="notice error errorbox hide" role="alert"></div>
+<section class="page active" id="page1">
+<div class="section-head"><div><h2>Start with customer data</h2><p>Use a CSV or TSV export from a CRM, POS system or spreadsheet, or explore the simulated demo.</p></div><button class="button ghost" id="demo">Load sample data</button></div>
+<div class="grid2"><div class="panel">
+<h3>Contact records</h3><p>Choose one or more files from the same organization. Original files are never modified.</p>
+<input id="contacts" type="file" accept=".csv,.tsv,.txt" multiple hidden>
+<div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose customer CSV or TSV files"><span class="plus" aria-hidden="true">+</span><b>Choose files or drop here</b><small>CSV / TSV · UTF-8 · up to 8 total files and 25 MB combined</small></div>
+<div class="file-list" id="file-list"></div>
+<h3>Suppression lists <span class="small">(optional)</span></h3><p>Include lists of opt-outs or do-not-contact records. Matches are blocked conservatively across channels.</p><input type="file" id="suppression" accept=".csv,.tsv,.txt" multiple hidden><div class="controls"><button class="button ghost smallbtn" id="addSupp">+ Add suppression file</button></div>
+<div class="rule"></div>
+<label class="check"><input type="checkbox" id="authorized"><span>I am authorized to process these files for this organization. I have removed sensitive and unnecessary fields and will not upload medical, payment, legal case, password or other highly sensitive records.</span></label>
+<div class="controls"><button class="button gold" id="load" disabled>Continue to field mapping →</button><span class="small" id="load-hint">Add at least one contact file.</span></div>
+</div><aside class="panel"><h3>What you'll get</h3><ul class="mini-list"><li><b>Data health report</b><br><span class="small">See missing fields, format problems and duplicate candidates.</span></li><li><b>Cleaned master</b><br><span class="small">Standardized, source-traceable contact records.</span></li><li><b>Campaign candidates</b><br><span class="small">Separate email and SMS eligibility, with uncertain records excluded.</span></li><li><b>Agent 001 snapshot</b><br><span class="small">A compatible customer-level intelligence export.</span></li></ul><div class="rule"></div><div class="notice"><strong>Privacy by design</strong>Files are processed in a local browser worker. Customer data is not saved by this page. Keep exports secure. This beta has not completed an independent production security review; use simulated or appropriately redacted data first.</div></aside></div></section>
+<section class="page" id="page2"><div class="section-head"><div><h2>Map &amp; configure your data</h2><p>Confirm the suggested columns and processing rules. Unmapped fields stay in your original files.</p></div><span class="tag hide" id="source-label">Sample data</span></div>
+<div class="panel"><h3>Processing settings</h3><div class="form-grid spacer">
+<label class="field">Phone / postal format<select id="region"><option value="US">United States (10-digit / +1)</option><option value="INTL">International (explicit + country code only)</option></select><small>Checks format only; not ownership or deliverability.</small></label>
+<label class="field">Date format<select id="datefmt"><option value="ISO">ISO YYYY-MM-DD only (safest)</option><option value="MDY">US MM/DD/YYYY + ISO</option><option value="DMY">DD/MM/YYYY + ISO</option></select><small>Ambiguous dates are not automatically inferred.</small></label>
+<label class="field">Report reference date<input id="asof" type="date"><small>Used for all recency segments.</small></label>
+<label class="field">Campaign purpose<input id="purpose" type="text" maxlength="100" value="Own-business marketing"><small>One organization and one documented purpose per run.</small></label>
+</div><div class="rule"></div>
+<label class="check"><input id="attest" type="checkbox"><span>I verified the mapped email and SMS opt-in columns are documented permissions for the applicable channel, organization and purpose above, and supplied current suppression lists where available. Unknown permissions remain excluded. This does not authorize sending.</span></label><div class="hint">Leave unchecked for cleaning and analytics only. A generic marketing flag never creates email or SMS eligibility.</div></div>
+<div class="panel"><div class="section-head" style="margin-bottom:4px"><div><h3>Column mappings</h3><p>Only map attributes that are actually present. Do not map a name as an identifier.</p></div><label class="check"><input type="checkbox" id="showMapPreview">Show local raw preview</label></div><div id="maps"></div></div>
+<div class="controls"><button class="button ghost" id="backImport">← Back to import</button><button class="button gold" id="run">Analyze &amp; clean →</button></div>
+</section>
+<section class="page" id="page3"><div class="section-head"><div><h2>Your data readiness report</h2><p id="context"></p></div><div class="controls" style="margin-top:0"><button class="button ghost smallbtn" id="editMap">Edit mappings</button><button class="button gold smallbtn" id="goExport">Export files →</button></div></div>
+<div id="result-warnings"></div>
+<div id="metrics" class="metric-grid"></div>
+<div class="result-tabs" role="tablist" aria-label="Analysis views"><button role="tab" class="rtab" data-pane="overview" aria-selected="true">Overview</button><button role="tab" class="rtab" data-pane="review" aria-selected="false">Review matches <span id="matchBadge"></span></button><button role="tab" class="rtab" data-pane="campaign" aria-selected="false">Campaign builder</button><button role="tab" class="rtab" data-pane="records" aria-selected="false">Records</button></div>
+<div id="pane-overview" class="result-pane active">
+<div class="grid2"><div class="panel"><h3>Data coverage</h3><p>Fields present after normalization. Missing fields are not invented.</p><div class="spacer" id="coverage"></div><div class="rule"></div><h3>Reconciliation</h3><p>Every source contact row is accounted for, including consolidated rows.</p><div id="reconcile"></div></div><div class="panel"><h3>Issues to resolve</h3><p>Individual records may have multiple issues. Totals can overlap.</p><div id="issues" class="issue-list"></div><div class="rule"></div><h3>Next steps</h3><div id="recommendations" class="mini-list"></div></div></div>
+</div>
+<div id="pane-review" class="result-pane"><div class="panel"><div class="section-head"><div><h3>Potential duplicate groups</h3><p>Exact repeated rows with the same source ID are consolidated. All other matches are review-only. No fuzzy or transitive automatic merges.</p></div><label class="check"><input id="revealReview" type="checkbox">Show contact details</label></div><div class="notice warn"><strong>Review before merging</strong>Only compatible groups can be explicitly merged. Conflicting IDs, differing mapped values and overlapping groups must be corrected in the source file and reanalyzed. Unresolved shared identities are excluded from campaign and import candidate exports.</div><div id="match-groups"></div><div class="pagination" id="group-pages"></div></div></div>
+<div id="pane-campaign" class="result-pane"><div class="panel"><div class="section-head"><div><h3>Build a campaign candidate list</h3><p>Choose a channel and a rule. Nothing is sent; this prepares an approved export for your marketing tool.</p></div><label class="inline-field">Channel <select id="channel"><option value="email">Email</option><option value="sms">SMS</option></select></label></div>
+<div id="permission-notice"></div><div id="permissions" class="spacer"></div><div class="rule"></div>
+<div class="form-grid"><label class="field">Dormant after (days)<input id="dormant" type="number" min="1" max="3650" value="180"></label><label class="field">Recent within (days)<input id="recent" type="number" min="1" max="3650" value="90"></label><label class="field">Loyal: minimum purchases<input id="loyal" type="number" min="1" max="1000000" value="3"></label><label class="field">High value: recorded lifetime USD<input id="highvalue" type="number" min="1" max="1000000000" value="500"></label></div><div class="controls"><button class="button ghost smallbtn" id="updateRules">Apply thresholds</button><span class="small">Only records with the relevant known activity, spend or plan field qualify for an applicable segment.</span></div><div id="segments" class="seg-grid"></div><div class="notice" id="selected-segment"></div><div class="controls"><button class="button gold" id="downloadCampaign">Download selected candidates</button><button class="button ghost" id="viewCampaign">Preview candidates</button></div></div></div>
+<div id="pane-records" class="result-pane"><div class="panel"><div class="section-head"><div><h3>Normalized records</h3><p>Local preview before download. Invalid contact values are blanked in the normalized output and flagged; originals remain unchanged.</p></div><label class="check"><input type="checkbox" id="revealRecords">Show contact details</label></div><label class="inline-field">Filter <select id="recordMode"><option value="all">All normalized records</option><option value="review">Records with issues / review</option><option value="eligible">Selected campaign candidates</option></select></label><div class="table-scroll spacer" id="records-table"></div><div id="record-pages" class="pagination"></div></div></div>
+</section>
+<section class="page" id="page4"><div class="section-head"><div><h2>Prepare your output files</h2><p>Download only what is needed for the approved business purpose.</p></div><button class="button ghost" id="backResults">← Back to report</button></div><div class="panel"><div class="notice warn"><strong>Check destination before importing</strong>These are normalized CSV candidates, not a verified RepeatAce import or a live CRM integration. Spreadsheet-oriented exports apostrophe-prefix formula-like values. The direct-import candidate and campaign files preserve validated-format international phone numbers; use them directly in the target system rather than opening them in a spreadsheet first. Check destination mapping and formatting. Do not upload customer data to your public GitHub repository.</div><div id="export-grid" class="exports"></div></div></section>
+</main><footer class="footer"><div class="wrap foot-flex"><span><strong>GK3 Labs</strong> · DataReady 003 · Experimental V1.0</span><span>Rules-based processing · No AI API · No automatic messaging</span></div></footer>
+<div class="statusbar" id="status" role="status" aria-live="polite"><span class="spin" id="spinner"></span><span id="statusText">Working…</span><button class="button darkghost smallbtn" id="cancel">Cancel &amp; clear</button></div>
+<script type="text/plain" id="engine">'use strict';
+// DataReady V1.0: a deterministic, local-only contact-preparation engine.
+// This file is bundled into a Web Worker in the standalone HTML.
+const LIMIT={bytes:25*1024*1024,rows:100000,cols:100,cells:2000000,field:20000,files:8};
+const F=[
+ ['id','Source customer ID',['customerid','clientid','contactid','guestid','recordid','id']],
+ ['first','First name',['firstname','givenname','first']],
+ ['last','Last name',['lastname','surname','familyname','last']],
+ ['name','Full name',['fullname','customername','clientname','contactname','name']],
+ ['email','Email address',['email','emailaddress','primaryemail','customeremail','clientemail']],
+ ['phone','Phone number',['phone','phonenumber','mobile','mobilephone','cellphone','primaryphone','customerphone']],
+ ['city','City',['city','mailingcity','billingcity']],
+ ['state','State / province',['state','province','region','billingstate']],
+ ['zip','Postal / ZIP code',['zip','zipcode','postalcode','billingzip','mailingzip']],
+ ['branch','Business branch',['businesslocation','branch','store','storename','locationname']],
+ ['signup','Created / signup date',['createddate','createdat','signup','signupdate','datecreated','registrationdate']],
+ ['activity','Last purchase / completed activity',['lastactivitydate','lastpurchasedate','lastservicedate','lastvisitdate','lastorderdate','lastcompletedjobdate','lastactivity']],
+ ['count','Lifetime purchases / completed jobs',['completedjobs','jobscompleted','purchasecount','visitcount','ordercount','totalorders','visits']],
+ ['spend','Lifetime spend (USD)',['lifetimespend','totalspend','totalspent','lifetimevalue','totalrevenue']],
+ ['service','Last service category',['lastservicecategory','servicecategory','lastservice','servicetype']],
+ ['maintenance','Maintenance plan status',['maintenanceplanstatus','maintenanceagreement','maintenanceplan']],
+ ['emailPerm','Email marketing permission',['emailmarketingpermission','emailpermission','emailconsent','emailoptin','emailsubscriptionstatus','emailsubscribed']],
+ ['smsPerm','SMS marketing permission',['smsmarketingpermission','smspermission','smsconsent','smsoptin','smssubscribed','textoptin']],
+ ['genericPerm','Unspecified marketing status (not channel consent)',['marketingconsent','marketingpermission','marketingstatus','consent','optin','subscribed']],
+];
+const keys=F.map(f=>f[0]); const labels=Object.fromEntries(F.map(f=>[f[0],f[1]]));
+const norm=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[^a-z0-9]/g,'');
+const trim=s=>String(s??'').trim();
+const rawControl=s=>/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/.test(s);
+const unsafePrefix=s=>/^[\s\uFEFF\u200B]*[=+\-@\t\r\n]/.test(String(s??''));
+const cmp=(a,b)=>a===b?0:a<b?-1:1;
+function detectDelimiter(s){
+ let counts={',':0,'\t':0,';':0},q=false;
+ for(let i=0;i<s.length;i++){let c=s[i];if(c==='"'){if(q&&s[i+1]==='"'){i++;continue}q=!q}else if(!q){if(c==='\r'||c==='\n')break;if(c in counts)counts[c]++}}
+ return Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0];
+}
+function parse(text,delimiter){
+ text=String(text).replace(/^\uFEFF/,'');if(!text.trim())throw Error('This file is empty.');
+ if(text.includes('\0'))throw Error('Binary or unsupported text encoding. Export as UTF-8 CSV.');
+ let d=delimiter||detectDelimiter(text),rows=[],row=[],field='',state=0,cells=0,physical=1,start=1;
+ // state 0 unquoted/start, 1 quoted, 2 closing quote.
+ function pushField(){if(field.length>LIMIT.field)throw Error('A field exceeds the 20,000 character limit.');row.push(field);field='';state=0;if(row.length>LIMIT.cols)throw Error('More than 100 columns. Export a smaller field set.')}
+ function pushRow(){pushField();if(row.some(v=>v!=='')){rows.push({cells:row,line:start});cells+=row.length;if(rows.length>LIMIT.rows+1||cells>LIMIT.cells)throw Error('Dataset exceeds the row/cell safety limit. Split it into smaller files.')}row=[];start=physical+1;}
+ for(let i=0;i<text.length;i++){
+  let c=text[i];
+  if(state===1){if(c==='"'){if(text[i+1]==='"'){field+='"';i++}else state=2}else{field+=c;if(c==='\n')physical++;} }
+  else if(c===d){pushField()}
+  else if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;pushRow();physical++}
+  else if(state===2){if(c===' '||c==='\t'&&d!=='\t')continue;throw Error('Unexpected text after a closing quote near line '+physical+'.')}
+  else if(c==='"'){if(field!=='')throw Error('Unexpected quote near line '+physical+'.');state=1}
+  else field+=c;
+  if(field.length>LIMIT.field)throw Error('A field exceeds the 20,000 character limit.');
+ }
+ if(state===1)throw Error('Unclosed quoted field near line '+start+'.');
+ if(row.length||field.length||state===2)pushRow();
+ if(!rows.length)throw Error('No header row detected.');
+ const header=rows.shift().cells.map(v=>trim(v));
+ if(!header.some(Boolean))throw Error('Header row is empty.');
+ if(!rows.length)throw Error('The file contains a header but no data records.');
+ for(const r of rows)if(r.cells.length!==header.length)throw Error('Column count mismatch near line '+r.line+': expected '+header.length+', found '+r.cells.length+'. Correct the CSV and try again.');
+ let blocked=header.filter(h=>/^(ssn|socialsecurity(number)?|creditcard(number)?|cardnumber|cvv|cvc|bankaccount(number)?|routingnumber|passport(number)?|medicalrecord(number)?|diagnosis|patientnotes|legalcasenotes|password|apikey|accesstoken|secrettoken|dateofbirth|dob)$/i.test(norm(h)));
+ if(blocked.length)throw Error('Potentially sensitive column detected: '+blocked.join(', ')+'. Remove it before processing.');
+ return {header,rows,delimiter:d,cellCount:cells};
+}
+function suggestions(header,role){
+ const result={},used=new Set;
+ const defs=role==='suppression'?F.filter(f=>['email','phone'].includes(f[0])):F;
+ for(const [k,_,aliases] of defs){let hits=header.map((h,i)=>aliases.includes(norm(h))?i:-1).filter(i=>i>=0&&!used.has(i));result[k]=hits.length===1?hits[0]:-1;if(hits.length===1)used.add(hits[0]);}
+ return result;
+}
+function email(v){let s=trim(v);if(!s)return {value:'',status:'missing'};if(s.length>254||rawControl(s)||!/^[-a-zA-Z0-9.!#$%&'*+/=?^_`{|}~]+@[a-zA-Z0-9](?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?\.[a-zA-Z]{2,63}$/.test(s)||s.includes('..')||s.split('@')[0].length>64||s.split('@')[0].startsWith('.')||s.split('@')[0].endsWith('.')||s.split('@')[1].split('.').some(x=>x.startsWith('-')||x.endsWith('-')||x.length>63)||unsafePrefix(s))return{value:'',status:'invalid'};return{value:s.split('@')[0]+'@'+s.split('@')[1].toLowerCase(),status:'valid'};}
+function phone(v,region){let s=trim(v);if(!s)return{value:'',status:'missing'};if(!/^[+\d() .\-]+$/.test(s)||rawControl(s))return{value:'',status:'invalid'};let n=s.replace(/\D/g,'');let out='';if(s[0]==='+'&&s.lastIndexOf('+')===0&&/^[1-9]\d{7,14}$/.test(n))out='+'+n;else if(!s.includes('+')&&region==='US'&&/^[2-9]\d{2}[2-9]\d{6}$/.test(n))out='+1'+n;else if(!s.includes('+')&&region==='US'&&/^1[2-9]\d{2}[2-9]\d{6}$/.test(n))out='+'+n;return{value:out,status:out?'valid':'invalid'};}
+function date(v,fmt){let s=trim(v);if(!s)return{value:'',status:'missing'};let y,m,d,a;
+ if((a=s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ][0-9:.+\-Z]+)?$/))){[,y,m,d]=a}
+ else if((a=s.match(/^(\d{1,2})[/-](\d{1,2})[/-](\d{4})$/))&&fmt!=='ISO'){y=a[3];m=fmt==='MDY'?a[1]:a[2];d=fmt==='MDY'?a[2]:a[1]}
+ else return{value:'',status:'invalid'};
+ let dt=new Date(Date.UTC(+y,+m-1,+d));if(+y<1900||+y>2200||dt.getUTCFullYear()!==+y||dt.getUTCMonth()+1!==+m||dt.getUTCDate()!==+d)return{value:'',status:'invalid'};
+ return{value:dt.toISOString().slice(0,10),status:'valid'};
+}
+function number(v,integer){let s=trim(v);if(!s)return{value:'',status:'missing'};if(!/^\$?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?$/.test(s))return{value:'',status:'invalid'};let n=Number(s.replace(/[$,]/g,''));if(!Number.isFinite(n)||n<0||n>1e12||(integer&&(!Number.isInteger(n)||s.startsWith('$'))))return{value:'',status:'invalid'};return{value:String(n),status:'valid'}}
+function permission(v){let s=norm(v);if(['yes','true','1','optin','optedin','subscribed','allowed','consented','granted','affirmative'].includes(s))return'allowed';if(['no','false','0','unsubscribe','unsubscribed','optout','optedout','denied','revoked','suppressed','blocked','donotcontact','dnc'].includes(s))return'blocked';return'unknown';}
+function validateMap(f,m){let vals=Object.values(m).filter(x=>Number.isInteger(x)&&x>=0);if(vals.some(i=>i>=f.parsed.header.length)||new Set(vals).size!==vals.length)throw Error('Columns must be mapped once, to an existing field.');if(f.role==='contacts'&&![m.id,m.email,m.phone,m.name,m.first,m.last].some(i=>Number.isInteger(i)&&i>=0))throw Error('Map at least one identity field for '+f.name+'.');if(f.role==='suppression'&&![m.email,m.phone].some(i=>Number.isInteger(i)&&i>=0))throw Error('Map email or phone for the suppression file '+f.name+'.');}
+function prepareOne(f,row,index,cfg){
+ const m=f.map,get=k=>Number.isInteger(m[k])&&m[k]>=0?row.cells[m[k]]:'';
+ const values={},flags=[],fixes=[];
+ for(const k of keys){
+  const orig=get(k); let v=trim(orig);
+  if(rawControl(v)){flags.push('control_character_'+k);v=v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g,'');}
+  if(['first','last','name','city','state','branch','service','maintenance'].includes(k))v=v.replace(/\s+/g,' ');
+  if(k==='email'||k==='phone'||k==='signup'||k==='activity'||k==='count'||k==='spend'){
+    const r=k==='email'?email(v):k==='phone'?phone(v,cfg.region):k==='signup'||k==='activity'?date(v,cfg.dateFormat):number(v,k==='count');
+    if(r.status==='invalid')flags.push('invalid_'+k);v=r.value;
+  }
+  if(['emailPerm','smsPerm','genericPerm'].includes(k))v=permission(v);
+  if(k==='zip'&&v){if(/^\d{5}-\d{4}$/.test(v)){/* keep precise string */}else if(cfg.region==='US'&&!/^\d{5}$/.test(v))flags.push('check_zip');}
+  if(!['emailPerm','smsPerm','genericPerm'].includes(k)&&orig!==v&&v!=='')fixes.push(k);
+  if(!['phone','emailPerm','smsPerm','genericPerm'].includes(k)&&unsafePrefix(v))flags.push('spreadsheet_prefix_'+k);
+  values[k]=v;
+ }
+ if(!values.id&&!values.email&&!values.phone)flags.push('no_stable_identifier');
+ if(!values.email&&!values.phone)flags.push('no_valid_channel');
+ if(values.activity&&values.signup&&values.activity<values.signup)flags.push('activity_before_signup');
+ if(values.activity&&values.activity>cfg.asOf)flags.push('future_activity');
+ if(values.signup&&values.signup>cfg.asOf)flags.push('future_signup');
+ if(values.genericPerm==='blocked')flags.push('generic_suppression');
+ // Source identifiers are case-sensitive; never match IDs across files without
+ // explicitly shared namespace. Generated IDs are session-only.
+ return {key:'DR-'+f.index+'-'+String(index+1).padStart(6,'0'),scope:f.scope||'file-'+f.index,values,flags,fixes,refs:[{file:f.name,line:row.line,sourceId:values.id}],state:'active',parents:[]};
+}
+function matchKeyEmail(v){return v?String(v).toLowerCase():''} // candidate only, not automatic identity resolution
+function combinePermission(a,b){if(a==='blocked'||b==='blocked')return'blocked';if(a==='allowed'&&b==='allowed')return'allowed';return'unknown'}
+const identityFields=keys.filter(k=>!['emailPerm','smsPerm','genericPerm'].includes(k));
+function identicalRawKey(f,row,rec){return rec.values.id?JSON.stringify([rec.values.id,row.cells]):'';}
+function build(files,cfg,emit=()=>{}){
+ let records=[],ledger=[],duplicateRows=0,suppEmails=new Set,suppPhones=new Set,suppressionRows=0,suppressionInvalid=0;
+ let total=0;for(const f of files){validateMap(f,f.map);total+=f.parsed.rows.length;}if(total>LIMIT.rows)throw Error('Combined dataset exceeds 100,000 rows.');
+ for(const f of files.filter(f=>f.role==='suppression')){
+  for(const row of f.parsed.rows){suppressionRows++;let e=email(row.cells[f.map.email]),p=phone(row.cells[f.map.phone],cfg.region);if(e.value)suppEmails.add(matchKeyEmail(e.value));if(p.value)suppPhones.add(p.value);if(!e.value&&!p.value||e.status==='invalid'||p.status==='invalid')suppressionInvalid++;}
+ }
+ for(const f of files.filter(f=>f.role==='contacts')){
+  let seen=new Map;
+  for(let i=0;i<f.parsed.rows.length;i++){
+   const row=f.parsed.rows[i],r=prepareOne(f,row,i,cfg),k=identicalRawKey(f,row,r);
+   if(k&&seen.has(k)){let previous=seen.get(k);previous.refs.push(...r.refs);duplicateRows++;ledger.push({key:r.key,into:previous.key,action:'exact_duplicate',refs:r.refs});continue;}
+   if(k)seen.set(k,r);records.push(r);
+  }
+  emit('Prepared '+records.length.toLocaleString()+' normalized records');
+ }
+ if(!records.length)throw Error('Add at least one contact file.');
+ let state={records,ledger,duplicateRows,suppEmails,suppPhones,suppressionRows,suppressionInvalid,sourceRows:files.filter(x=>x.role==='contacts').reduce((a,f)=>a+f.parsed.rows.length,0),cfg,manualMerges:0,reviewed:new Set()};
+ refresh(state);return state;
+}
+function groupsFor(records){
+ const ix=new Map;
+ for(const r of records){
+  if(r.state!=='active')continue;
+  const v=r.values,add=(type,key,display)=>{if(!key)return;const mapKey=type+':'+key;if(!ix.has(mapKey))ix.set(mapKey,{type,display,list:[]});ix.get(mapKey).list.push(r);};
+  add('source ID',v.id?JSON.stringify([r.scope,v.id]):'',v.id);add('email',matchKeyEmail(v.email),v.email);add('phone',v.phone,v.phone);
+ }
+ const groups=[];const unique=new Map;
+ for(const g of ix.values()){
+  if(g.list.length<2)continue;
+  const signature=g.list.map(r=>r.key).sort().join('|');
+  if(unique.has(signature)){unique.get(signature).types.push(g.type);continue}
+  const conflicts=[];
+  // A source ID from a different namespace is evidence, not an identity match.
+  for(const k of identityFields.filter(x=>x!=='id')){
+   const distinct=new Set(g.list.map(r=>r.values[k]).filter(Boolean));
+   if(distinct.size>1)conflicts.push(k);
+  }
+  const scopedIds=new Set(g.list.filter(r=>r.values.id).map(r=>JSON.stringify([r.scope,r.values.id])));
+  if(scopedIds.size>1)conflicts.push('id');
+  const evidenceName=r=>r.values.name||[r.values.first,r.values.last].filter(Boolean).join(' ');
+  const allName=g.list.every(r=>evidenceName(r));
+  const compatible=conflicts.length===0 && (g.type==='source ID'||allName&&new Set(g.list.map(evidenceName)).size===1);
+  const entry={id:'G'+(groups.length+1),signature,types:[g.type],display:g.display,keys:g.list.map(r=>r.key),conflicts,compatible,list:g.list};
+  groups.push(entry);unique.set(signature,entry);
+ }
+ return groups;
+}
+function refresh(s){
+ const active=s.records.filter(r=>r.state==='active');s.groups=groupsFor(active);
+ let candidateKeys=new Set, memberships=new Map;
+ for(const g of s.groups)for(const k of g.keys){candidateKeys.add(k);memberships.set(k,(memberships.get(k)||0)+1)}
+ for(const g of s.groups)g.overlap=g.keys.some(k=>memberships.get(k)>1);
+ const rows=[];
+ for(const r of active){
+  const v=r.values;const hit=s.suppEmails.has(matchKeyEmail(v.email))||s.suppPhones.has(v.phone);
+  const shared=candidateKeys.has(r.key);
+  const globalBlocked=hit||v.genericPerm==='blocked';
+  const invalidIdentity=r.flags.some(x=>x==='no_stable_identifier'||x.startsWith('control_character_')||x.startsWith('spreadsheet_prefix_')||x==='activity_before_signup'||x==='future_activity'||x==='future_signup');
+  const importReady=!shared&&!invalidIdentity&&!r.flags.some(x=>['invalid_email','invalid_phone'].includes(x));
+  const callerScope=s.cfg.attest;
+  const emailState=globalBlocked||v.emailPerm==='blocked'?'blocked':!v.email?'missing':v.emailPerm==='allowed'&&callerScope?'allowed':'unknown';
+  const smsState=globalBlocked||v.smsPerm==='blocked'?'blocked':!v.phone?'missing':v.smsPerm==='allowed'&&callerScope?'allowed':'unknown';
+  // If a provided suppression file has bad/unmatchable fields, prevent any campaign
+  // export until the operator corrects and reruns; the clean master remains available.
+  const eligibleEmail=importReady&&emailState==='allowed'&&s.suppressionInvalid===0;
+  const eligibleSMS=importReady&&smsState==='allowed'&&s.suppressionInvalid===0;
+  r.review={shared,hit,globalBlocked,importReady,emailState,smsState,eligibleEmail,eligibleSMS};
+  rows.push(r);
+ }
+ s.active=rows;return s;
+}
+function mergeGroup(s,signature){
+ let g=s.groups.find(x=>x.signature===signature);if(!g||!g.compatible)throw Error('Only compatible, explicitly reviewed candidates may be merged. Conflicting or uncertain groups must be corrected in the source.');
+ // Never merge a subset when records also appear in a different group.
+ if(g.overlap)throw Error('Overlapping match evidence. Resolve these records in the source instead of merging transitively.');
+ let first=g.list[0];
+ for(let r of g.list.slice(1)){
+  for(const k of identityFields)if(!first.values[k])first.values[k]=r.values[k];
+  for(const k of ['emailPerm','smsPerm','genericPerm'])first.values[k]=combinePermission(first.values[k],r.values[k]);
+  first.refs.push(...r.refs);
+  first.flags=[...new Set([...first.flags,...r.flags])];first.fixes=[...new Set([...first.fixes,...r.fixes])];
+  r.state='merged';s.ledger.push({key:r.key,into:first.key,action:'reviewed_merge',refs:r.refs});s.manualMerges++;
+ }
+ // Recompute missing flags accurately, but retain invalid field evidence.
+ if(first.values.id||first.values.email||first.values.phone)first.flags=first.flags.filter(x=>x!=='no_stable_identifier');
+ if(first.values.email||first.values.phone)first.flags=first.flags.filter(x=>x!=='no_valid_channel');
+ refresh(s);return s;
+}
+function daysBetween(a,b){return a&&b?Math.floor((Date.parse(b)-Date.parse(a))/86400000):null}
+function matches(r,filter,cfg){let v=r.values,age=daysBetween(v.activity,cfg.asOf),cnt=v.count===''?null:+v.count,spend=v.spend===''?null:+v.spend;
+ if(filter==='all')return true;
+ if(filter==='dormant')return age!==null&&age>=cfg.dormant;
+ if(filter==='recent')return age!==null&&age>=0&&age<=cfg.recent;
+ if(filter==='loyal')return cnt!==null&&cnt>=cfg.loyal;
+ if(filter==='highvalue')return spend!==null&&spend>=cfg.highvalue;
+ if(filter==='maintenance')return /^(expired|inactive|not enrolled|none|no)$/i.test(v.maintenance)&&!!v.maintenance;
+ return false;
+}
+function metric(s,channel,filter){
+ let active=s.active,eligible=r=>channel==='sms'?r.review.eligibleSMS:r.review.eligibleEmail;
+ let eligibleRows=active.filter(eligible);
+ const issues={};for(let r of active){for(let f of r.flags)issues[f]=(issues[f]||0)+1;if(r.review.shared)issues.identity_candidate=(issues.identity_candidate||0)+1;if(r.review.hit)issues.suppression_match=(issues.suppression_match||0)+1;}
+ const categories={ready:0,review:0};for(let r of active)categories[r.review.importReady?'ready':'review']++;
+ const status={allowed:0,unknown:0,blocked:0,missing:0};for(let r of active)status[channel==='sms'?r.review.smsState:r.review.emailState]++;
+ const coverage={};for(let k of ['email','phone','activity','count','spend','zip','id'])coverage[k]=active.filter(r=>r.values[k]!=='').length;
+ return{sourceRows:s.sourceRows,active:active.length,exact:s.duplicateRows,manual:s.manualMerges,changed:active.filter(r=>r.fixes.length).length,ready:categories.ready,review:categories.review,groups:s.groups.length,eligible:eligibleRows.length,segment:eligibleRows.filter(r=>matches(r,filter,s.cfg)).length,coverage,status,issues:Object.entries(issues).sort((a,b)=>b[1]-a[1]),suppressionRows:s.suppressionRows,suppressionInvalid:s.suppressionInvalid,segments:Object.fromEntries(['all','dormant','recent','loyal','highvalue','maintenance'].map(f=>[f,eligibleRows.filter(r=>matches(r,f,s.cfg)).length]))};
+}
+function csvCell(v,preservePhone=false){let s=String(v??'');if(unsafePrefix(s)&&!(preservePhone&&/^\+[1-9]\d{7,14}$/.test(s)))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
+function csv(headers,rows,direct=false){return '\uFEFF'+[headers,...rows].map((r,ri)=>r.map((v,i)=>csvCell(v,direct&&ri>0&&headers[i]==='phone')).join(',')).join('\r\n');}
+const HEAD=['dataready_key','source_namespace','source_customer_id','first_name','last_name','full_name','email','phone','city','state','postal_code','business_location','signup_date','last_activity_date','purchase_count','lifetime_spend_usd','last_service_category','maintenance_plan_status','recorded_email_permission','recorded_sms_permission','unspecified_marketing_status','email_status','sms_status','ready_for_import','issues','source_rows'];
+function exportRow(r){let v=r.values;return[r.key,r.scope,v.id,v.first,v.last,v.name,v.email,v.phone,v.city,v.state,v.zip,v.branch,v.signup,v.activity,v.count,v.spend,v.service,v.maintenance,v.emailPerm,v.smsPerm,v.genericPerm,r.review.emailState,r.review.smsState,r.review.importReady?'yes':'review',[...r.flags,...(r.review.shared?['identity_candidate']:[]),...(r.review.hit?['suppression_match']:[])].join(';'),r.refs.map(x=>x.file+':'+x.line).join(';')]}
+function output(s,kind,channel,filter){
+ let selected=s.active;let data,name;
+ if(kind==='master'){data=csv(HEAD,selected.map(exportRow));name='DataReady_cleaned_master.csv'}
+ else if(kind==='ready'){selected=selected.filter(r=>r.review.importReady);data=csv(HEAD,selected.map(exportRow),true);name='DataReady_import_candidates.csv'}
+ else if(kind==='review'){selected=selected.filter(r=>!r.review.importReady||r.flags.length||r.review.emailState==='blocked'||r.review.smsState==='blocked');data=csv(HEAD,selected.map(exportRow));name='DataReady_review_only.csv'}
+ else if(kind==='campaign'){
+  if(!s.cfg.attest||s.suppressionInvalid)throw Error('Campaign export is blocked: confirm purpose-specific permission and fix suppression-file exceptions.');
+  selected=selected.filter(r=>(channel==='sms'?r.review.eligibleSMS:r.review.eligibleEmail)&&matches(r,filter,s.cfg));
+  if(!selected.length)throw Error('No eligible records in this segment.');
+  data=csv(['dataready_key','source_namespace','source_customer_id','first_name','last_name','full_name',channel==='sms'?'phone':'email','segment','permission_status','purpose','source_rows'],selected.map(r=>[r.key,r.scope,r.values.id,r.values.first,r.values.last,r.values.name,channel==='sms'?r.values.phone:r.values.email,filter,'documented_allowed',s.cfg.purpose,r.refs.map(x=>x.file+':'+x.line).join(';')]),true);name='DataReady_'+channel+'_'+filter+'_candidates.csv';
+ }else if(kind==='agent001'){
+  selected=selected.filter(r=>r.review.importReady);
+  data=csv(['customer_id','last_purchase_date','signup_date','purchase_count','lifetime_spend','business_location','marketing_permission'],selected.map(r=>[r.key,r.values.activity,r.values.signup,r.values.count,r.values.spend,r.values.branch,r.review.emailState==='blocked'||r.review.smsState==='blocked'?'no':'unknown']));
+  name='DataReady_Agent001_snapshot.csv';
+ }else if(kind==='ledger'){
+  // Exactly one ledger row per input contact row, including absorbed duplicates.
+  data=csv(['source_file','source_line','source_customer_id','output_key','outcome','applied_normalizations','flags'],selected.flatMap(r=>r.refs.map((x,i)=>[x.file,x.line,x.sourceId,r.key,i===0?(r.review.importReady?'import_candidate':'review_required'):'consolidated',r.fixes.join(';'),r.flags.join(';')])));name='DataReady_reconciliation_ledger.csv';
+ }else if(kind==='report'){
+  let m=metric(s,channel,filter);let rows=[['Purpose',s.cfg.purpose],['Reference date',s.cfg.asOf],['Channel',channel],['Permission attested',s.cfg.attest?'yes':'no'],['Contact source rows',m.sourceRows],['Remaining records',m.active],['Exact duplicate rows consolidated',m.exact],['Reviewed merges',m.manual],['Import candidates',m.ready],['Review required',m.review],['Identity candidate groups',m.groups],['Channel eligible candidates',m.eligible],['Selected segment candidates',m.segment],['Suppression records',m.suppressionRows],['Suppression errors',m.suppressionInvalid],...Object.entries(m.coverage).map(([k,v])=>['Coverage: '+k,v]),...Object.entries(m.status).map(([k,v])=>['Channel status: '+k,v]),...m.issues.map(([k,v])=>['Issue: '+k,v])];data=csv(['metric','value'],rows);name='DataReady_aggregate_quality_report.csv';
+ }else throw Error('Unknown export type.');
+ return {data,name,count:kind==='ledger'?s.sourceRows:kind==='report'?null:selected.length};
+}
+function demoFiles(){
+ const headers=['Customer ID','First Name','Last Name','Email','Phone','ZIP','Created Date','Last Service Date','Completed Jobs','Lifetime Spend','Business Location','Last Service Category','Maintenance Plan Status','Email Opt In','SMS Opt In'];
+ let rows=[];let names=['Alex','Jordan','Taylor','Morgan','Casey','Avery','Riley','Skyler'];let zips=['29492','29464','29405','29410','29407'];let days=n=>new Date(Date.UTC(2026,11,19)-86400000*n).toISOString().slice(0,10);
+ for(let i=0;i<240;i++){let j=i+1;rows.push(['C-'+String(j).padStart(4,'0'),names[i%8],'Demo-'+j,i%13===0?'bad-address':i%17===0?'':('guest'+j+'@example.invalid'),i%11===0?'bad-phone':i%19===0?'':('843-555-'+String(1000+j)),zips[i%5],days(620+i%100),i%21===0?'':days((i*17)%590),String(i%11),String((i%11)*89+13),['Daniel Island','Mount Pleasant','North Charleston'][i%3],['HVAC maintenance','Repair','Installation'][i%3],i%3===0?'none':'active',i%7===0?'no':i%5===0?'':'yes',i%4===0?'yes':i%7===0?'no':'']);}
+ // exact duplicates and intentionally conflicting duplicate candidates
+ rows.push(...rows.slice(5,13).map(r=>r.slice()));
+ for(let i=0;i<4;i++){let r=rows[30+i].slice();r[0]='NEW-'+i;r[2]='Different-'+i;rows.push(r);}
+ let compatible=rows[55].slice();compatible[4]='';rows.push(compatible);
+ let suppress=[['guest7@example.invalid',''],['guest15@example.invalid',''],['','843-555-1032']];
+ const make=(name,header,rows,role,index)=>({name,role,index,scope:'file-'+index,parsed:{header,rows:rows.map((cells,i)=>({cells,line:i+2})),delimiter:',',cellCount:header.length*(rows.length+1)},map:suggestions(header,role)});
+ return [make('Demo HVAC contacts.csv',headers,rows,'contacts',1),make('Demo suppression list.csv',['Email','Phone'],suppress,'suppression',2)];
+}
+const API={LIMIT,F,labels,parse,suggestions,email,phone,date,number,permission,build,mergeGroup,metric,output,matches,demoFiles,csvCell};
+if(typeof module!=='undefined')module.exports=API;
+// Worker protocol. Only aggregate data/previews and requested export strings cross
+// to the main thread. No records are sent to any network destination.
+if(typeof self!=='undefined'&&typeof self.postMessage==='function'&&typeof window==='undefined'){
+ let files=[],state=null;
+ function info(){return files.map(f=>({index:f.index,name:f.name,role:f.role,scope:f.scope,headers:f.parsed.header,rows:f.parsed.rows.length,map:f.map,preview:f.parsed.rows.slice(0,3).map(r=>r.cells.map(x=>String(x).slice(0,100)))}))}
+ const send=(id,result)=>self.postMessage({id,ok:true,result});
+ self.onmessage=async e=>{let {id,type,payload:p={}}=e.data;try{
+  if(type==='files'){let next=[],bytes=0,rows=0,cells=0;if(p.items.length>LIMIT.files)throw Error('Use no more than eight files.');for(let i=0;i<p.items.length;i++){let {file,role}=p.items[i];bytes+=file.size;if(bytes>LIMIT.bytes)throw Error('Combined files exceed 25 MB.');if(!/\.(csv|tsv|txt)$/i.test(file.name))throw Error('Use CSV or TSV files.');let buf=await file.arrayBuffer(),text;try{text=new TextDecoder('utf-8',{fatal:true}).decode(buf)}catch{throw Error('Export '+file.name+' as UTF-8 CSV.')};let parsed=parse(text);rows+=parsed.rows.length;cells+=parsed.cellCount;if(rows>LIMIT.rows||cells>LIMIT.cells)throw Error('Combined dataset exceeds the row/cell safety limit.');next.push({index:i+1,name:file.name,role,scope:'file-'+(i+1),parsed,map:suggestions(parsed.header,role)});}
+   files=next;state=null;send(id,info());
+  }else if(type==='demo'){files=demoFiles();state=null;send(id,info())}
+  else if(type==='analyze'){for(let f of files){let c=p.mapping.find(x=>x.index===f.index);if(!c)throw Error('Missing mapping configuration.');f.map=c.map;f.scope=c.scope||'file-'+f.index;}
+    state=build(files,p.cfg,message=>self.postMessage({id,progress:message}));send(id,metric(state,p.channel,p.filter));
+  }else if(!state)throw Error('Analyze files first.');
+  else if(type==='metric'){Object.assign(state.cfg,p.thresholds||{});send(id,metric(state,p.channel,p.filter))}
+  else if(type==='groups'){let offset=Math.max(0,p.offset||0),out=state.groups.slice(offset,offset+12).map(g=>({signature:g.signature,types:g.types,display:g.display,count:g.keys.length,compatible:g.compatible,conflicts:g.conflicts,overlap:g.overlap,records:g.list.slice(0,8).map(r=>({key:r.key,id:r.values.id,name:r.values.name||[r.values.first,r.values.last].filter(Boolean).join(' '),email:r.values.email,phone:r.values.phone,permission:r.values.emailPerm+' / '+r.values.smsPerm,refs:r.refs.map(x=>x.file+':'+x.line).join(';')}))}));send(id,{total:state.groups.length,items:out})}
+  else if(type==='merge'){mergeGroup(state,p.signature);send(id,metric(state,p.channel,p.filter))}
+  else if(type==='records'){let rr=state.active.filter(r=>p.mode==='review'?!r.review.importReady||r.flags.length||r.review.emailState==='blocked'||r.review.smsState==='blocked':p.mode==='eligible'?(p.channel==='sms'?r.review.eligibleSMS:r.review.eligibleEmail)&&matches(r,p.filter,state.cfg):true);send(id,{total:rr.length,items:rr.slice(p.offset||0,(p.offset||0)+25).map(r=>({key:r.key,id:r.values.id,name:r.values.name||[r.values.first,r.values.last].filter(Boolean).join(' '),email:r.values.email,phone:r.values.phone,activity:r.values.activity,permission:p.channel==='sms'?r.review.smsState:r.review.emailState,ready:r.review.importReady,issues:[...r.flags,...(r.review.shared?['identity_candidate']:[]),...(r.review.hit?['suppression_match']:[])]}))})}
+  else if(type==='export')send(id,output(state,p.kind,p.channel,p.filter));
+  else throw Error('Unknown command.');
+ }catch(err){self.postMessage({id,ok:false,error:String(err?.message||err)})}}
+}
+</script>
+<script>'use strict';
+const F=[["id","Source customer ID",["customerid","clientid","contactid","guestid","recordid","id"]],["first","First name",["firstname","givenname","first"]],["last","Last name",["lastname","surname","familyname","last"]],["name","Full name",["fullname","customername","clientname","contactname","name"]],["email","Email address",["email","emailaddress","primaryemail","customeremail","clientemail"]],["phone","Phone number",["phone","phonenumber","mobile","mobilephone","cellphone","primaryphone","customerphone"]],["city","City",["city","mailingcity","billingcity"]],["state","State / province",["state","province","region","billingstate"]],["zip","Postal / ZIP code",["zip","zipcode","postalcode","billingzip","mailingzip"]],["branch","Business branch",["businesslocation","branch","store","storename","locationname"]],["signup","Created / signup date",["createddate","createdat","signup","signupdate","datecreated","registrationdate"]],["activity","Last purchase / completed activity",["lastactivitydate","lastpurchasedate","lastservicedate","lastvisitdate","lastorderdate","lastcompletedjobdate","lastactivity"]],["count","Lifetime purchases / completed jobs",["completedjobs","jobscompleted","purchasecount","visitcount","ordercount","totalorders","visits"]],["spend","Lifetime spend (USD)",["lifetimespend","totalspend","totalspent","lifetimevalue","totalrevenue"]],["service","Last service category",["lastservicecategory","servicecategory","lastservice","servicetype"]],["maintenance","Maintenance plan status",["maintenanceplanstatus","maintenanceagreement","maintenanceplan"]],["emailPerm","Email marketing permission",["emailmarketingpermission","emailpermission","emailconsent","emailoptin","emailsubscriptionstatus","emailsubscribed"]],["smsPerm","SMS marketing permission",["smsmarketingpermission","smspermission","smsconsent","smsoptin","smssubscribed","textoptin"]],["genericPerm","Unspecified marketing status (not channel consent)",["marketingconsent","marketingpermission","marketingstatus","consent","optin","subscribed"]]];
+const $=id=>document.getElementById(id),nf=n=>Number(n||0).toLocaleString('en-US');
+const E=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+const put=(parent,...nodes)=>{parent.append(...nodes);return parent};
+const makeBtn=(txt,cls,fn)=>{let b=E('button','button '+cls,txt);b.type='button';b.addEventListener('click',fn);return b};
+const notice=(title,body,type='')=>put(E('div','notice '+type),E('strong','',title),E('div','',body));
+let state={queued:[],files:[],demo:false,analysis:false,step:1,channel:'email',filter:'all',metrics:null,groupPage:0,recordPage:0,pane:'overview',busy:false,config:null};
+let worker,workerURL,pending=new Map,seq=0,statusTimer;
+function initWorker(){
+ if(worker)worker.terminate();if(workerURL)URL.revokeObjectURL(workerURL);
+ for(const x of pending.values())x.reject(Error('Operation canceled'));pending.clear();
+ workerURL=URL.createObjectURL(new Blob([$ ('engine').textContent],{type:'text/javascript'}));worker=new Worker(workerURL);
+ worker.onmessage=e=>{const m=e.data,q=pending.get(m.id);if(!q)return;if(m.progress){$('statusText').textContent=m.progress;return}pending.delete(m.id);m.ok?q.resolve(m.result):q.reject(Error(m.error||'Processing failed.'))};
+ worker.onerror=e=>{for(const q of pending.values())q.reject(Error('Processing worker stopped. Clear the session and retry.'));pending.clear();showError('Processing worker stopped. Clear the session and retry.');}
+}
+function rpc(type,payload={}){return new Promise((resolve,reject)=>{if(!worker){reject(Error('Local worker not available. Try a current Chrome, Edge or Safari browser.'));return}let id=++seq;pending.set(id,{resolve,reject});worker.postMessage({id,type,payload});})}
+function showError(msg){$('error').textContent=msg;$('error').classList.remove('hide');$('error').scrollIntoView({block:'nearest',behavior:'smooth'});}
+function clearError(){$('error').classList.add('hide');$('error').textContent=''}
+function busy(on,msg='Working…'){state.busy=on;$('main').inert=on;clearTimeout(statusTimer);$('status').classList.toggle('show',on);$('spinner').style.display='';$('cancel').style.display='';$('statusText').textContent=msg;$('load').disabled=on||!canLoad();$('demo').disabled=on;$('run').disabled=on;document.querySelectorAll('.step').forEach(b=>b.disabled=on||+b.dataset.page>maxPage());}
+function toast(msg){clearTimeout(statusTimer);$('statusText').textContent=msg;$('spinner').style.display='none';$('cancel').style.display='none';$('status').classList.add('show');statusTimer=setTimeout(()=>$('status').classList.remove('show'),4000);}
+let generation=0;
+async function work(msg,fn){if(state.busy)return;let gen=generation;clearError();busy(true,msg);try{await fn()}catch(err){if(gen===generation)showError(err.message||String(err));}finally{if(gen===generation)busy(false)}}
+function maxPage(){return state.analysis?4:state.files.length?2:1}
+function go(n){if(n>maxPage())return;state.step=n;document.querySelectorAll('.page').forEach(e=>e.classList.toggle('active',e.id==='page'+n));document.querySelectorAll('.step').forEach(b=>{let same=+b.dataset.page===n;b.disabled=state.busy||+b.dataset.page>maxPage();b.classList.toggle('done',+b.dataset.page<n);if(same)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});clearError();if(n===4)renderExports();window.scrollTo({top:0,behavior:'instant'});}
+function canLoad(){return state.queued.some(x=>x.role==='contacts')&&$('authorized').checked}
+function renderQueue(){let box=$('file-list');box.replaceChildren();for(let q of state.queued){let row=E('div','file-row'),name=put(E('div'),E('strong','',q.file.name),E('span','',(q.role==='contacts'?'Contact file':'Suppression list')+' · '+(q.file.size/1024).toFixed(1)+' KB'));put(row,name,makeBtn('Remove','ghost smallbtn',()=>{clearPriorFiles();state.queued=state.queued.filter(x=>x!==q);renderQueue()}));box.append(row)}$('load').disabled=!canLoad()||state.busy;$('load-hint').textContent=state.queued.length?nf(state.queued.length)+' file(s) selected': 'Add at least one contact file.'}
+function clearPriorFiles(){if(!state.files.length)return;initWorker();state.files=[];state.analysis=false;state.metrics=null;state.config=null;$('maps').replaceChildren();$('match-groups').replaceChildren();$('records-table').replaceChildren();document.querySelectorAll('.step').forEach(b=>b.disabled=+b.dataset.page>1)}
+function invalidateAnalysis(){if(!state.analysis)return;state.analysis=false;state.metrics=null;state.config=null;document.querySelectorAll('.step').forEach(b=>b.disabled=+b.dataset.page>2);}
+function queue(fs,role){clearError();if(state.busy)return;if(fs.length)clearPriorFiles();for(let f of fs){if(!/\.(csv|tsv|txt)$/i.test(f.name)){showError('Choose a CSV or TSV export, not an Excel workbook or PDF.');continue}if(state.queued.some(x=>x.file.name===f.name&&x.file.size===f.size&&x.role===role))continue;state.queued.push({file:f,role});}if(state.queued.length>8||state.queued.reduce((n,q)=>n+q.file.size,0)>25*1024*1024)showError('Use at most eight files and 25 MB combined. Remove extra files.');renderQueue()}
+function reset(ask=true){if(ask&&(state.files.length||state.queued.length)&&!confirm('Clear the selected files, mappings, report and review decisions? Download anything you need first.'))return;generation++;initWorker();state={queued:[],files:[],demo:false,analysis:false,step:1,channel:'email',filter:'all',metrics:null,groupPage:0,recordPage:0,pane:'overview',busy:false,config:null};$('authorized').checked=false;$('attest').checked=false;$('showMapPreview').checked=false;$('revealRecords').checked=false;$('revealReview').checked=false;$('contacts').value='';$('suppression').value='';$('maps').replaceChildren();$('match-groups').replaceChildren();$('records-table').replaceChildren();$('channel').value='email';$('recordMode').value='all';$('purpose').value='Own-business marketing';$('datefmt').value='ISO';$('region').value='US';$('asof').value=today();applyDefaultThresholds();clearError();busy(false);renderQueue();go(1)}
+function today(){let d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function applyDefaultThresholds(){for(let [k,v]of Object.entries({dormant:180,recent:90,loyal:3,highvalue:500}))$(k).value=v}
+function previewTable(header,rows,limit=100){let t=E('table'),th=E('thead'),tr=E('tr');header.forEach(h=>tr.append(E('th','',h||'(empty header)')));th.append(tr);let tb=E('tbody');rows.forEach(r=>{let tr=E('tr');r.forEach(v=>tr.append(E('td','',String(v??'').slice(0,limit)||'—')));tb.append(tr)});t.append(th,tb);return t}
+function renderMaps(){let root=$('maps');root.replaceChildren();$('source-label').textContent=state.demo?'Synthetic sample':'Selected local files';$('source-label').className='tag '+(state.demo?'demo':'');state.files.forEach(f=>{
+ let box=E('details','map-file');box.open=true;box.append(E('summary','',f.name));let meta=put(E('div','meta'),E('span','tag',f.role==='contacts'?'Contact file':'Suppression list'),E('span','small',nf(f.rows)+' rows · '+nf(f.headers.length)+' columns'));box.append(meta);
+ if(f.role==='contacts'){let lab=E('label','field','Source ID namespace (optional)');let inp=E('input');inp.type='text';inp.maxLength=60;inp.placeholder='Default: unique to this file';inp.value=f.scope.startsWith('file-')?'':f.scope;inp.addEventListener('input',()=>{f.scope=inp.value.trim()||'file-'+f.index;invalidateAnalysis()});lab.append(inp,E('small','','Use the same namespace only for exports from the same CRM account and identifier system.'));box.append(lab)}
+ let grid=E('div','map-grid');let defs=f.role==='suppression'?F.filter(x=>['email','phone'].includes(x[0])):F;
+ for(let [k,label] of defs){let l=E('label','field',label),s=E('select');s.setAttribute('aria-label',f.name+' — '+label);s.append(new Option('Not mapped','-1'));f.headers.forEach((h,i)=>s.append(new Option((h||'(empty header)')+' ['+(i+1)+']',String(i))));s.value=String(f.map[k]??-1);s.addEventListener('change',()=>{f.map[k]=Number(s.value);invalidateAnalysis();let vals=Object.values(f.map).filter(i=>i>=0);s.style.borderColor=new Set(vals).size===vals.length?'':'#98443d'});l.append(s);grid.append(l)}
+ box.append(grid);let pre=E('div','preview-box');pre.dataset.preview=f.index;if($('showMapPreview').checked){pre.append(E('p','small','First three original rows (local view)'),put(E('div','table-scroll spacer'),previewTable(f.headers,f.preview)))}box.append(pre);
+ root.append(box,E('div','rule'));
+ });if(root.lastChild)root.lastChild.remove();
+}
+async function loadFiles(demo){await work(demo?'Loading synthetic sample…':'Reading selected files locally…',async()=>{if(!demo&&!canLoad())throw Error('Select contact files and confirm authorization.');let f=await rpc(demo?'demo':'files',demo?{}:{items:state.queued});state.files=f;$('showMapPreview').checked=false;$('revealReview').checked=false;$('revealRecords').checked=false;state.demo=demo;state.analysis=false;state.metrics=null;state.filter='all';state.channel='email';$('channel').value='email';$('attest').checked=demo;$('datefmt').value=demo?'MDY':'ISO';$('asof').value=demo?'2026-12-19':today();$('purpose').value=demo?'Synthetic demo — own-business marketing':'Own-business marketing';renderMaps();go(2)})}
+function thresholds(){let out={};for(const [k,min,max] of [['dormant',1,3650],['recent',1,3650],['loyal',1,1e6],['highvalue',1,1e9]]){let n=Number($(k).value);if(!Number.isFinite(n)||n<min||n>max||!Number.isInteger(n))throw Error('Enter a whole number between '+min+' and '+max+' for '+k+'.');out[k]=n;}return out}
+function cfg(){const p=$('purpose').value.trim(),asOf=$('asof').value;if(!p||!asOf||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(asOf))throw Error('Enter a campaign purpose and reference date.');return{region:$('region').value,dateFormat:$('datefmt').value,asOf,purpose:p,attest:$('attest').checked,...thresholds()}}
+async function analyze(){await work('Normalizing and checking your data…',async()=>{
+ let c=cfg();let mapping=state.files.map(f=>({index:f.index,map:f.map,scope:f.scope}));state.filter='all';state.channel='email';$('channel').value='email';let m=await rpc('analyze',{mapping,cfg:c,channel:state.channel,filter:state.filter});state.config=c;state.metrics=m;state.analysis=true;state.groupPage=0;state.recordPage=0;renderResults();setPane('overview');go(3)})}
+const fieldLabel={id:'Source ID',email:'Valid email syntax',phone:'Valid phone syntax',activity:'Last activity date',count:'Purchase/job count',spend:'Recorded lifetime spend',zip:'Postal code'};
+const labelIssue=x=>({no_stable_identifier:'No stable identifier',no_valid_channel:'No valid contact channel',invalid_email:'Malformed email',invalid_phone:'Invalid phone format',invalid_activity:'Invalid activity date',invalid_signup:'Invalid signup date',invalid_count:'Invalid purchase count',invalid_spend:'Invalid lifetime spend',check_zip:'Unrecognized US ZIP format',activity_before_signup:'Activity before signup',future_activity:'Activity after reference date',future_signup:'Signup after reference date',generic_suppression:'Unspecified do-not-contact flag',identity_candidate:'Unresolved identity match',suppression_match:'Suppression-list match'}[x]||x.replaceAll('_',' '));
+function metricCard(label,value,detail,accent=false){return put(E('div','metric'+(accent?' accent':'')),E('div','label',label),E('div','value',nf(value)),E('div','detail',detail))}
+function bar(label,n,total,gold=false){let b=E('b',gold?'goldbar':'');b.style.width=(total?Math.min(100,n/total*100):0)+'%';return put(E('div','barrow'),E('div','',label),put(E('div','bar'),b),E('strong','',nf(n)))}
+function renderResults(){
+ let m=state.metrics;if(!m)return;
+ $('context').textContent=(state.demo?'Synthetic demo · ':'Local files · ')+nf(m.sourceRows)+' contact rows · As of '+state.config.asOf;
+ $('metrics').replaceChildren(metricCard('Source contact rows',m.sourceRows,'Before preparation'),metricCard('Normalized records',m.active,nf(m.exact+m.manual)+' consolidated'),metricCard('Import candidates',m.ready,nf(m.review)+' require identity/format review'),metricCard('Channel eligible',m.eligible,state.channel.toUpperCase()+' · permission-aware',true));
+ let warns=$('result-warnings');warns.replaceChildren();
+ if(state.demo)warns.append(notice('Simulated data','These are fictional records and example permissions. No result represents a real business.','warn'));
+ if(m.suppressionInvalid)warns.append(notice('Campaign exports blocked',nf(m.suppressionInvalid)+' suppression rows contain malformed or missing identifiers. Correct the source file and reanalyze.','error'));
+ if(!state.config.attest)warns.append(notice('Campaign eligibility not confirmed','Cleaning and analytics are available. To prepare marketing candidates, verify and attest to purpose-specific, channel-specific permissions in the mapping screen.','warn'));
+ if(warns.childElementCount)warns.style.marginBottom='14px';else warns.style.marginBottom='0';
+ $('coverage').replaceChildren(...Object.entries(m.coverage).map(([k,n])=>bar(fieldLabel[k]||k,n,m.active)));
+ let rec=$('reconcile');rec.replaceChildren();for(let [k,n]of [['Original input rows',m.sourceRows],['Exact rows consolidated',m.exact],['Reviewed merges',m.manual],['Remaining normalized records',m.active],['Import candidates',m.ready],['Review required',m.review],['Records with applied formatting',m.changed]])rec.append(put(E('div','issue'),E('span','',k),E('b','',nf(n))));
+ let is=$('issues');is.replaceChildren(...m.issues.map(([k,n])=>put(E('div','issue'),E('span','',labelIssue(k)),E('b','',nf(n)))));if(!m.issues.length)is.append(E('p','small','No flagged issues under the selected rules. Check input scope and destination requirements.'));
+ let recs=$('recommendations');recs.replaceChildren();for(const txt of [m.groups?nf(m.groups)+' match groups require human review.':'No overlapping identifier candidates detected.',m.review?nf(m.review)+' records are outside the generic import-candidate set. Download the review file to address source issues.':'All remaining records pass the generic identity and formatting checks.',m.eligible?nf(m.eligible)+' records qualify for the selected channel under your attested permission policy.':'No records currently qualify for the selected campaign channel.', 'Use Agent 001 for aggregate customer activity analysis. Contact-only files cannot establish GrowIQ job or quote performance.'])recs.append(E('div','issue',txt));
+ $('matchBadge').textContent='('+nf(m.groups)+')';renderCampaign();renderExports();
+}
+const names={all:'All eligible',dormant:'Dormant customers',recent:'Recent activity',loyal:'Loyal customers',highvalue:'High recorded spend',maintenance:'No / inactive plan'};
+function renderCampaign(){let m=state.metrics;if(!m)return;let pn=$('permission-notice');pn.replaceChildren(notice(m.suppressionInvalid?'Suppression file needs correction':state.config.attest?'Documented permission candidates':'Campaign preparation disabled',m.suppressionInvalid?'Malformed or unmatchable suppression records block campaign export.':state.config.attest?'Only normalized records with affirmative permission for the selected channel and no unresolved identity or suppression conflict are eligible. Check actual approval before sending.':'Go back to field mapping to verify the channel and purpose-specific permission fields.',m.suppressionInvalid||!state.config.attest?'warn':'ok'));
+ let per=$('permissions');per.replaceChildren(...Object.entries(m.status).map(([k,v])=>bar(({allowed:'Recorded allowed',unknown:'Unknown',blocked:'Blocked',missing:'Missing channel'})[k],v,m.active,k==='allowed')));
+ let seg=$('segments');seg.replaceChildren();for(let [k,v]of Object.entries(m.segments)){let btn=put(E('button','seg'),E('span','segname',names[k]),E('strong','',nf(v)),E('span','',state.channel.toUpperCase()+' candidates'));btn.setAttribute('aria-pressed',String(state.filter===k));btn.onclick=()=>{state.filter=k;refreshMetric()};seg.append(btn);}
+ $('selected-segment').textContent=names[state.filter]+': '+nf(m.segment)+' '+state.channel.toUpperCase()+' candidates. Segment totals may overlap. Unknown values never qualify for a rule that needs them.';
+ $('downloadCampaign').disabled=!m.segment||!state.config.attest||!!m.suppressionInvalid;
+}
+async function refreshMetric(th=null){await work('Updating candidate counts…',async()=>{let m=await rpc('metric',{channel:state.channel,filter:state.filter,thresholds:th||{}});state.metrics=m;if(th)Object.assign(state.config,th);renderResults();if(state.pane==='records'){state.recordPage=0;await renderRecords()}})}
+function maskEmail(v){if(!v)return'—';let i=v.indexOf('@');return i>0?v[0]+'•••'+v.slice(i):'•••'}
+function maskPhone(v){return v?'••• '+v.slice(-4):'—'}
+function maskName(v){return v?v.trim()[0]+'•••':'—'}
+function pageButtons(container,total,offset,size,onPage){container.replaceChildren();let prev=makeBtn('← Previous','ghost smallbtn',()=>onPage(Math.max(0,offset-size))),next=makeBtn('Next →','ghost smallbtn',()=>onPage(offset+size));prev.disabled=offset===0;next.disabled=offset+size>=total;container.append(prev,E('span','',total?nf(offset+1)+'–'+nf(Math.min(total,offset+size))+' of '+nf(total):'0 records'),next)}
+async function renderGroups(){let result=await rpc('groups',{offset:state.groupPage}),root=$('match-groups');root.replaceChildren();let reveal=$('revealReview').checked;if(!result.total)root.append(notice('No unresolved groups','No repeated identifiers were detected among the remaining records. That is not proof that every identity is unique.','ok'));
+ for(let g of result.items){let group=E('div','group'),top=put(E('div','group-top'),E('h3','',g.types.join(' + ')+' · '+nf(g.count)+' records'),E('span','tag '+(g.compatible&&!g.overlap?'ok':'warn'),g.compatible&&!g.overlap?'Compatible candidate':'Manual source review'));group.append(top);
+ let rows=g.records.map(r=>[r.key,reveal?r.id:r.id?'•••':'—',reveal?r.name:maskName(r.name),reveal?r.email:maskEmail(r.email),reveal?r.phone:maskPhone(r.phone),r.permission]);group.append(put(E('div','table-scroll'),previewTable(['Record','Source ID','Name','Email','Phone','Email / SMS status'],rows)));
+ if(g.count>8)group.append(E('p','small','Showing the first 8 of '+nf(g.count)+' records. Large groups require source review.'));
+ let reason=g.overlap?'Overlapping identity evidence. Do not merge automatically.':g.conflicts.length?'Conflicting fields: '+g.conflicts.map(k=>F.find(f=>f[0]===k)?.[1]||k).join(', ')+'.':g.compatible?'Mapped non-permission fields are compatible. Conflicting or missing permissions are treated conservatively.':'Insufficient corroborating identity evidence.';
+ group.append(E('p','',reason));if(g.compatible&&!g.overlap&&g.count<=8){let b=makeBtn('Confirm merge','ghost smallbtn',()=>merge(g));b.disabled=!reveal;b.title=!reveal?'Show contact details before confirming':'';group.append(b)}root.append(group)}
+ pageButtons($('group-pages'),result.total,state.groupPage,12,offset=>{state.groupPage=offset;work('Loading review groups…',renderGroups)});
+}
+async function merge(g){if(!confirm('Merge these '+g.count+' compatible records into one normalized record? Original files are unchanged. Permission conflicts remain blocked.'))return;await work('Applying reviewed merge…',async()=>{state.metrics=await rpc('merge',{signature:g.signature,channel:state.channel,filter:state.filter});state.groupPage=0;renderResults();await renderGroups()})}
+async function renderRecords(){let result=await rpc('records',{offset:state.recordPage,mode:$('recordMode').value,channel:state.channel,filter:state.filter}),reveal=$('revealRecords').checked;$('records-table').replaceChildren(previewTable(['Record','Source ID','Name','Email','Phone','Last activity','Permission','Import','Issues'],result.items.map(r=>[r.key,reveal?r.id:r.id?'•••':'—',reveal?r.name:maskName(r.name),reveal?r.email:maskEmail(r.email),reveal?r.phone:maskPhone(r.phone),r.activity,r.permission,r.ready?'Candidate':'Review',r.issues.map(labelIssue).join('; ')])));pageButtons($('record-pages'),result.total,state.recordPage,25,offset=>{state.recordPage=offset;work('Loading records…',renderRecords)})}
+function setPane(p){state.pane=p;document.querySelectorAll('.rtab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.pane===p)));document.querySelectorAll('.result-pane').forEach(e=>e.classList.toggle('active',e.id==='pane-'+p));}
+async function openPane(p){setPane(p);if(p==='review')await work('Loading potential matches…',renderGroups);if(p==='records')await work('Loading local preview…',renderRecords)}
+function renderExports(){let m=state.metrics;if(!m)return;let entries=[
+ ['master','Cleaned master',m.active+' normalized records','All mapped fields, normalized contacts, permission states and source references; includes review records.'],
+ ['ready','Generic import candidates',m.ready+' records','Only records passing generic identity and contact-format checks. Source IDs are namespace-scoped; DataReady keys are session-only. Not guaranteed destination compatibility.'],
+ ['review','Review / suppression file','Flagged or blocked records','For your authorized operator only. Resolve issues in original sources; never use as a marketing list.'],
+ ['campaign','Selected campaign',m.segment+' '+state.channel+' candidates','Only the selected segment with documented channel permission. Confirm the actual campaign and sending policy separately.'],
+ ['agent001','Agent 001 intelligence snapshot',m.ready+' records','Customer-level aggregates in Agent 001’s expected column format. Marketing permission is conservatively unknown or blocked.'],
+ ['ledger','Reconciliation ledger',m.sourceRows+' source row references','Source row lineage and disposition of every contact record; audit carefully before sharing.'],
+ ['report','Aggregate quality report','No names, emails or phones','Counts, coverage and issue summary for reporting. Check campaign purpose for sensitive details before sharing.']
+ ];let root=$('export-grid');root.replaceChildren();for(let [k,title,count,desc] of entries){let card=put(E('div','export-card'),E('h3','',title),E('span','count',count),E('p','',desc));let b=makeBtn('Download CSV','ghost smallbtn',()=>download(k));if(k==='campaign')b.disabled=!m.segment||!state.config.attest||!!m.suppressionInvalid;card.append(b);root.append(card)}}
+async function download(kind){await work('Preparing your CSV…',async()=>{let p=await rpc('export',{kind,channel:state.channel,filter:state.filter});let url=URL.createObjectURL(new Blob([p.data],{type:'text/csv;charset=utf-8'})),a=E('a');a.href=url;a.download=p.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);});if($('error').classList.contains('hide'))toast('CSV prepared. Check your Downloads folder.')}
+$('contact'+'s').addEventListener('change',e=>{queue(e.target.files,'contacts');e.target.value=''});$('suppression').addEventListener('change',e=>{queue(e.target.files,'suppression');e.target.value=''});
+$('drop').onclick=()=>$('contacts').click();$('drop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('contacts').click()}};for(let type of ['dragenter','dragover'])$('drop').addEventListener(type,e=>{e.preventDefault();$('drop').classList.add('hover')});for(let type of ['dragleave','drop'])$('drop').addEventListener(type,e=>{e.preventDefault();$('drop').classList.remove('hover');if(type==='drop')queue(e.dataTransfer.files,'contacts')});
+$('addSupp').onclick=()=>$('suppression').click();$('authorized').onchange=renderQueue;$('load').onclick=()=>loadFiles(false);$('demo').onclick=()=>loadFiles(true);$('showMapPreview').onchange=renderMaps;$('run').onclick=analyze;$('backImport').onclick=()=>go(1);$('editMap').onclick=()=>go(2);$('goExport').onclick=()=>go(4);$('backResults').onclick=()=>go(3);$('reset').onclick=()=>reset(true);$('cancel').onclick=()=>reset(false);
+document.querySelectorAll('.step').forEach(b=>b.onclick=()=>go(Number(b.dataset.page)));document.querySelectorAll('.rtab').forEach(b=>b.onclick=()=>openPane(b.dataset.pane));$('revealReview').onchange=()=>work('Updating preview…',renderGroups);$('revealRecords').onchange=()=>work('Updating preview…',renderRecords);$('recordMode').onchange=()=>{state.recordPage=0;work('Updating preview…',renderRecords)};$('channel').onchange=()=>{state.channel=$('channel').value;refreshMetric()};$('updateRules').onclick=()=>{try{refreshMetric(thresholds())}catch(e){showError(e.message)}};$('downloadCampaign').onclick=()=>download('campaign');$('viewCampaign').onclick=()=>{$('recordMode').value='eligible';state.recordPage=0;openPane('records')};
+for(const k of ['region','datefmt','asof','purpose','attest'])$(k).addEventListener(k==='purpose'?'input':'change',invalidateAnalysis);
+$('asof').value=today();
+try{initWorker()}catch(e){showError('This browser cannot start the local processing worker. Use a current browser and open the HTML directly.');$('demo').disabled=true;$('load').disabled=true}
+renderQueue();
+</script>
+</body></html>
