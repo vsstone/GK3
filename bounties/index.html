@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102a43"><meta name="description" content="Describe a business challenge, define a budget and request an introduction to relevant GK3 technology or independent verified talent."><meta property="og:title" content="GK3 Bounties — What do you want to build?"><meta property="og:description" content="One place to describe a business need and explore a relevant solution through GK3 Labs or GK3 Vetted."><link rel="canonical" href="https://g-k-3.com/bounties/"><title>GK3 Bounties — What do you want to build?</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/favicon.png" type="image/png"><style>
+.bounty-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 84% 20%,#254b69 0%,#102a43 47%,#0a2035 92%)}
+.bounty-hero .split{grid-template-columns:1.02fr .98fr;gap:clamp(28px,5vw,72px)}
+.bounty-hero h1{font-size:clamp(48px,5.7vw,78px);max-width:690px}
+.bounty-hero .hero-note{font-size:13px!important;margin-top:17px!important;max-width:520px}
+.b-brief{background:#fffefa;color:#102a43;border-radius:12px;box-shadow:0 26px 72px #0003;border:1px solid #d7ccb5;padding:26px;min-width:0}
+.b-brief header{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #dedacf;padding-bottom:17px;margin-bottom:19px}
+.b-brief .b-title{font-size:21px;font-weight:850;letter-spacing:-.055em}
+.b-brief .b-title b{color:#ad7e25}
+.b-status{font-size:12px;color:#7b5b1a;background:#f7eed9;border:1px solid #e7d9b5;border-radius:4px;padding:6px 9px;font-weight:750}
+.b-brief h2{font-size:clamp(26px,3vw,34px);line-height:1.12;letter-spacing:-.04em;margin:7px 0 11px}
+.b-brief p,.b-brief .b-muted{font-size:15px!important;color:#586c7c!important;line-height:1.6;margin:0 0 16px}
+.b-specs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:13px}
+.b-specs>div{background:#f1f4f5;border:1px solid #e1e6e8;border-radius:6px;padding:13px 15px;min-width:0}
+.b-specs small{color:#60717e;font-size:12px;display:block;margin-bottom:6px}
+.b-specs strong{font-size:16px;display:block;line-height:1.3}
+.b-result{padding:13px 15px;border-left:3px solid var(--gold);background:#f7f0df;border-radius:3px;margin-top:12px}
+.b-result strong{font-size:14px}
+.b-result p{margin:5px 0 0!important;font-size:13px!important}
+.b-brief .b-caption{margin:13px 0 0!important;font-size:12px!important}
+.b-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.b-flow article{padding:22px;border-top:3px solid #c49a46;background:white;border-radius:0 0 8px 8px;box-shadow:var(--shadow)}
+.b-flow h3{font-size:21px;letter-spacing:-.03em;margin:0 0 9px}
+.b-flow p{font-size:15px;line-height:1.65;color:var(--muted);margin:0}
+.b-example{min-height:228px}
+.b-example .b-price{margin-top:auto!important;font-weight:800;font-size:21px;color:var(--navy)}
+.b-example p{margin:0 0 15px}
+.b-category{color:#795c24;font-weight:750;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.b-intake{display:grid;grid-template-columns:minmax(0,1.46fr) minmax(0,.74fr);gap:22px;align-items:start}
+.b-form{padding:30px;background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:9px;min-width:0}
+.b-form h3,.b-intake aside h3{font-size:25px;margin:0 0 10px;letter-spacing:-.03em}
+.b-form label{display:block;font-size:14px;font-weight:750;color:#102a43;margin:0 0 7px}
+.b-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 0}
+.b-field{min-width:0}
+.b-field.full{grid-column:1/-1}
+.b-field input,.b-field textarea,.b-field select,.b-output textarea{display:block;width:100%;font:inherit;font-size:15px;line-height:1.45;padding:12px 13px;border:1px solid #c2cfd6;color:#183248;background:#fffefa;border-radius:5px}
+.b-field textarea{min-height:96px;resize:vertical}
+.b-field input:focus,.b-field select:focus,.b-field textarea:focus,.b-output textarea:focus{outline:2px solid #d4a135;outline-offset:1px}
+.b-form small,.b-form .b-help,.b-intake aside p{color:#586c7c;font-size:14px;line-height:1.65}
+.b-help{margin:16px 0 0}
+.b-output{border-top:1px solid var(--line);margin-top:25px;padding-top:21px}
+.b-output textarea{min-height:260px;resize:vertical;background:#f7f9fa;font-family:Arial,sans-serif;font-size:14px}
+.b-output .actions{margin-top:15px}
+.b-status-line{min-height:21px;color:#315d43;font-size:14px;font-weight:700;margin:8px 0 0}
+.b-intake aside a.btn{width:100%;margin-top:14px}
+.b-intake aside .portal-row{align-items:flex-start}
+.b-intake aside .portal-row small{text-align:right;max-width:55%;line-height:1.5}
+.b-nojs{font-size:14px;color:var(--muted)}
+.b-match{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.b-match .portal{padding:23px}
+.b-match h3{font-size:22px}
+.b-match p{margin-bottom:18px}
+.b-match .portal p{min-height:72px}
+.b-faq{max-width:860px}
+@media(max-width:1020px){.b-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.b-intake{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr)}}
+@media(max-width:820px){.bounty-hero .split,.b-intake{grid-template-columns:1fr}.bounty-hero .split{gap:30px}.b-match .portal p{min-height:0}}
+@media(max-width:520px){.bounty-hero h1{font-size:46px}.b-brief,.b-form{padding:20px}.b-flow,.b-match,.b-fields{grid-template-columns:1fr}.b-form .actions .btn{width:100%}.b-specs>div{padding:10px}.b-specs strong{font-size:14px}.b-brief header{gap:9px}.b-brief .b-title{font-size:20px}.b-status{font-size:11px}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><header class="navhead"><div class="wrap navinner"><a class="brand" href="../" aria-label="GK3 home"><img src="../assets/gk3-logo.webp" alt="GK3 Marketing &amp; Intelligence"></a><nav class="navlinks" aria-label="Main navigation"><a href="../" >Home</a><a href="../local/" >Local</a><a href="../intelligence/" >Intelligence</a><a href="../labs/" >Labs</a><a href="../vetted/">Vetted</a><a href="../partners/">Partners</a><button class="btn navy" type="button" data-contact >Get started</button></nav><button id="menubtn" class="menubtn" aria-label="Open navigation" aria-controls="mobilemenu" aria-expanded="false">☰</button></div><nav id="mobilemenu" class="mobilemenu" aria-label="Mobile navigation"><a href="../" >Home</a><a href="../local/" >Local</a><a href="../intelligence/" >Intelligence</a><a href="../labs/" >Labs</a><a href="../vetted/">Vetted</a><a href="../partners/">Partners</a><button class="btn navy" type="button" data-contact >Get started</button></nav></header><main id="main">
+<section class="subhero bounty-hero"><div class="wrap split"><div><div class="eyebrow light">GK3 Bounties</div><h1>What do you<br><em>want to build?</em></h1><p>Your challenge. Your budget. Our network. Describe the business problem you need solved and explore the technology or independent expertise to address it.</p><div class="actions"><a class="btn gold" href="#start">Post a bounty</a><a class="btn outline" href="#examples">Explore example bounties</a></div><p class="hero-note">Now accepting project inquiries. Introductions are manual; no public listings or automated matching are live yet.</p></div>
+<aside class="b-brief" aria-label="Illustrative example of a project brief"><header><span class="b-title">GK<b>3</b> Bounties</span><span class="b-status">Example brief</span></header><div class="b-category">Workflow automation</div><h2>Automate customer follow-up after a completed job.</h2><p>Reduce time spent on manual follow-up by connecting an existing job system with approved customer messaging workflows.</p><div class="b-specs"><div><small>Example proposed budget</small><strong>$500–$1,000</strong></div><div><small>Example timeline</small><strong>2–3 weeks</strong></div></div><div class="b-result"><strong>Desired result</strong><p>A tested workflow with review controls and clear handoff instructions.</p></div><p class="b-caption">Illustrative only — not an available assignment, offer or price quote.</p></aside></div></section>
+<section class="section" id="how"><div class="wrap"><div class="sectionhead"><h2>From problem to opportunity.</h2><p class="lead">One place to request a solution. GK3 helps make the connection; you and the independent provider decide how to work together.</p></div><div class="b-flow"><article><h3>Describe the need</h3><p>Explain the business outcome, proposed budget, timeline and any existing tools.</p></article><article><h3>Explore the fit</h3><p>GK3 reviews the inquiry and may suggest a compatible tool or a relevant independent specialist.</p></article><article><h3>Agree directly</h3><p>You and the provider define the scope, payment terms and responsibilities before any work begins.</p></article><article><h3>Work independently</h3><p>The provider and customer manage delivery and acceptance. Feedback can inform future skill reviews.</p></article></div></div></section>
+<section class="section cream" id="examples"><div class="wrap"><div class="sectionhead"><h2>What could a bounty look like?</h2><p class="lead">Examples of the kinds of projects the GK3 network can explore. These are hypothetical briefs and budgets, not active jobs.</p></div><div class="grid three">
+<article class="card b-example"><span class="b-category">AI &amp; automation</span><h3>Build an inquiry assistant</h3><p>Help qualify incoming service requests and route them to a human for approval.</p><p class="b-price">$800 example budget</p></article>
+<article class="card b-example"><span class="b-category">Data &amp; intelligence</span><h3>Prepare a customer database</h3><p>Normalize an authorized CRM export, flag duplicates and define a reliable data preparation process.</p><p class="b-price">$350 example budget</p></article>
+<article class="card b-example"><span class="b-category">Software &amp; integration</span><h3>Connect two business systems</h3><p>Design and test a defined workflow between a CRM and an invoicing or scheduling tool.</p><p class="b-price">$1,200 example budget</p></article>
+</div><div class="actions"><a class="btn navy" href="#start">Describe your own project</a></div></div></section>
+<section class="section" id="start"><div class="wrap"><div class="sectionhead"><h2>Post your bounty.</h2><p class="lead">Start by contacting GK3, or use this optional brief builder to organize your request before reaching out. Your brief is not published automatically.</p></div><div class="b-intake">
+<div class="b-form"><h3>Prepare a project brief</h3><p class="b-help">No account required. Enter only non-sensitive project information. Do not include customer records, passwords, API keys, or confidential documents.</p>
+<form id="bounty-form">
+<div class="b-fields">
+<div class="b-field full"><label for="goal">What do you need done? *</label><textarea id="goal" required maxlength="1200" placeholder="Describe the business problem and the outcome you want."></textarea></div>
+<div class="b-field"><label for="category">Capability</label><select id="category"><option value="Not sure yet">Not sure yet</option><option>AI agent development</option><option>Automation &amp; workflows</option><option>CRM data &amp; intelligence</option><option>Software &amp; integrations</option><option>Marketing &amp; creative</option><option>Sales &amp; business development</option><option>Other</option></select></div>
+<div class="b-field"><label for="budget">Proposed budget (USD)</label><select id="budget"><option>Not determined yet</option><option>Under $250</option><option>$250–$499</option><option>$500–$999</option><option>$1,000–$2,499</option><option>$2,500–$4,999</option><option>$5,000+</option><option>Open to proposals</option></select></div>
+<div class="b-field"><label for="timeline">Timeline</label><select id="timeline"><option>Flexible / not determined</option><option>Within one week</option><option>1–2 weeks</option><option>2–4 weeks</option><option>1–3 months</option><option>Ongoing / recurring</option></select></div>
+<div class="b-field"><label for="systems">Existing tools or systems (optional)</label><input id="systems" maxlength="160" placeholder="e.g. Jobber, Square, Excel"></div>
+<div class="b-field full"><label for="deliverable">Desired deliverable or measure of success (optional)</label><textarea id="deliverable" maxlength="500" placeholder="e.g. A tested workflow, documented handoff and less manual entry."></textarea></div>
+</div>
+<div class="actions"><button type="submit" class="btn navy">Create project brief</button><button type="reset" class="btn ghost">Clear form</button></div><p class="b-help">The brief is generated in your browser. Creating it does not send it to GK3. Use the inquiry form to contact us, then share the brief when we follow up.</p>
+</form><noscript><p class="b-nojs">The brief builder requires JavaScript. You can still use the general inquiry form to contact GK3.</p><style>#bounty-form{display:none}</style></noscript>
+<div class="b-output" id="brief-output" hidden><h3>Your project brief</h3><label for="brief-text">Review or edit your brief before sharing</label><textarea id="brief-text" spellcheck="true"></textarea><div class="actions"><button type="button" id="copy-brief" class="btn navy">Copy brief</button><button type="button" id="download-brief" class="btn ghost">Save as text</button><a class="btn ghost" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Open GK3 inquiry form</a></div><p id="brief-feedback" class="b-status-line" role="status" aria-live="polite"></p></div></div>
+<aside class="portal"><h3>Prefer to just talk?</h3><p>Use our existing GK3 inquiry form. When we follow up, mention <strong>GK3 Bounties</strong> and explain what you need. You can share a prepared brief at that point.</p><a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3 about a bounty</a><p>The inquiry itself is free. No payment or project commitment is required to request an introduction.</p><div class="portal-row">Your brief<small>Stays in your browser until you choose to share it</small></div><div class="portal-row">Review<small>Manual, subject to fit and availability</small></div><div class="portal-row">Project agreement<small>Made between customer and independent provider</small></div><p>GK3 does not manage or guarantee custom project delivery.</p></aside>
+</div></div></section>
+<section class="section cream" id="network"><div class="wrap split"><div><div class="eyebrow">One connected network</div><h2>Not every challenge requires a custom build.</h2><p class="lead">If a useful technology solution exists, explore a tool. If the need requires a specialized human capability, explore the talent network. Repeated, non-sensitive market needs can help inform future product development.</p><p class="lead">Gold Key Partners provides a consistent commercial framework across the network. For each eligible opportunity, fees and responsibilities are agreed in advance.</p><a class="btn ghost" href="../partners/">Explore GK3 Partners</a></div><div class="b-match"><article class="portal"><h3>GK3 Labs</h3><p>Try available intelligence and data tools, or discover new technology concepts.</p><a class="btn navy" href="../labs/">Explore tools</a></article><article class="portal"><h3>GK3 Vetted</h3><p>Professionals can demonstrate specific skills and express interest in relevant opportunities as they arise.</p><a class="btn navy" href="../vetted/#apply">Apply to be vetted</a></article></div></div></section>
+<section class="section" id="faq"><div class="wrap b-faq"><div class="sectionhead"><h2>Common questions.</h2></div>
+<details class="question"><summary>Is submitting a bounty the same as hiring someone?</summary><p>No. It is an inquiry about a possible project or solution. You decide whether to pursue any introduction and agree on terms directly with the provider. Public listing functionality is not live yet.</p></details>
+<details class="question"><summary>Does GK3 manage my project?</summary><p>GK3 helps connect demand with potential technology or independent providers. The customer and provider negotiate project scope, delivery, responsibilities and acceptance independently. Verification is skill-specific and does not guarantee the outcome of any project.</p></details>
+<details class="question"><summary>How are partners reviewed?</summary><p>GK3 Vetted reviews practical evidence of specific skills. Relevant feedback may inform reassessment or removal of credentials. A public ratings system and formal appeals process are planned; today, reviews are handled manually.</p></details>
+<details class="question"><summary>How do payments work?</summary><p>There is no checkout on this page. Project payments and any eligible GK3 introduction fee or revenue share are agreed in advance. GK3 does not hold project funds at this stage.</p></details>
+<details class="question"><summary>What happens if a product already exists?</summary><p>GK3 may suggest a suitable existing Labs tool or another technology partner instead of proposing custom development. You decide whether it fits.</p></details>
+</div></section>
+<section class="cta"><div class="wrap ctagrid"><div><h2>Bring your next opportunity to GK3.</h2><p>Start with the outcome you need, not the technology you think you need.</p></div><a class="btn navy" href="#start">Post a bounty</a></div></section>
+</main><footer class="footer"><div class="wrap"><div class="footergrid"><div><a href="../" class="wordmark" aria-label="GK3 home">GK<b>3</b></a><p><strong>MARKETING &amp; INTELLIGENCE</strong><br>Growth through partnership. Intelligence through connection.</p><p>Charleston, South Carolina</p></div><div><h3>Explore</h3><a href="../local/">GK3 Local</a><a href="../intelligence/">GK3 Intelligence</a><a href="../labs/">GK3 Labs</a><a href="../vetted/">GK3 Vetted</a><a href="../bounties/">GK3 Bounties</a></div><div><h3>Connect</h3><a href="../partners/">GK3 Partners</a><a href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer">Contact GK3</a><a href="../local/#rewards">Local rewards</a></div></div><div class="copyright">© <span class="year">2026</span> Gold Key Partners LLC. All rights reserved.</div></div></footer><dialog id="contact-dialog" aria-labelledby="contact-title"><button class="close" data-close aria-label="Close" type="button">×</button><h2 id="contact-title">What would you like to explore?</h2><p>Choose a path to discover the right opportunity for you.</p><div class="chooser"><a href="../local/">Local marketing &amp; sponsorship</a><a href="../intelligence/">Business intelligence</a><a href="../labs/">AI agents &amp; technology</a><a href="../vetted/">Verified talent &amp; specialist services</a><a href="../bounties/">Request a solution or post a bounty</a><a href="../partners/">Partner opportunities</a></div><a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Contact GK3 directly</a></dialog><script src="../assets/app.js" defer></script><script>
+(()=>{
+ "use strict";
+ const $=id=>document.getElementById(id);
+ const form=$("bounty-form"), output=$("brief-output"), brief=$("brief-text"), feedback=$("brief-feedback");
+ function value(id,fallback){return $(id).value.trim()||fallback;}
+ function buildBrief(){
+   return [
+     "GK3 BOUNTIES — PROJECT INQUIRY",
+     "",
+     "Business challenge and desired outcome:",
+     value("goal","Not specified"),
+     "",
+     "Capability: "+value("category","Not sure yet"),
+     "Proposed budget (USD): "+value("budget","Not determined yet"),
+     "Timeline: "+value("timeline","Flexible / not determined"),
+     "Existing systems: "+value("systems","Not specified"),
+     "",
+     "Desired deliverable / measure of success:",
+     value("deliverable","To be agreed with provider"),
+     "",
+     "This is an initial inquiry, not a contract, public listing or commitment. Scope, pricing, delivery, and responsibilities are to be agreed directly between the parties."
+   ].join("\n");
+ }
+ form.addEventListener("submit",e=>{
+   e.preventDefault();
+   if(!$("goal").value.trim()){
+     $("goal").setCustomValidity("Please describe the business challenge.");
+     $("goal").reportValidity();
+     return;
+   }
+   brief.value=buildBrief();
+   output.hidden=false;
+   feedback.textContent="Brief ready. Review, copy or save it before contacting GK3.";
+   brief.focus();
+ });
+ $("goal").addEventListener("input",()=>$("goal").setCustomValidity(""));
+ form.addEventListener("reset",()=>{
+   $("goal").setCustomValidity("");
+   output.hidden=true;
+   brief.value="";
+   feedback.textContent="";
+ });
+ $("copy-brief").addEventListener("click",async()=>{
+   if(!brief.value.trim()){feedback.textContent="Create or enter a brief first.";return;}
+   try{
+     if(navigator.clipboard&&window.isSecureContext){
+       await navigator.clipboard.writeText(brief.value);
+       feedback.textContent="Brief copied. Keep it for your GK3 follow-up.";
+       return;
+     }
+   }catch(e){}
+   brief.focus();brief.select();
+   try{
+     if(document.execCommand("copy")){
+       feedback.textContent="Brief copied. Keep it for your GK3 follow-up.";
+       return;
+     }
+   }catch(e){}
+   feedback.textContent="Text selected. Press Command+C (Mac) or Ctrl+C (Windows) to copy.";
+ });
+ $("download-brief").addEventListener("click",()=>{
+   if(!brief.value.trim()){feedback.textContent="Create or enter a brief first.";return;}
+   const blob=new Blob([brief.value+"\n"],{type:"text/plain;charset=utf-8"});
+   const url=URL.createObjectURL(blob);
+   const a=document.createElement("a");a.href=url;a.download="GK3-Bounty-Brief.txt";
+   document.body.appendChild(a);a.click();a.remove();
+   setTimeout(()=>URL.revokeObjectURL(url),2000);
+   feedback.textContent="Project brief prepared for download.";
+ });
+})();
+</script></body></html>
