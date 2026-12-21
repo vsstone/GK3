@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Engage Agent 005 | GK3 Labs</title>
+<style>
+:root{--navy:#102a43;--deep:#0a2035;--gold:#d4a135;--gold-dark:#93670c;--cream:#f7f5f0;--paper:#fffefa;--ink:#183248;--muted:#586c7c;--line:#dce4e8;--soft:#edf2f5;--green:#28775f;--radius:16px;--shadow:0 12px 30px #102a4310}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,input,textarea,select{font:inherit}button,a,input,textarea,select{outline-offset:3px}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:var(--navy);text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible{outline:3px solid #b58a2c}button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:10px;padding:10px 15px;font-weight:650}button:hover{background:#f2f5f8}button.primary,a.primary{background:var(--gold);color:var(--deep);border:1px solid var(--gold);font-weight:750}button.primary:hover,a.primary:hover{background:#e2b54e}a.primary{display:inline-flex;padding:10px 15px;border-radius:10px;align-items:center;justify-content:center}.ghost{background:transparent}.small{font-size:13px;padding:7px 11px}.danger{color:#a33c37}.muted{color:var(--muted)}.tiny{font-size:12px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800;color:var(--gold-dark)}.topbar{background:var(--deep);color:#fff;padding:18px max(24px,calc((100vw - 1280px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none!important}.wordmark{font-size:28px;font-weight:900;letter-spacing:-2px;line-height:1}.wordmark b{color:var(--gold)}.brandlabel{font-size:10px;letter-spacing:2px;line-height:1.5;font-weight:650;color:#d7e0e6}.toplink{font-size:13px;color:white}.hero{max-width:1280px;margin:auto;padding:30px 24px 20px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}.hero h1{font-size:clamp(32px,4vw,48px);letter-spacing:-1.9px;margin:4px 0 5px;line-height:1.1}.hero h1 span{color:var(--gold-dark)}.hero p{margin:0;color:var(--muted);max-width:770px}.version{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 13px;font-size:12px;white-space:nowrap}.version i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:7px}.shell{max-width:1280px;margin:auto;padding:0 24px 28px}.tabs{display:flex;gap:3px;overflow:auto;border-bottom:1px solid var(--line);margin-bottom:18px;scrollbar-width:thin}.tabs button{border:0;border-radius:0;background:none;white-space:nowrap;font-size:14px;padding:12px 16px;border-bottom:3px solid transparent}.tabs button[aria-selected=true]{color:var(--navy);border-bottom-color:var(--gold);font-weight:800}.panel[hidden],.hidden,[hidden]{display:none!important}.chat-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}.chat{overflow:hidden;display:flex;flex-direction:column;min-height:590px;height:min(690px,calc(100vh - 212px))}.chathead{background:var(--navy);color:white;display:flex;align-items:center;gap:11px;padding:16px 18px;min-height:76px}.avatar{flex:none;width:40px;height:40px;border-radius:12px;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-weight:900;letter-spacing:-1px;font-size:15px}.chathead h2{font-size:16px;margin:0;line-height:1.3}.chathead p{margin:2px 0 0;color:#c4d3de;font-size:12px}.head-actions{margin-left:auto;display:flex;gap:7px}.head-actions button{background:transparent;border:1px solid #ffffff40;color:white;padding:6px 9px;font-size:12px}.head-actions button:hover{background:#ffffff18}.messages{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:20px;display:flex;flex-direction:column;gap:17px;scrollbar-width:thin}.turn{max-width:93%;display:flex;flex-direction:column;gap:7px;align-self:flex-start}.turn.user{align-self:flex-end;max-width:85%}.sender{font-size:11px;font-weight:700;color:var(--muted);padding:0 4px}.bubble{background:var(--soft);border-radius:3px 14px 14px 14px;padding:12px 15px;white-space:pre-wrap;overflow-wrap:anywhere}.user .bubble{background:var(--navy);color:white;border-radius:14px 3px 14px 14px}.actionrow,.chips{display:flex;flex-wrap:wrap;gap:7px}.actionrow a{display:inline-flex;border:1px solid #b8c8d1;border-radius:9px;background:white;padding:8px 11px;font-size:13px;font-weight:700;align-items:center;gap:8px}.actionrow a:hover{background:var(--cream)}.chips button{font-size:12px;border-radius:999px;padding:7px 11px;font-weight:650;color:var(--navy);background:white}.chips button:hover{border-color:var(--gold);background:#fff8e7}.source{font-size:11px;color:var(--muted);padding-left:4px}.composer{padding:13px 16px 10px;background:white;border-top:1px solid var(--line)}.inputrow{display:flex;gap:8px;align-items:stretch}.inputrow input{flex:1;min-width:0;border:1px solid #bdcbd3;border-radius:10px;padding:11px 12px;color:var(--navy);background:#fff}.composer .tiny{margin:7px 0 0;line-height:1.35}.aside{display:grid;gap:14px}.aside .card{padding:18px}.aside h3{margin:0 0 8px;font-size:16px}.aside p{margin:0 0 10px}.route-list{display:grid;gap:8px}.route-list button{text-align:left;padding:10px 11px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}.route-list button span{color:var(--gold-dark)}.metricgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.metric{background:#f0f3f5;border:1px solid var(--line);padding:10px;border-radius:10px}.metric b{display:block;font-size:23px;line-height:1.15;letter-spacing:-.6px}.metric span{font-size:11px;color:var(--muted)}.aside .wide{grid-column:1/-1}.sectionhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px}.sectionhead h2{margin:0;font-size:24px;letter-spacing:-.6px}.sectionhead p{margin:4px 0 0;color:var(--muted)}.pad{padding:22px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.training-layout{display:grid;grid-template-columns:295px minmax(0,1fr);gap:17px}.field{display:grid;gap:5px;margin-bottom:13px}.field label{font-size:13px;font-weight:750}.field input,.field textarea,.field select{width:100%;min-width:0;background:#fff;border:1px solid #c6d1d8;border-radius:9px;padding:9px 11px;color:var(--ink)}.field textarea{resize:vertical;min-height:90px}.toolrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.notice{background:#fff7e5;border:1px solid #e9d5a6;color:#67501b;border-radius:10px;padding:11px 14px;font-size:13px;margin:0 0 16px}.record-list{max-height:515px;overflow:auto;display:grid;gap:6px;padding-right:2px}.record-list button{text-align:left;padding:9px 10px;font-size:13px}.record-list button[aria-current=true]{border-color:var(--gold);background:#fff8e8}.record-list small{display:block;color:var(--muted);font-size:11px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sep{height:1px;background:var(--line);margin:20px 0}.status{min-height:20px;font-size:13px;color:var(--green);font-weight:650;margin-top:8px}.status.error{color:#a33c37}.tablewrap{overflow:auto}.table{border-collapse:collapse;width:100%;font-size:13px}.table th,.table td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.table th{color:var(--muted);font-size:12px}.pass{color:var(--green);font-weight:800}.fail{color:#b33f36;font-weight:800}.tag{font-size:11px;border-radius:6px;background:var(--soft);padding:4px 7px}.code{background:#0a2035;color:#e4ecf3;padding:15px;border-radius:10px;white-space:pre-wrap;word-break:break-word;font:12px/1.6 ui-monospace,monospace;max-height:330px;overflow:auto}.steps{padding-left:22px}.steps li{margin:8px 0}.footer{max-width:1280px;margin:auto;padding:0 24px 24px;color:var(--muted);font-size:12px}.footer a{text-decoration:underline}.barrow{display:grid;grid-template-columns:minmax(90px,1fr) minmax(80px,1.2fr) 35px;align-items:center;gap:10px;margin:10px 0;font-size:13px}.bar{height:10px;border-radius:999px;background:var(--soft);overflow:hidden}.bar i{height:100%;display:block;background:var(--gold);border-radius:999px}.widget-only{display:none}.widget-mode{background:transparent}.widget-mode .topbar,.widget-mode .hero,.widget-mode .tabs,.widget-mode .aside,.widget-mode .footer,.widget-mode #training,.widget-mode #insights,.widget-mode #install,.widget-mode #tests{display:none!important}.widget-mode .shell{padding:0;width:100%;height:100dvh;max-width:unset;margin:0}.widget-mode .chat-layout{display:block;height:100%}.widget-mode .chat{height:100dvh;min-height:0;border-radius:15px;box-shadow:none}.widget-mode .chathead{min-height:66px;padding:12px 13px}.widget-mode .messages{padding:14px;gap:12px}.widget-mode .composer{padding:10px}.widget-mode .turn{max-width:98%}.widget-mode .widget-only{display:block}.widget-mode .widget-home{display:none}.widget-mode .actionrow a{font-size:12px}.widget-mode .bubble{font-size:14px;padding:10px 12px}.widget-mode .chathead .avatar{width:35px;height:35px}.widget-mode .head-actions button{font-size:12px}.widget-mode .chathead h2{font-size:15px}
+@media(max-width:850px){.chat-layout{grid-template-columns:1fr}.aside{grid-template-columns:1fr 1fr}.chat{height:640px;min-height:480px}.training-layout{grid-template-columns:1fr}.record-list{max-height:215px}.hero{align-items:flex-start}.version{display:none}}@media(max-width:520px){.topbar{padding:14px 15px}.brandlabel{letter-spacing:1px}.toplink{font-size:12px}.hero{padding:22px 13px 15px}.hero h1{font-size:34px}.shell{padding:0 10px 18px}.tabs button{padding:11px 12px}.chat{height:calc(100dvh - 195px);min-height:460px}.messages{padding:13px}.aside,.grid2,.formgrid{grid-template-columns:1fr}.pad{padding:15px}.chathead{padding:12px}.composer{padding:10px}.inputrow input{font-size:16px}.sectionhead{flex-wrap:wrap}.footer{padding:0 13px 15px}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="https://g-k-3.com/" target="_blank" rel="noopener"><span class="wordmark">GK<b>3</b></span><span class="brandlabel">MARKETING &amp;<br>INTELLIGENCE</span></a><a class="toplink" href="https://g-k-3.com/labs/" target="_blank" rel="noopener">GK3 Labs ↗</a></header>
+<section class="hero"><div><div class="eyebrow">GK3 Labs / Agent 005</div><h1>Engage <span>Agent</span></h1><p>Welcome visitors, understand what they need, and guide them toward the right opportunity.</p></div><div class="version"><i></i>V1 · Local prototype</div></section>
+<main class="shell">
+<nav class="tabs" role="tablist" aria-label="Agent workspace"><button id="tab-chat" role="tab" aria-controls="chat" aria-selected="true" data-tab="chat">Live demo</button><button id="tab-training" role="tab" aria-controls="training" aria-selected="false" data-tab="training">Training center</button><button id="tab-insights" role="tab" aria-controls="insights" aria-selected="false" data-tab="insights">Session intelligence</button><button id="tab-tests" role="tab" aria-controls="tests" aria-selected="false" data-tab="tests">Quality tests</button><button id="tab-install" role="tab" aria-controls="install" aria-selected="false" data-tab="install">Install &amp; guide</button></nav>
+<section id="chat" role="tabpanel" aria-labelledby="tab-chat" class="panel">
+<div class="chat-layout">
+<article class="card chat" aria-label="Engage Agent conversation">
+<header class="chathead"><div class="avatar" aria-hidden="true">GK3</div><div><h2 id="agent-name">Engage Agent</h2><p id="agent-subtitle">GK3 concierge · automated prototype</p></div><div class="head-actions"><button id="reset-chat" type="button" title="Reset this conversation">Reset</button><button id="close-widget" class="widget-only" type="button" aria-label="Close conversation">✕</button></div></header>
+<div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions" aria-label="Conversation"></div>
+<form class="composer" id="chat-form"><div class="inputrow"><input id="chat-input" type="text" placeholder="Ask about GK3 or tell me what you need…" maxlength="500" aria-label="Your message" autocomplete="off"><button class="primary" type="submit">Send</button></div><p class="tiny muted">Automated, rule-based assistant. Chat stays in this session; don't enter sensitive information.</p></form>
+</article>
+<aside class="aside widget-home"><div class="card"><h3>Try a conversation</h3><p class="muted tiny">Choose a goal or ask a question in your own words.</p><div class="route-list" id="examples"></div></div><div class="card"><h3>This session</h3><div class="metricgrid"><div class="metric"><b id="metric-questions">0</b><span>Questions</span></div><div class="metric"><b id="metric-matches">0</b><span>Answers matched</span></div><div class="metric"><b id="metric-clicks">0</b><span>Link clicks</span></div><div class="metric"><b id="metric-gaps">0</b><span>Unresolved</span></div></div><button class="small" data-tab="insights">View session insights →</button></div><div class="card"><h3>About this agent</h3><p class="tiny muted">Uses approved GK3 knowledge and deterministic intent matching. No LLM, external analytics, form submission or account access.</p><button class="small" data-tab="training">Edit local knowledge →</button></div></aside>
+</div></section>
+<section id="training" class="panel" role="tabpanel" aria-labelledby="tab-training" hidden>
+<div class="sectionhead"><div><h2>Training center</h2><p>Manage the public knowledge and behavior used by this prototype.</p></div><button id="reset-config" class="small danger">Restore packaged defaults</button></div>
+<div class="notice">Local editing sandbox, not a secured administration portal. Changes can be saved on this browser and tested here. Export a configured HTML file to publish them. Never include confidential data, API keys or private documents.</div>
+<div class="grid2">
+<div class="card pad"><h3 style="margin-top:0">Business profile</h3><form id="profile-form"><div class="formgrid"><div class="field"><label for="business">Business name</label><input id="business" required maxlength="80"></div><div class="field"><label for="assistant">Assistant name</label><input id="assistant" required maxlength="80"></div></div><div class="field"><label for="greeting">Welcome message</label><textarea id="greeting" required maxlength="700"></textarea></div><div class="field"><label for="website">Public website URL</label><input id="website" type="url" required></div><div class="field"><label for="contact">Inquiry or contact URL</label><input id="contact" type="url" required></div><button class="primary" type="submit">Save profile</button></form></div>
+<div class="card pad"><h3 style="margin-top:0">Knowledge management</h3><div class="metricgrid"><div class="metric"><b id="kb-count">0</b><span>Knowledge entries</span></div><div class="metric"><b id="category-count">0</b><span>Categories</span></div></div><p class="muted tiny">Add approved answers, example phrases and helpful HTTPS links. The agent searches these phrases and carries a limited topic context across questions.</p><div class="toolrow"><button id="export-config">Export JSON</button><button id="import-config">Import JSON</button><input type="file" id="config-file" accept=".json,application/json" hidden><button class="primary" id="export-html">Export deployable HTML</button></div><p class="tiny muted">An exported HTML includes the full public configuration. Standalone edits do not update the live widget until you publish that file.</p><div class="status" role="status" id="training-status"></div></div>
+</div><div class="sep"></div>
+<div class="training-layout"><div class="card pad"><div class="toolrow" style="justify-content:space-between"><h3 style="margin:0">Knowledge entries</h3><button class="small" id="new-record">+ Add</button></div><div class="field" style="margin-top:12px"><label for="record-filter">Search entries</label><input id="record-filter" placeholder="Search title or category"></div><div class="record-list" id="record-list"></div></div>
+<div class="card pad"><h3 id="record-heading" style="margin-top:0">Edit knowledge entry</h3><form id="record-form"><div class="formgrid"><div class="field"><label for="record-title">Title</label><input id="record-title" required maxlength="100"></div><div class="field"><label for="record-category">Category</label><input id="record-category" required maxlength="70"></div></div><div class="field"><label for="record-keywords">Example questions and matching phrases (one per line)</label><textarea id="record-keywords" required rows="5"></textarea></div><div class="field"><label for="record-answer">Approved answer</label><textarea id="record-answer" required rows="5" maxlength="3500"></textarea></div><div class="field"><label for="record-links">Links (one per line: label | HTTPS URL)</label><textarea id="record-links" rows="3" placeholder="Explore our website | https://example.com/"></textarea></div><div class="toolrow"><button class="primary" type="submit">Save entry</button><button id="delete-record" class="danger" type="button">Delete entry</button></div></form><div class="sep"></div><h3 style="margin:0 0 8px">Preview a question</h3><form id="preview-form" class="inputrow"><input id="preview-question" maxlength="500" placeholder="Enter a test question" aria-label="Test knowledge question"><button type="submit">Test</button></form><div id="preview-result" class="notice" style="margin:12px 0 0" hidden></div></div></div>
+</section>
+<section id="insights" class="panel" role="tabpanel" aria-labelledby="tab-insights" hidden><div class="sectionhead"><div><h2>Session intelligence</h2><p>Review activity from this browser session only. These are not website-wide analytics.</p></div><button class="primary" id="export-insights">Export aggregate JSON</button></div><div class="card pad"><div id="insight-metrics" class="metricgrid" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))"></div><p class="muted tiny">A link click is not a submitted form, an acquired lead or a conversion. No raw chat or visitor identifiers are included in exports.</p></div><div class="grid2" style="margin-top:16px"><div class="card pad"><h3 style="margin-top:0">Topics matched</h3><div id="topic-chart"></div></div><div class="card pad"><h3 style="margin-top:0">Outcome and knowledge gaps</h3><div id="gap-info"></div><div class="sep"></div><h3 style="margin:0 0 8px">Guided inquiry brief</h3><p class="tiny muted">Only the selected, non-identifying options are included. You can review and manually paste the brief into an inquiry form.</p><pre id="brief" class="code"></pre><button id="copy-brief" class="small">Copy brief</button></div></div></section>
+<section id="tests" class="panel" role="tabpanel" aria-labelledby="tab-tests" hidden><div class="sectionhead"><div><h2>Quality tests</h2><p>Run sample GK3 questions against the current local knowledge. Each test checks the expected route, not answer accuracy or production safety.</p></div><button class="primary" id="run-tests">Run tests</button></div><div class="card pad"><p id="test-summary" role="status">Run the tests to check the agent’s routing.</p><div class="tablewrap"><table class="table"><thead><tr><th>Question</th><th>Expected route</th><th>Actual route</th><th>Result</th></tr></thead><tbody id="test-rows"></tbody></table></div></div></section>
+<section id="install" class="panel" role="tabpanel" aria-labelledby="tab-install" hidden><div class="sectionhead"><div><h2>Install Engage Agent</h2><p>One self-contained HTML file. No API keys, packages or server required.</p></div></div><div class="grid2"><div class="card pad"><h3 style="margin-top:0">1. Publish the agent</h3><ol class="steps"><li>Download the file named <strong>engage-agent.html</strong>.</li><li>Upload it to the root of the GK3 GitHub repository. Do not replace any existing index.html.</li><li>Commit and wait for GitHub Pages deployment.</li><li>Open <a href="https://g-k-3.com/engage-agent.html" target="_blank" rel="noopener">g-k-3.com/engage-agent.html ↗</a> and run a test conversation.</li></ol><p class="tiny muted">This file alone does not change the Labs marketplace or other site pages. Add the link and widget separately after testing.</p></div><div class="card pad"><h3 style="margin-top:0">2. Configure and improve</h3><ol class="steps"><li>Open the Training center and update approved public knowledge.</li><li>Run Quality tests and sample conversations.</li><li>Export the configured HTML and inspect the public content.</li><li>Replace only the existing <strong>engage-agent.html</strong> in your repository.</li></ol><p class="tiny muted">Each visitor starts with the configuration embedded in the published HTML. Local edits never propagate by themselves.</p></div></div><div class="card pad" style="margin-top:16px"><h3 style="margin-top:0">3. Add a floating chat widget</h3><p>After the standalone page is live, paste this snippet just before the closing body tag on an individual page. Test one page before adding to shared navigation. The widget loads the agent in an iframe when opened.</p><div class="field"><label for="embed-url">Published Engage Agent URL</label><input id="embed-url" type="url" value="https://g-k-3.com/engage-agent.html"></div><div class="toolrow"><button id="generate-embed">Generate embed code</button><button class="primary" id="copy-embed">Copy embed code</button><button id="preview-widget">Preview widget mode</button></div><pre class="code" id="embed-code"></pre><p class="tiny muted">The embed is a front-end integration only. It doesn't collect data centrally, access a page's contents, or submit inquiries. The host page controls whether the widget is open. Confirm the published hostname matches the iframe URL.</p><div id="install-status" role="status" class="status"></div></div></section>
+</main><footer class="footer">GK3 Labs · Engage Agent 005 V1 · <a href="https://tally.so/r/m6glkk" id="footer-contact" target="_blank" rel="noopener">Contact GK3</a></footer>
+<script id="embedded-config" type="application/json">{
+  "schema": "gk3-engage-config-v1",
+  "business": "GK3",
+  "assistant": "Engage Agent",
+  "greeting": "Welcome to GK3. What brings you here today? I can help you find growth tools, intelligence, local advertising or the right partnership.",
+  "contact": "https://tally.so/r/m6glkk",
+  "website": "https://g-k-3.com/",
+  "records": [
+    {
+      "id": "about",
+      "category": "GK3",
+      "title": "What is GK3?",
+      "keywords": [
+        "what is gk3",
+        "what do you do",
+        "about gk3",
+        "how does gk3 work",
+        "who are you",
+        "company",
+        "what does gk3 do",
+        "what is this website"
+      ],
+      "answer": "GK3 connects local marketing, business intelligence, experimental AI tools and independent expertise. Based in Charleston, South Carolina, GK3 helps businesses explore growth opportunities through partnerships. You can start with a free Labs tool or describe the outcome you want.",
+      "links": [
+        {
+          "label": "Explore GK3",
+          "url": "https://g-k-3.com/"
+        },
+        {
+          "label": "Get in touch",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "category": "Local growth",
+      "title": "Local marketing and growth",
+      "keywords": [
+        "local marketing",
+        "more customers",
+        "grow my business",
+        "get more leads",
+        "marketing",
+        "customer acquisition",
+        "advertising",
+        "get customers",
+        "grow business",
+        "local business",
+        "restaurants",
+        "cafe",
+        "coffee shop",
+        "contractor",
+        "hvac",
+        "plumber"
+      ],
+      "answer": "GK3 Local connects participating businesses, complementary sponsors and customers through neighborhood campaigns. Options include packaging QR offers (Reach), in-store activations (Counter), and merchant-approved CRM campaigns (GK3 Engage). Start with one measurable pilot; availability and scope depend on participating partners.",
+      "links": [
+        {
+          "label": "Explore GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Discuss a pilot",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "category": "Local growth",
+      "title": "Become a local host",
+      "keywords": [
+        "host partnership",
+        "become a host",
+        "my restaurant",
+        "my cafe",
+        "my coffee shop",
+        "my store",
+        "distribution partner",
+        "host a campaign",
+        "food packaging",
+        "host business"
+      ],
+      "answer": "Local hosts can explore sponsored growth tools, loyalty offers and campaign placements. GK3 structures the economics with the host and sponsor; exact costs, responsibilities and funding depend on an approved pilot. Tell GK3 your business type and location in the inquiry form.",
+      "links": [
+        {
+          "label": "Host partnership",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Submit an inquiry",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "spotlight",
+      "category": "Local growth",
+      "title": "Free Charleston Spotlight ad",
+      "keywords": [
+        "spotlight",
+        "free coupon",
+        "free ad",
+        "free advertising",
+        "submit coupon",
+        "coupon",
+        "list my business",
+        "discount",
+        "local offer",
+        "promote coupon",
+        "free listing"
+      ],
+      "answer": "Charleston Spotlight accepts business coupon submissions for consideration without a standard listing fee. The network is designed to distribute approved offers through participating restaurants, cafés, QR activations and digital channels. A submission does not guarantee placement or reach. Use the Spotlight page to see the program or submit an offer.",
+      "links": [
+        {
+          "label": "Charleston Spotlight",
+          "url": "https://g-k-3.com/local/spotlight/charleston/"
+        },
+        {
+          "label": "Submit an offer",
+          "url": "https://g-k-3.com/local/spotlight/charleston/#advertise"
+        }
+      ]
+    },
+    {
+      "id": "sponsor",
+      "category": "Local growth",
+      "title": "Become a sponsor",
+      "keywords": [
+        "sponsor",
+        "sponsorship",
+        "sponsored advertising",
+        "advertise in neighborhoods",
+        "neighborhood marketing",
+        "sponsor a cafe",
+        "sponsor a restaurant",
+        "sponsored growth"
+      ],
+      "answer": "Growth sponsors can explore relevant neighborhood exposure by funding approved campaigns with complementary local businesses. Placements can include packaging, in-store QR programs and authorized digital campaigns. Funding, audience reach and measurement are agreed per pilot, not guaranteed.",
+      "links": [
+        {
+          "label": "Explore sponsorship",
+          "url": "https://g-k-3.com/local/#sponsors"
+        },
+        {
+          "label": "Discuss sponsorship",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "category": "Local growth",
+      "title": "GK3 Reach",
+      "keywords": [
+        "gk3 reach",
+        "packaging",
+        "pizza box",
+        "stickers",
+        "takeout bag",
+        "food delivery",
+        "qr sticker"
+      ],
+      "answer": "GK3 Reach uses sponsored QR placements on participating businesses’ packaging to offer customers a reason to engage, return or redeem an approved offer. Campaign-specific codes can distinguish scans and other approved events. Pilot scope and costs depend on the host and sponsor.",
+      "links": [
+        {
+          "label": "GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Discuss Reach",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "category": "Local growth",
+      "title": "GK3 Counter",
+      "keywords": [
+        "gk3 counter",
+        "followers counter",
+        "social media counter",
+        "smiirl",
+        "in store display",
+        "countertop",
+        "foot traffic"
+      ],
+      "answer": "GK3 Counter pairs an in-store social follower display with relevant sponsor messaging and a QR-based offer. It is designed to convert foot traffic into measurable digital engagement. Setup and sponsorship depend on the agreed pilot.",
+      "links": [
+        {
+          "label": "GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Discuss Counter",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "engage-campaign",
+      "category": "Local growth",
+      "title": "GK3 Engage campaigns",
+      "keywords": [
+        "gk3 engage",
+        "crm campaign",
+        "sponsored crm",
+        "reactivate customers",
+        "customer activation",
+        "reactivation campaign",
+        "loyalty campaign",
+        "email campaign",
+        "referral campaign"
+      ],
+      "answer": "GK3 Engage is the local campaign offering for merchant-approved CRM activations, loyalty, referrals and reputation tools through technology partners. It is distinct from Engage Agent 005. Campaigns require the appropriate permissions, reviewed messaging and agreed scope.",
+      "links": [
+        {
+          "label": "GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Discuss a campaign",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "bundle",
+      "category": "Local growth",
+      "title": "Market Domination",
+      "keywords": [
+        "market domination",
+        "bundle",
+        "combine campaigns",
+        "multiple locations",
+        "reach counter engage"
+      ],
+      "answer": "GK3 Market Domination combines Reach, Counter and Engage across complementary businesses. GK3 recommends starting with a measurable pilot before expanding. The exact scope, sponsorship and cost depend on the opportunity.",
+      "links": [
+        {
+          "label": "GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Discuss a bundle",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "category": "Local growth",
+      "title": "Local rewards",
+      "keywords": [
+        "redeem",
+        "local rewards",
+        "find deals",
+        "find coupons",
+        "save money",
+        "customer rewards",
+        "coupon redemption",
+        "consumer"
+      ],
+      "answer": "Local rewards are merchant-approved offers connected to participating GK3 campaigns. Availability and redemption terms depend on the specific offer; no active reward is guaranteed. Check the local rewards and Spotlight pages for available offers.",
+      "links": [
+        {
+          "label": "Local rewards",
+          "url": "https://g-k-3.com/local/#rewards"
+        },
+        {
+          "label": "Charleston Spotlight",
+          "url": "https://g-k-3.com/local/spotlight/charleston/#offers"
+        }
+      ]
+    },
+    {
+      "id": "intelligence",
+      "category": "Intelligence",
+      "title": "Business intelligence services",
+      "keywords": [
+        "business intelligence",
+        "business analytics",
+        "intelligence report",
+        "market research",
+        "data insights",
+        "analyze my business",
+        "business performance",
+        "business data",
+        "intelligence"
+      ],
+      "answer": "GK3 Intelligence explores authorized business data, publicly available metrics and campaign results to help businesses make better decisions. The concierge report is a proposed pilot. For a self-service starting point, try the relevant free tool in GK3 Labs.",
+      "links": [
+        {
+          "label": "GK3 Intelligence",
+          "url": "https://g-k-3.com/intelligence/"
+        },
+        {
+          "label": "Explore Labs",
+          "url": "https://g-k-3.com/labs/"
+        }
+      ]
+    },
+    {
+      "id": "crm",
+      "category": "Intelligence",
+      "title": "Intelligence Agent 001",
+      "keywords": [
+        "crm intelligence",
+        "intelligence agent",
+        "agent 001",
+        "crm",
+        "dormant list",
+        "customer list",
+        "past customers",
+        "customer database",
+        "analyze customer data",
+        "reactivation",
+        "analyze crm",
+        "customer intelligence",
+        "quotes",
+        "maintenance opportunities"
+      ],
+      "answer": "Intelligence Agent V5 analyzes authorized customer, job and quote CSVs in your browser. It identifies reviewable segments such as reactivation, maintenance and open-quote opportunities, supports candidate exports, and creates an aggregate master AI packet for optional manual sharing with an approved LLM. It does not connect automatically to your CRM or send outreach.",
+      "links": [
+        {
+          "label": "Launch Intelligence Agent V5",
+          "url": "https://g-k-3.com/intelligence-agent-v5.html"
+        },
+        {
+          "label": "Read the tutorial",
+          "url": "https://g-k-3.com/labs/intelligence-agent-overview.html"
+        }
+      ]
+    },
+    {
+      "id": "growiq",
+      "category": "Intelligence",
+      "title": "GrowIQ · Agent 002",
+      "keywords": [
+        "growiq",
+        "grow iq",
+        "growth iq",
+        "agent 002",
+        "zip code",
+        "zip codes",
+        "territory",
+        "territories",
+        "neighborhood intelligence",
+        "where to market",
+        "where to advertise",
+        "marketing dollars",
+        "where should i spend",
+        "where should i focus",
+        "where should i market",
+        "where should we market",
+        "best neighborhoods",
+        "best zip codes",
+        "job economics"
+      ],
+      "answer": "GrowIQ helps analyze service territories, customer history, job economics and quote performance. Use the results to prioritize territories and measured marketing experiments. The quality of its recommendations depends on the geographic and financial fields supplied; it is not a guarantee of demand or ROI.",
+      "links": [
+        {
+          "label": "Launch GrowIQ",
+          "url": "https://g-k-3.com/labs/growiq.html"
+        },
+        {
+          "label": "Read the tutorial",
+          "url": "https://g-k-3.com/labs/growiq-overview.html"
+        }
+      ]
+    },
+    {
+      "id": "dataready",
+      "category": "Intelligence",
+      "title": "DataReady · Agent 003",
+      "keywords": [
+        "dataready",
+        "data ready",
+        "agent 003",
+        "clean data",
+        "clean my crm",
+        "clean up",
+        "duplicate",
+        "duplicates",
+        "duplicate records",
+        "duplicate contacts",
+        "duplicate customers",
+        "dedupe",
+        "messy spreadsheet",
+        "normalize",
+        "format csv",
+        "data cleaning",
+        "bad data"
+      ],
+      "answer": "DataReady prepares customer CSVs for review: normalize contact fields, examine possible duplicates, identify quality and permission concerns, and export cleaned records or reviewed campaign candidates. It works locally on authorized inputs and does not send messages.",
+      "links": [
+        {
+          "label": "Launch DataReady",
+          "url": "https://g-k-3.com/labs/dataready.html"
+        },
+        {
+          "label": "Read the tutorial",
+          "url": "https://g-k-3.com/labs/dataready-overview.html"
+        }
+      ]
+    },
+    {
+      "id": "propertyiq",
+      "category": "Intelligence",
+      "title": "PropertyIQ · Agent 004",
+      "keywords": [
+        "propertyiq",
+        "property iq",
+        "agent 004",
+        "real estate",
+        "property value",
+        "property report",
+        "comparable sales",
+        "property analysis",
+        "home value",
+        "property address",
+        "real estate agent",
+        "buy a house"
+      ],
+      "answer": "PropertyIQ organizes property research, comparable sales and ownership or rental scenarios. You can use its research links, local knowledge tools and manual AI research handoff. It is a decision-support tool, not an appraisal or a guarantee of property value.",
+      "links": [
+        {
+          "label": "Launch PropertyIQ",
+          "url": "https://g-k-3.com/labs/propertyiq.html"
+        },
+        {
+          "label": "Read the tutorial",
+          "url": "https://g-k-3.com/labs/propertyiq-overview.html"
+        }
+      ]
+    },
+    {
+      "id": "labs",
+      "category": "Technology",
+      "title": "GK3 Labs marketplace",
+      "keywords": [
+        "labs",
+        "ai agents",
+        "ai tools",
+        "agent marketplace",
+        "free tools",
+        "technology",
+        "software",
+        "automation tools",
+        "try an agent",
+        "what agents",
+        "test tools",
+        "ai technology"
+      ],
+      "answer": "GK3 Labs offers four established experimental tools to explore: Intelligence Agent, GrowIQ, DataReady and PropertyIQ. Engage Agent 005 is the new conversational prototype. The listed tools are free to test; future product availability and subscription terms depend on development and validation.",
+      "links": [
+        {
+          "label": "Explore GK3 Labs",
+          "url": "https://g-k-3.com/labs/"
+        },
+        {
+          "label": "Find the right tool",
+          "url": "https://g-k-3.com/engage-agent.html"
+        }
+      ]
+    },
+    {
+      "id": "engage-agent",
+      "category": "Technology",
+      "title": "Engage Agent 005",
+      "keywords": [
+        "engage agent",
+        "engage005",
+        "agent 005",
+        "chatbot",
+        "website assistant",
+        "ai receptionist",
+        "onboarding bot",
+        "website chatbot",
+        "support bot",
+        "what are you",
+        "are you ai",
+        "bot"
+      ],
+      "answer": "Engage Agent 005 is GK3’s browser-based conversational concierge prototype. It matches questions against an approved business knowledge base, recommends resources and provides guided next steps. This version does not call a live LLM, submit forms, book appointments or learn automatically across visitors.",
+      "links": [
+        {
+          "label": "Open Engage Agent",
+          "url": "https://g-k-3.com/engage-agent.html"
+        },
+        {
+          "label": "Discuss a business version",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "custom",
+      "category": "Technology",
+      "title": "Custom technology and automation",
+      "keywords": [
+        "build an app",
+        "build an agent",
+        "custom agent",
+        "build a tool",
+        "automate",
+        "automation",
+        "workflow",
+        "api integration",
+        "custom software",
+        "save time",
+        "repetitive tasks",
+        "need a developer",
+        "build something",
+        "custom project"
+      ],
+      "answer": "Start by describing the desired outcome and which repetitive steps you want to reduce. GK3 can explore existing technology in Labs or a relevant independent specialist through Bounties or Vetted. Availability, implementation and project scope are agreed separately.",
+      "links": [
+        {
+          "label": "Describe your project",
+          "url": "https://g-k-3.com/bounties/"
+        },
+        {
+          "label": "Browse available tools",
+          "url": "https://g-k-3.com/labs/"
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "category": "Partners",
+      "title": "Technology and developer partnerships",
+      "keywords": [
+        "developer",
+        "i built an agent",
+        "sell my agent",
+        "distribute my product",
+        "white label",
+        "white-label",
+        "license software",
+        "technology partner",
+        "agent developer",
+        "submit an agent",
+        "list my agent",
+        "monetize my agent"
+      ],
+      "answer": "GK3 welcomes inquiries from independent developers with a working tool, a clear business outcome, defined costs and responsible data practices. GK3 can explore demand validation, distribution and commercial fit. Any licensing, revenue share or listing is agreed separately.",
+      "links": [
+        {
+          "label": "Developer partnerships",
+          "url": "https://g-k-3.com/partners/#developers"
+        },
+        {
+          "label": "Partner inquiry",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "growth-partner",
+      "category": "Partners",
+      "title": "Gold Key growth partners",
+      "keywords": [
+        "gold key partner",
+        "growth partner",
+        "sales partner",
+        "distributor",
+        "referral commission",
+        "sell for gk3",
+        "become a sales partner",
+        "introduce customers",
+        "sales representative"
+      ],
+      "answer": "Growth partners can introduce businesses, sponsors or qualified customers to the network. Compensation, attribution and responsibilities are agreed for each opportunity; there is no guaranteed commission or earnings. Submit a partner inquiry to discuss fit.",
+      "links": [
+        {
+          "label": "GK3 Partners",
+          "url": "https://g-k-3.com/partners/"
+        },
+        {
+          "label": "Apply as a partner",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "partners",
+      "category": "Partners",
+      "title": "Become a GK3 partner",
+      "keywords": [
+        "partner",
+        "partnership",
+        "join network",
+        "join gk3",
+        "work with gk3",
+        "become a partner",
+        "collaborate"
+      ],
+      "answer": "Gold Key Partners connects developers, growth partners, distribution hosts, sponsors and independent specialists. Each relationship is based on the contribution and agreed scope. What you can contribute determines the next step.",
+      "links": [
+        {
+          "label": "Explore partners",
+          "url": "https://g-k-3.com/partners/"
+        },
+        {
+          "label": "Partner inquiry",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "vet-apply",
+      "category": "Talent \u0026 projects",
+      "title": "Apply for skill verification",
+      "keywords": [
+        "get vetted",
+        "become vetted",
+        "apply for vetted",
+        "verify my skills",
+        "vet my skills",
+        "join talent",
+        "i am a developer",
+        "i am a freelancer",
+        "prove my skills",
+        "credential"
+      ],
+      "answer": "GK3 Vetted reviews demonstrated capabilities for specific skills, using evidence such as a portfolio, practical sample or demonstration. Verification is selective and does not guarantee work. Start with a description of your skill and what you can demonstrate.",
+      "links": [
+        {
+          "label": "GK3 Vetted",
+          "url": "https://g-k-3.com/vetted/"
+        },
+        {
+          "label": "Apply for review",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "vetted",
+      "category": "Talent \u0026 projects",
+      "title": "Find verified expertise",
+      "keywords": [
+        "vetted",
+        "verified talent",
+        "hire someone",
+        "hire a specialist",
+        "find talent",
+        "find a specialist",
+        "hire developer",
+        "freelancer",
+        "human expertise",
+        "skill verification",
+        "hire an expert",
+        "talent marketplace"
+      ],
+      "answer": "GK3 Vetted is a selective network focused on demonstrated skills. Areas of interest include agents, automation, data, marketing and technical delivery. Introductions depend on reviewed capabilities and availability. Independent parties agree on and manage their own work.",
+      "links": [
+        {
+          "label": "Explore GK3 Vetted",
+          "url": "https://g-k-3.com/vetted/"
+        },
+        {
+          "label": "Describe a project",
+          "url": "https://g-k-3.com/bounties/"
+        }
+      ]
+    },
+    {
+      "id": "bounty",
+      "category": "Talent \u0026 projects",
+      "title": "Post a bounty",
+      "keywords": [
+        "bounty",
+        "post a job",
+        "post a project",
+        "task",
+        "need something built",
+        "job board",
+        "budget and timeline",
+        "project request",
+        "bounty board",
+        "post a bounty"
+      ],
+      "answer": "Bounties capture a business challenge, the desired outcome, proposed budget and timeline. GK3 may introduce a suitable tool or independent specialist when available. Initial introductions are manual; the business and provider agree on scope, delivery and terms directly.",
+      "links": [
+        {
+          "label": "Explore Bounties",
+          "url": "https://g-k-3.com/bounties/"
+        },
+        {
+          "label": "Submit a request",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "category": "General",
+      "title": "Pricing and availability",
+      "keywords": [
+        "price",
+        "prices",
+        "pricing",
+        "how much",
+        "cost",
+        "costs",
+        "subscription",
+        "fee",
+        "free",
+        "charge",
+        "paid",
+        "payment"
+      ],
+      "answer": "Current Labs prototypes are free to test. Charleston Spotlight does not have a standard listing fee. Other services, sponsorships, custom projects and partner arrangements depend on the agreed scope and availability. GK3 has no universal price for these offerings.",
+      "links": [
+        {
+          "label": "Explore Labs",
+          "url": "https://g-k-3.com/labs/"
+        },
+        {
+          "label": "Ask GK3 for details",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "category": "General",
+      "title": "Privacy and data handling",
+      "keywords": [
+        "privacy",
+        "data privacy",
+        "data security",
+        "secure",
+        "upload data",
+        "personal information",
+        "share my data",
+        "what data",
+        "crm privacy",
+        "data stored",
+        "data retention",
+        "private",
+        "confidential"
+      ],
+      "answer": "Engage V1 processes the conversation locally in this browser and does not transmit chat content to GK3 or an AI provider. The session is not saved by this tool. Other GK3 tools have their own data-handling instructions. Never enter passwords, confidential records or raw customer lists here. Opening external links and submitting an inquiry are separate actions.",
+      "links": [
+        {
+          "label": "Read Labs data notes",
+          "url": "https://g-k-3.com/labs/"
+        },
+        {
+          "label": "Contact GK3",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "category": "General",
+      "title": "Where GK3 operates",
+      "keywords": [
+        "where are you located",
+        "location",
+        "charleston",
+        "south carolina",
+        "where do you operate",
+        "outside charleston",
+        "other cities",
+        "where are you based"
+      ],
+      "answer": "GK3 is based in Charleston, South Carolina. The local network begins with Charleston-area pilot inquiries. Online tools are available to explore independently; other local markets and program availability depend on development and partners.",
+      "links": [
+        {
+          "label": "GK3 Local",
+          "url": "https://g-k-3.com/local/"
+        },
+        {
+          "label": "Contact GK3",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "category": "General",
+      "title": "Contact a person",
+      "keywords": [
+        "contact",
+        "human",
+        "talk to someone",
+        "speak to someone",
+        "speak to a person",
+        "talk to a human",
+        "phone number",
+        "email address",
+        "contact us",
+        "book a call",
+        "schedule a meeting",
+        "support",
+        "help desk",
+        "customer service"
+      ],
+      "answer": "You can contact GK3 through the existing inquiry form. You decide what details to provide. I can help you identify the relevant topic, but I cannot submit the form, schedule a meeting or promise a response time.",
+      "links": [
+        {
+          "label": "Open GK3 inquiry form",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "category": "Technology",
+      "title": "CRM integrations and imports",
+      "keywords": [
+        "jobber",
+        "hubspot",
+        "square",
+        "toast",
+        "crm integration",
+        "connect crm",
+        "api",
+        "integration",
+        "import csv",
+        "spreadsheet",
+        "pos",
+        "export csv"
+      ],
+      "answer": "The current CRM tools accept relevant CSV data exported from authorized systems; they do not automatically connect to Jobber, HubSpot, Toast or Square. Field availability varies by system. For a direct integration or custom workflow, describe your specific system and desired outcome.",
+      "links": [
+        {
+          "label": "Explore CRM Intelligence",
+          "url": "https://g-k-3.com/intelligence-agent-v5.html"
+        },
+        {
+          "label": "Request an integration",
+          "url": "https://g-k-3.com/bounties/"
+        }
+      ]
+    },
+    {
+      "id": "permission",
+      "category": "Intelligence",
+      "title": "Campaign permissions and outreach",
+      "keywords": [
+        "email opt in",
+        "sms opt in",
+        "consent",
+        "marketing permission",
+        "send email",
+        "send text",
+        "automatically email",
+        "automatically send",
+        "outreach",
+        "marketing consent"
+      ],
+      "answer": "CRM analysis and permission-aware candidate lists can support planning, but recorded permissions need review before campaigns. Engage Agent and the current Labs tools do not send outreach automatically. Use authorized contacts, approved messaging and an appropriate communications system.",
+      "links": [
+        {
+          "label": "Intelligence Agent tutorial",
+          "url": "https://g-k-3.com/labs/intelligence-agent-overview.html"
+        },
+        {
+          "label": "Discuss approved campaigns",
+          "url": "https://g-k-3.com/local/"
+        }
+      ]
+    },
+    {
+      "id": "repeatace",
+      "category": "Technology",
+      "title": "RepeatAce questions",
+      "keywords": [
+        "repeatace",
+        "repeat ace",
+        "acevetted",
+        "ace vetted"
+      ],
+      "answer": "RepeatAce is a separate business and product focused on growth and reputation tools. This GK3 assistant does not have access to RepeatAce accounts, pricing or onboarding documentation. For verified product information, visit RepeatAce directly; for a GK3 partnership, use the GK3 inquiry form.",
+      "links": [
+        {
+          "label": "Visit RepeatAce",
+          "url": "https://repeatace.com/"
+        },
+        {
+          "label": "Ask GK3 about partnerships",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "category": "Partners",
+      "title": "Partner workspace and commercial terms",
+      "keywords": [
+        "partner portal",
+        "partner login",
+        "sign in",
+        "payout",
+        "earnings",
+        "revenue share",
+        "rule of thirds",
+        "commission",
+        "one third",
+        "partner workspace"
+      ],
+      "answer": "The GK3 partner workspace is a preview, not an active sign-in or payment system. Commercial terms, eligible revenue, costs, attribution and responsibilities are agreed separately. No fixed revenue share, assignment or earnings is guaranteed.",
+      "links": [
+        {
+          "label": "GK3 Partners",
+          "url": "https://g-k-3.com/partners/"
+        },
+        {
+          "label": "Discuss partnership terms",
+          "url": "https://tally.so/r/m6glkk"
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+'use strict';
+(() => {
+const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x));
+const markup='<!doctype html>\n'+document.documentElement.outerHTML;
+const packaged=JSON.parse($('embedded-config').textContent);
+const params=new URLSearchParams(location.search), widget=params.get('widget')==='1';
+const key='gk3-engage-v1-config:'+location.pathname;
+const MAX_RECORDS=150, MAX_KEYWORDS=50;
+const validUrl=v=>{try{let u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password&&v.length<=1500}catch{return false}};
+const required=(v,n)=>typeof v==='string'&&v.trim().length>0&&v.length<=n;
+function validate(c){
+ if(!c||c.schema!=='gk3-engage-config-v1'||!required(c.business,80)||!required(c.assistant,80)||!required(c.greeting,700)||!validUrl(c.website)||!validUrl(c.contact)||!Array.isArray(c.records)||c.records.length<1||c.records.length>MAX_RECORDS)throw Error('Invalid profile, URL, schema or record count.');
+ const seen=new Set();
+ for(const r of c.records){
+  if(!r||!required(r.id,100)||!/^[-a-zA-Z0-9_]+$/.test(r.id)||seen.has(r.id)||!required(r.category,70)||!required(r.title,100)||!required(r.answer,3500)||!Array.isArray(r.keywords)||r.keywords.length<1||r.keywords.length>MAX_KEYWORDS||r.keywords.some(k=>!required(k,180))||!Array.isArray(r.links)||r.links.length>8||r.links.some(l=>!l||!required(l.label,100)||!validUrl(l.url)))throw Error('Invalid knowledge entry: '+String(r?.title||'unknown'));
+  seen.add(r.id);
+ }
+ // Only keep documented fields; no arbitrary imported properties.
+ return {schema:c.schema,business:c.business.trim(),assistant:c.assistant.trim(),greeting:c.greeting.trim(),website:c.website,contact:c.contact,records:c.records.map(r=>({id:r.id,category:r.category.trim(),title:r.title.trim(),answer:r.answer.trim(),keywords:r.keywords.map(k=>k.trim()),links:r.links.map(l=>({label:l.label.trim(),url:l.url}))}))};
+}
+let config=validate(packaged), localWarning='';
+if(!widget){try{let raw=localStorage.getItem(key);if(raw)config=validate(JSON.parse(raw));}catch{localWarning='Saved edits could not be loaded; using the packaged knowledge.'}}
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+const stop=new Set('i me my we our us the a an to at on and or of for in with how what when where can could would do does did is are be it this that have has want need please tell about more'.split(' '));
+const words=s=>norm(s).split(' ').filter(w=>w&&!stop.has(w));
+const phrase=(s,p)=>(' '+s+' ').includes(' '+p+' ');
+const byId=id=>config.records.find(r=>r.id===id);
+const built=id=>byId(id);
+const isGK=()=>config.business.toLowerCase()==='gk3';
+const recordLinks=r=>r?.links||[];
+function rank(text){
+ const q=norm(text), qw=new Set(words(q));
+ let ranked=config.records.map(r=>{
+   let best=0, hits=0;
+   for(const raw of r.keywords){
+    const k=norm(raw);if(!k)continue;
+    const tokens=words(k), count=k.split(' ').length;
+    if(q===k){best=Math.max(best,22+Math.min(count,6));hits++;continue}
+    if(phrase(q,k)){
+      const s=count>1?8+Math.min(count,7)*2:5;
+      best=Math.max(best,s);hits++;continue;
+    }
+    if(tokens.length>=2&&tokens.every(w=>qw.has(w)))best=Math.max(best,6+Math.min(tokens.length,5));
+   }
+   // Titles provide a weak match, only when at least two significant words agree.
+   const tw=words(r.title), shared=tw.filter(w=>qw.has(w)).length;
+   if(shared>=2)best=Math.max(best,5+shared);
+   return {r,score:best+Math.min(hits,3)*.45};
+ }).filter(x=>x.score>=5).sort((a,b)=>b.score-a.score||a.r.id.localeCompare(b.r.id));
+ return ranked;
+}
+const genericPrice=/\b(price|prices|pricing|cost|costs|free|fee|charge|subscription|payment|paid|how much)\b/;
+const availability=/\b(available|availability|live|guarantee|guaranteed|how many|reach|results)\b/;
+const privacy=/\b(privacy|confidential|passwords?|data security|data retention|stored|personal information)\b/;
+const greeting=/^(hi|hello|hey|good morning|good afternoon|good evening|howdy)( there)?$/;
+const thanks=/^(thanks|thank you|thankyou|great|awesome|okay|ok|cool|perfect|nice)( so much)?$/;
+const quick=[
+ ['Grow my business','local'],['Submit a free coupon','spotlight'],['Explore AI tools','labs'],['Analyze my CRM','crm'],['Find a specialist','vetted'],['Become a partner','partners']
+];
+const examples=[
+ ['Where should I market my HVAC business?','growiq'],['Can I advertise for free?','spotlight'],['How can I clean my CRM?','dataready'],['I want to sponsor a neighborhood.','sponsor'],['Can I distribute my AI product?','developer']
+];
+const fallbackText=()=> 'I don’t have a confirmed answer to that in the '+config.business+' knowledge base. You can try rephrasing, choose a topic below, or contact '+config.business+' directly. I won’t guess.';
+function defaultChips(){
+ return isGK()?quick.filter(x=>built(x[1])).map(([label,id])=>({label,id})).concat([{label:'Find my next step',id:'@guide'}]):config.records.slice(0,5).map(r=>({label:r.title,id:r.id})).concat([{label:'Contact '+config.business,id:'@contact'}]);
+}
+function contextualChips(id){
+ if(!isGK())return [{label:'Contact '+config.business,id:'@contact'},{label:'Explore other topics',id:'@menu'}];
+ const related={local:['host','spotlight','sponsor','reach','counter','engage-campaign'],host:['reach','counter','engage-campaign','sponsor'],spotlight:['local','rewards'],sponsor:['reach','counter','engage-campaign','bundle'],reach:['counter','bundle'],counter:['reach','bundle'],'engage-campaign':['crm','dataready'],labs:['crm','growiq','dataready','propertyiq','engage-agent'],intelligence:['crm','growiq','dataready'],crm:['dataready','growiq','permission','integration'],growiq:['crm','local'],dataready:['crm','permission'],propertyiq:['labs','intelligence'],partners:['developer','growth-partner','host','sponsor','vet-apply'],developer:['partners','credentials'],vetted:['bounty','vet-apply'],bounty:['vetted','custom'],custom:['labs','bounty'],'engage-agent':['labs','custom']};
+ return (related[id]||[]).map(x=>byId(x)).filter(Boolean).slice(0,4).map(r=>({label:r.title,id:r.id})).concat([{label:'Find my next step',id:'@guide'},{label:'Contact '+config.business,id:'@contact'}]);
+}
+function replyFor(r){return {kind:'matched',record:r.id,body:r.answer,links:recordLinks(r),chips:contextualChips(r.id),source:r.title}}
+function contactReply(){const r=built('contact');return isGK()&&r?replyFor(r):{kind:'matched',record:'@contact',body:'You can contact '+config.business+' using the inquiry link. I cannot submit forms or guarantee a response.',links:[{label:'Open inquiry form',url:config.contact}],chips:[]}}
+function priceReply(r){
+ if(!r||!isGK())return null;
+ let body;
+ if(['labs','crm','growiq','dataready','propertyiq','engage-agent'].includes(r.id))body=r.title+' is currently a prototype that is free to test. Future subscriptions and availability are not confirmed.';
+ else if(r.id==='spotlight')body='Charleston Spotlight has no standard listing fee for coupon submissions. Approval, distribution and reach depend on campaign availability.';
+ else if(['local','sponsor','host','reach','counter','engage-campaign','bundle','bounty','vetted','partners','custom','intelligence','developer','growth-partner','credentials'].includes(r.id))body='There is no confirmed universal price for '+r.title+'. Costs, scope and availability depend on the specific opportunity and agreed terms. Contact GK3 for the actual details.';
+ else return null;
+ return {kind:'matched',record:r.id,body,links:[...recordLinks(r).slice(0,1),{label:'Ask about pricing',url:config.contact}],chips:contextualChips(r.id),source:r.title+' · pricing guidance'};
+}
+function analyze(text,previous=null){
+ const q=norm(text);
+ if(!q)return {kind:'fallback',record:null,body:fallbackText(),chips:defaultChips(),links:[]};
+ if(greeting.test(q))return {kind:'greeting',body:config.greeting,chips:defaultChips(),links:[]};
+ if(thanks.test(q))return {kind:'greeting',body:'You’re welcome! Is there anything else I can help you explore?',chips:defaultChips(),links:[]};
+ if(/^(human|contact|contact us|talk to a human|talk to someone|speak to a person|book a call|schedule a meeting)$/.test(q))return contactReply();
+ const list=rank(q);let top=list[0]?.r, runner=list[1]?.r, prior=byId(previous);
+ if(isGK()){
+  // Explicit unknown claims and sensitive inputs must not be treated as implied facts.
+  if(privacy.test(q)&&built('privacy'))return replyFor(built('privacy'));
+  if(/\b(guarantee|guaranteed)\b/.test(q)&&prior&&!top) return {kind:'fallback',record:null,body:'I can’t guarantee results, placements, availability or earnings. Please confirm details with '+config.business+' before making commitments.',links:[{label:'Contact '+config.business,url:config.contact}],chips:contextualChips(prior.id)};
+  // Distinguish generic cost questions from topical questions and direct price modifiers.
+  if(genericPrice.test(q)){
+   let specific=list.find(x=>x.r.id!=='price'&&x.r.id!=='credentials'&&(x.score>=8||phrase(q,norm(x.r.title))))?.r;
+   const p=priceReply(specific||((!top||top.id==='price')?prior:null));
+   if(p)return p;
+  }
+  if(/\b(jobber|hubspot|square|toast|api|integration|connect crm)\b/.test(q)&&/\b(connect|integrat\w*|import|export|jobber|hubspot|square|toast|api)\b/.test(q)&&built('integration')&&!/\b(growiq|grow iq|propertyiq|dataready)\b/.test(q))return replyFor(built('integration'));
+  // Prefer specific named products and task verbs over generic company or CRM terms.
+  for(const [pattern,id] of [[/\bgk3 reach\b/,'reach'],[/\bgk3 counter\b/,'counter'],[/\bgk3 engage(?! agent)\b/,'engage-campaign'],[/\b(?:dataready|data ready|dupes?|duplicates?|dedupe|duplicate records|clean (?:up )?(?:my |our |the )?(?:crm|data|customer list))\b/,'dataready'],[/\b(?:growiq|grow iq|growth iq|where should (?:i|we) (?:market|advertise)|best (?:zip codes|neighborhoods))\b/,'growiq'],[/\b(?:propertyiq|property iq)\b/,'propertyiq']]){
+   if(pattern.test(q)&&built(id)){const r=built(id);return genericPrice.test(q)?(priceReply(r)||replyFor(r)):replyFor(r)}
+  }
+  if(/\b(spotlight|coupon)\b/.test(q)&&/\b(submit|advertis\w*|free|promote|list)\b/.test(q)&&built('spotlight'))return replyFor(built('spotlight'));
+  if(/\b(engage agent|engage005|agent 005)\b/.test(q)&&built('engage-agent'))return replyFor(built('engage-agent'));
+  if(/\b(how much|what price|is it free|does it cost|what does it cost)\b/.test(q)&&!top&&built('price'))return replyFor(built('price'));
+ }
+ if(!top){
+  if(prior&&/^(how does (it|that) work|tell me more|more details|how (do|can) i (start|get started)|what next|how do i use it|what is next)$/.test(q))return {kind:'matched',record:prior.id,body:'For '+prior.title+', start here: '+prior.answer,links:recordLinks(prior),chips:contextualChips(prior.id),source:prior.title};
+  return {kind:'fallback',record:null,body:fallbackText(),links:[{label:'Contact '+config.business,url:config.contact}],chips:defaultChips()};
+ }
+ // When equally specific results span unrelated categories, let the user select rather than guess.
+ if(runner&&top.category!==runner.category&&Math.abs(list[0].score-list[1].score)<1.25&&list[0].score<15&&top.id!=='contact'&&top.id!=='price'){
+   return {kind:'clarify',record:null,body:'I can help with a few possibilities. Which one best matches what you’re trying to do?',chips:[top,runner].map(r=>({label:r.title,id:r.id})).concat([{label:'Something else',id:'@guide'}]),links:[]};
+ }
+ return replyFor(top);
+}
+// Only predefined non-identifying option labels enter the structured inquiry.
+const guideSteps=[
+ {key:'role',question:'What best describes you?',options:[['Local business','local'],['Sponsor or advertiser','sponsor'],['Independent developer','developer'],['Independent specialist','vet-apply'],['Other business / visitor','about']]},
+ {key:'goal',question:'What would you like to accomplish?',options:[['Acquire customers','local'],['Submit a free coupon','spotlight'],['Analyze customer data','crm'],['Clean a customer list','dataready'],['Find growth territories','growiq'],['Research property','propertyiq'],['Find or build technology','custom'],['Become a partner','partners'],['Talk to a person','contact']]},
+ {key:'timing',question:'When are you hoping to get started? (Optional)',options:[['As soon as possible','soon'],['In the next few weeks','weeks'],['Just exploring','exploring'],['Skip','skip']]}
+];
+let state={topic:null,step:null,brief:{},count:0,matched:0,gaps:0,clarifications:0,clicks:0,contactClicks:0,guideStarts:0,guideCompletes:0,topics:Object.create(null),routes:Object.create(null),started:new Date().toISOString()};
+function el(tag,cls,text){let n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
+function countRoute(r){
+ if(r.kind==='matched'){state.matched++;if(r.record){state.topic=r.record;const cat=byId(r.record)?.category||'General';state.topics[cat]=(state.topics[cat]||0)+1;state.routes[r.record]=(state.routes[r.record]||0)+1}}
+ else if(r.kind==='fallback')state.gaps++;
+ else if(r.kind==='clarify')state.clarifications++;
+}
+const log=$('messages');
+function addTurn(role,text,res={}){
+ const turn=el('div','turn '+role);
+ turn.append(el('div','sender',role==='user'?'You':config.assistant),el('div','bubble',text));
+ if(role==='agent'){
+  if(res.links?.length){
+   const links=el('div','actionrow');
+   for(const {label,url} of res.links.filter(l=>validUrl(l.url))){
+    let a=el('a','',label+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.addEventListener('click',()=>{state.clicks++;if(url===config.contact)state.contactClicks++;refreshMetrics()});links.append(a);
+   }turn.append(links);
+  }
+  if(res.source)turn.append(el('div','source','Knowledge: '+res.source));
+  if(res.chips?.length){
+   const chips=el('div','chips');
+   for(const c of res.chips){const b=el('button','',c.label);b.type='button';b.addEventListener('click',()=>onChip(c));chips.append(b)}turn.append(chips);
+  }
+ }
+ log.append(turn); log.scrollTop=log.scrollHeight;
+}
+function disablePreviousChips(){for(const n of log.querySelectorAll('.chips button'))n.disabled=true}
+function respond(r,track=true){if(track)countRoute(r);addTurn('agent',r.body,r);refreshMetrics()}
+function startGuide(){
+ state.step=0;state.brief={};state.guideStarts++;
+ nextGuide();
+}
+function nextGuide(){
+ if(state.step===null)return;
+ if(state.step>=guideSteps.length){
+  state.step=null;state.guideCompletes++;let r=byId(state.brief.route);
+  const contact={label:'Open inquiry form',url:config.contact};
+  const body='Here’s a suggested next step based on what you selected.\n\n'+(r?r.answer:'Contact '+config.business+' to discuss your objective.')+'\n\nYou can review your brief and share it manually if you wish. No inquiry has been sent.';
+  respond({kind:'matched',record:r?.id||'@contact',body,links:[...(r?.links||[]).filter(l=>l.url!==config.contact).slice(0,2),contact],chips:[{label:'Copy my inquiry brief',id:'@copy'},{label:'Ask another question',id:'@menu'}],source:r?.title});
+  return;
+ }
+ const s=guideSteps[state.step],opts=s.options.filter(x=>s.key==='timing'||built(x[1])||x[1]==='about'||x[1]==='contact');
+ respond({kind:'guide',body:s.question,chips:opts.map(([label,v])=>({label,id:'@choice',value:v,step:state.step})).concat([{label:'Exit guide',id:'@exit'}]),links:[]},false);
+}
+function guideChoice(c){
+ if(state.step!==c.step){respond({kind:'guide',body:'That choice is from an earlier step.',links:[],chips:[]},false);nextGuide();return;}
+ const s=guideSteps[state.step]; const opt=s.options.find(o=>o[1]===c.value&&o[0]===c.label);
+ if(!opt){nextGuide();return}
+ if(opt[1]!=='skip')state.brief[s.key]=opt[0];if(s.key==='goal')state.brief.route=opt[1];
+ state.step++;nextGuide();
+}
+function onChip(c){
+ disablePreviousChips();addTurn('user',c.label);state.count++;
+ if(c.id==='@choice'){guideChoice(c);return}
+ if(c.id==='@guide'){startGuide();return}
+ if(c.id==='@exit'){state.step=null;respond({kind:'greeting',body:'No problem. What else can I help you with?',chips:defaultChips()},false);return}
+ if(c.id==='@menu'){respond({kind:'greeting',body:'What would you like to explore?',chips:defaultChips()},false);return}
+ if(c.id==='@copy'){copy(briefText()).then(ok=>respond({kind:'greeting',body:ok?'Inquiry brief copied. You can paste it into the inquiry form.':'Copy is unavailable here. Select and copy this brief manually:\n\n'+briefText(),links:[{label:'Open inquiry form',url:config.contact}],chips:defaultChips()},false));return}
+ if(c.id==='@contact'){state.step=null;respond(contactReply());return}
+ state.step=null;const r=byId(c.id);respond(r?replyFor(r):analyze(c.label,state.topic));
+}
+function submit(text){
+ if(!text.trim())return;
+ disablePreviousChips();addTurn('user',text);state.count++;
+ if(state.step!==null){
+  // Free text can be a guided selection or a separate question. No free-text lead data is stored.
+  const q=norm(text);
+  const s=guideSteps[state.step];const opt=s.options.find(o=>norm(o[0])===q||norm(o[1])===q);
+  if(opt){guideChoice({label:opt[0],value:opt[1],step:state.step});return}
+  state.step=null; // Answer a new question rather than forcing the visitor through a funnel.
+ }
+ if(/^(find my next step|guide me|help me get started|help me choose|not sure|i dont know|start onboarding)$/.test(norm(text))&&isGK()){startGuide();return}
+ respond(analyze(text,state.topic));
+}
+function resetSession(){
+ state={topic:null,step:null,brief:{},count:0,matched:0,gaps:0,clarifications:0,clicks:0,contactClicks:0,guideStarts:0,guideCompletes:0,topics:Object.create(null),routes:Object.create(null),started:new Date().toISOString()};
+ log.replaceChildren();respond({kind:'greeting',body:config.greeting,chips:defaultChips(),links:[]},false);
+}
+function briefText(){
+ if(!Object.keys(state.brief).length)return 'No guided inquiry choices yet.';
+ return [config.business+' inquiry brief','Role: '+(state.brief.role||'Not supplied'),'Goal: '+(state.brief.goal||'Not supplied'),'Timing: '+(state.brief.timing||'Not supplied'),'This brief reflects selected options; no inquiry has been submitted.'].join('\n')
+}
+function metric(label,value){const d=el('div','metric');d.append(el('b','',String(value)),el('span','',label));return d}
+function refreshMetrics(){
+ $('metric-questions').textContent=state.count;$('metric-matches').textContent=state.matched;$('metric-clicks').textContent=state.clicks;$('metric-gaps').textContent=state.gaps;
+ $('insight-metrics').replaceChildren(metric('Visitor turns',state.count),metric('Matched answers',state.matched),metric('Unresolved questions',state.gaps),metric('Clarifications',state.clarifications),metric('Resource clicks',state.clicks),metric('Inquiry link clicks',state.contactClicks),metric('Guides started',state.guideStarts),metric('Guides completed',state.guideCompletes));
+ const chart=$('topic-chart');chart.replaceChildren();
+ let pairs=Object.entries(state.topics).sort((a,b)=>b[1]-a[1]);let max=Math.max(1,...pairs.map(p=>p[1]));
+ if(!pairs.length)chart.append(el('p','muted','No matched topics yet.'));
+ for(const [name,n] of pairs){let row=el('div','barrow'),bar=el('div','bar'),i=el('i');i.style.width=(100*n/max)+'%';bar.append(i);row.append(el('span','',name),bar,el('strong','',String(n)));chart.append(row)}
+ $('gap-info').replaceChildren(el('p','',state.gaps?state.gaps+' question(s) lacked a confirmed match. Review representative questions manually and add approved answers.':'No unresolved questions in this session yet.'),el('p','tiny muted',state.contactClicks+' inquiry-form link click(s). Submissions are not measured.'));
+ $('brief').textContent=briefText();
+}
+const escJSON=o=>JSON.stringify(o,null,2).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
+function download(filename,content,type='application/json'){const u=URL.createObjectURL(new Blob([content],{type}));const a=el('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+async function copy(s){try{await navigator.clipboard.writeText(s);return true}catch{const t=el('textarea');t.value=s;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}t.remove();return ok}}
+function status(msg,bad=false,id='training-status'){const n=$(id);n.textContent=msg;n.classList.toggle('error',bad)}
+function persist(newConfig,msg){
+ config=validate(newConfig);
+ try{localStorage.setItem(key,JSON.stringify(config));status(msg+' Saved locally; export HTML to publish.')}
+ catch{status(msg+' Active in memory only (browser storage unavailable). Export HTML before closing.',true)}
+ renderTraining();renderProfile();
+}
+function renderProfile(){
+ $('agent-name').textContent=config.assistant;$('agent-subtitle').textContent=config.business+' concierge · automated prototype';$('footer-contact').href=config.contact;
+ $('footer-contact').textContent='Contact '+config.business;$('chat-input').placeholder='Ask about '+config.business+' or tell me what you need…';
+ const route=$('examples');route.replaceChildren();
+ const list=isGK()?examples.filter(x=>byId(x[1])).map(x=>x[0]):config.records.slice(0,5).map(r=>r.title);
+ for(const str of list){let b=el('button','',str);b.append(el('span','','→'));b.addEventListener('click',()=>{showTab('chat');submit(str)});route.append(b)}
+}
+let selected=config.records[0]?.id;
+function renderTraining(){
+ for(const f of ['business','assistant','greeting','website','contact'])$(f).value=config[f];
+ $('kb-count').textContent=config.records.length;$('category-count').textContent=new Set(config.records.map(r=>r.category)).size;
+ if(!config.records.some(r=>r.id===selected))selected=config.records[0]?.id;
+ renderRecords();loadRecord(selected);
+}
+function renderRecords(){
+ const root=$('record-list'), q=norm($('record-filter').value);root.replaceChildren();
+ for(const r of config.records.filter(r=>!q||norm(r.title+' '+r.category+' '+r.keywords.join(' ')).includes(q))){
+  const b=el('button','',r.title);b.type='button';b.append(el('small','',r.category));b.setAttribute('aria-current',String(selected===r.id));b.addEventListener('click',()=>{selected=r.id;renderRecords();loadRecord(selected)});root.append(b)
+ }
+ if(!root.children.length)root.append(el('p','tiny muted','No matching entries.'));
+}
+function loadRecord(id){
+ const r=byId(id);$('record-heading').textContent=r?'Edit knowledge entry':'Add knowledge entry';$('delete-record').disabled=!r;
+ $('record-title').value=r?.title||'';$('record-category').value=r?.category||'';$('record-keywords').value=r?.keywords.join('\n')||'';$('record-answer').value=r?.answer||'';$('record-links').value=r?.links.map(l=>l.label+' | '+l.url).join('\n')||'';
+}
+function showTab(id){
+ if(widget)return;
+ for(const n of document.querySelectorAll('.panel'))n.hidden=n.id!==id;
+ for(const n of document.querySelectorAll('[role=tab]')){n.setAttribute('aria-selected',String(n.dataset.tab===id));n.tabIndex=n.dataset.tab===id?0:-1;}
+ if(id==='insights')refreshMetrics();
+ if(id==='chat')log.scrollTop=log.scrollHeight;
+}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+ const tabs=[...document.querySelectorAll('[role=tab]')];let i=tabs.indexOf(document.activeElement);if(i<0)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'||e.key==='Home'||e.key==='End'){e.preventDefault();i=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showTab(tabs[i].dataset.tab);tabs[i].focus()}
+});
+$('chat-form').addEventListener('submit',e=>{e.preventDefault();let t=$('chat-input').value.trim();if(t){$('chat-input').value='';submit(t)}$('chat-input').focus()});
+$('reset-chat').addEventListener('click',()=>{resetSession();$('chat-input').focus()});
+$('record-filter').addEventListener('input',renderRecords);
+$('new-record').addEventListener('click',()=>{selected=null;renderRecords();loadRecord(null);$('record-title').focus()});
+$('profile-form').addEventListener('submit',e=>{e.preventDefault();try{let c=clone(config);for(const f of ['business','assistant','greeting','website','contact'])c[f]=$(f).value.trim();persist(c,'Profile updated.');resetSession()}catch(e){status(e.message,true)}});
+$('record-form').addEventListener('submit',e=>{
+ e.preventDefault();try{
+ const links=$('record-links').value.split('\n').map(x=>x.trim()).filter(Boolean).map(s=>{let i=s.indexOf('|');if(i<1)throw Error('Use label | HTTPS URL on each link line.');return {label:s.slice(0,i).trim(),url:s.slice(i+1).trim()}});
+ let c=clone(config);const rec={id:selected||'entry-'+Date.now().toString(36),title:$('record-title').value.trim(),category:$('record-category').value.trim(),keywords:$('record-keywords').value.split('\n').map(x=>x.trim()).filter(Boolean),answer:$('record-answer').value.trim(),links};
+ const i=c.records.findIndex(r=>r.id===rec.id);if(i<0)c.records.push(rec);else c.records[i]=rec;validate(c);selected=rec.id;persist(c,'Knowledge entry saved.');resetSession();
+ }catch(e){status(e.message,true)}
+});
+$('delete-record').addEventListener('click',()=>{if(!selected||!confirm('Delete this local knowledge entry?'))return;try{let c=clone(config);c.records=c.records.filter(r=>r.id!==selected);persist(c,'Knowledge entry removed.');resetSession()}catch(e){status(e.message,true)}});
+$('reset-config').addEventListener('click',()=>{if(!confirm('Restore the knowledge embedded in this HTML? Local edits will be replaced.'))return;persist(packaged,'Packaged defaults restored.');resetSession()});
+$('export-config').addEventListener('click',()=>{download('engage-agent-public-config.json',JSON.stringify(config,null,2));status('Public configuration exported.')});
+$('import-config').addEventListener('click',()=>$('config-file').click());
+$('config-file').addEventListener('change',async()=>{let f=$('config-file').files[0];if(!f)return;try{if(f.size>2_000_000)throw Error('Configuration exceeds the 2 MB limit.');let c=validate(JSON.parse(await f.text()));if(confirm('Replace the local configuration with this imported public profile?')){persist(c,'Configuration imported.');resetSession()}}catch(e){status('Import failed: '+e.message,true)}$('config-file').value=''});
+$('export-html').addEventListener('click',()=>{try{const start=markup.indexOf('<script id="embedded-config" type="application/json">');if(start<0)throw Error('Packaged configuration marker missing.');const offset=markup.indexOf('>',start)+1,end=markup.indexOf('</scr'+'ipt>',offset);if(end<0)throw Error('Packaged configuration end not found.');let html=markup.slice(0,offset)+escJSON(config)+markup.slice(end);download('engage-agent.html',html,'text/html;charset=utf-8');status('Configured HTML exported. Review the public content before publishing.')}catch(e){status(e.message,true)}});
+$('preview-form').addEventListener('submit',e=>{e.preventDefault();let q=$('preview-question').value.trim();if(!q)return;let r=analyze(q);let n=$('preview-result');n.hidden=false;n.textContent=(r.record?('Matched: '+(byId(r.record)?.title||r.record)):'Result: '+r.kind)+'\n\n'+r.body;n.style.whiteSpace='pre-wrap'});
+$('export-insights').addEventListener('click',()=>download('engage-session-aggregate.json',JSON.stringify({schema:'gk3-engage-session-v1',scope:'current local session, not sitewide',visitor_turns:state.count,matched_answers:state.matched,unresolved:state.gaps,clarifications:state.clarifications,resource_clicks:state.clicks,inquiry_link_clicks:state.contactClicks,guides_started:state.guideStarts,guides_completed:state.guideCompletes,topic_counts:state.topics,route_counts:state.routes},null,2)));
+$('copy-brief').addEventListener('click',async()=>{let b=$('copy-brief');let ok=await copy(briefText());b.textContent=ok?'Copied':'Copy not available';setTimeout(()=>b.textContent='Copy brief',2000)});
+const tests=[
+ ['What is GK3?','about'],['How can I get more customers?','local'],['I want to submit a free coupon','spotlight'],['Can I sponsor a neighborhood?','sponsor'],['Tell me about GK3 Reach','reach'],['What is GK3 Counter?','counter'],['What is GK3 Engage?','engage-campaign'],['How can I analyze my CRM?','crm'],['Where should I spend my marketing dollars?','growiq'],['Where should I market my HVAC business?','growiq'],['How can I clean my CRM?','dataready'],['I have duplicates in my customer list','dataready'],['I need a property report','propertyiq'],['What AI tools can I try?','labs'],['What is Engage Agent 005?','engage-agent'],['I want to distribute my product','developer'],['How can I become a growth partner?','growth-partner'],['How can I become a partner?','partners'],['How do I get vetted?','vet-apply'],['I want to hire a specialist','vetted'],['I want to post a bounty','bounty'],['What are the prices?','price'],['Is Spotlight free?','spotlight'],['Does this connect to Jobber?','integration'],['What about privacy?','privacy'],['Talk to a human','contact'],['Where are you located?','location'],['I need the exact number of penguins in Antarctica','fallback'],['Tell me the weather on Mars','fallback'],['What is RepeatAce?','repeatace']
+];
+function runTests(){
+ let rows=$('test-rows');rows.replaceChildren();let passed=0;
+ for(const [q,exp] of tests){let r=analyze(q),actual=r.record||r.kind,ok=actual===exp;passed+=+ok;let tr=el('tr');tr.append(el('td','',q),el('td','',exp),el('td','',actual),el('td',ok?'pass':'fail',ok?'PASS':'CHECK'));rows.append(tr)}
+ $('test-summary').textContent=passed+' / '+tests.length+' default GK3 routing cases matched. '+(passed===tests.length?'All listed cases passed.':'Review any CHECK results; custom configurations may change expected routes.');
+ return {passed,total:tests.length};
+}
+$('run-tests').addEventListener('click',runTests);
+function embedCode(url){
+ if(!validUrl(url))throw Error('Enter a valid HTTPS URL.');
+ const u=new URL(url);u.search='';u.hash='';u.searchParams.set('widget','1');
+ // Serialize safely for HTML script context. No host page messages or visitor content sent.
+ let target=JSON.stringify(u.href).replace(/</g,'\\u003c');
+ return '<scr'+'ipt>\n'+
+ '(function(){\n'+
+ '  if (document.getElementById("gk3-engage-launcher")) return;\n'+
+ '  const url=new URL('+target+');\n'+
+ '  url.searchParams.set("parent",location.origin);\n'+
+ '  const b=document.createElement("button"); b.id="gk3-engage-launcher"; b.type="button";\n'+
+ '  b.textContent="Chat with us"; b.setAttribute("aria-expanded","false");\n'+
+ '  b.style.cssText="position:fixed;right:20px;bottom:20px;z-index:2147483000;background:#102a43;color:white;border:2px solid #d4a135;border-radius:999px;padding:13px 19px;font:600 14px system-ui;cursor:pointer;box-shadow:0 6px 25px #102a4330";\n'+
+ '  const f=document.createElement("iframe"); f.title="Engage Agent conversation"; f.id="gk3-engage-frame";\n'+
+ '  f.style.cssText="display:none;position:fixed;right:12px;bottom:76px;width:min(400px,calc(100vw - 24px));height:min(650px,calc(100dvh - 100px));border:0;border-radius:15px;background:white;z-index:2147483000;box-shadow:0 10px 45px #102a4340";\n'+
+ '  f.referrerPolicy="strict-origin"; f.setAttribute("sandbox","allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox");\n'+
+ '  function setOpen(open){if(open&&!f.getAttribute("src")) f.src=url.href; f.style.display=open?"block":"none";b.textContent=open?"Close chat":"Chat with us";b.setAttribute("aria-expanded",String(open));if(!open)b.focus();}\n'+
+ '  b.setAttribute("aria-controls",f.id); b.addEventListener("click",()=>setOpen(b.getAttribute("aria-expanded")!=="true"));\n'+
+ '  window.addEventListener("message",e=>{if(e.source===f.contentWindow&&e.origin===url.origin&&e.data&&e.data.type==="gk3-engage-close")setOpen(false);});\n'+
+ '  document.body.append(f,b);\n'+
+ '})();\n</scr'+'ipt>';
+}
+function updateEmbed(){try{$('embed-code').textContent=embedCode($('embed-url').value.trim());status('Embedding snippet ready.',false,'install-status')}catch(e){$('embed-code').textContent='';status(e.message,true,'install-status')}}
+$('generate-embed').addEventListener('click',updateEmbed);$('copy-embed').addEventListener('click',async()=>{updateEmbed();if($('embed-code').textContent)status((await copy($('embed-code').textContent))?'Embed code copied.':'Cannot copy in this browser; select the code manually.',false,'install-status')});
+$('preview-widget').addEventListener('click',()=>{let u=new URL(location.href);u.search='?widget=1';u.hash='';window.open(u.href,'_blank','noopener')});
+$('close-widget').addEventListener('click',()=>{
+ if(parent!==window){
+  try{let origin=new URL(params.get('parent')).origin;if(origin==='null')throw Error();parent.postMessage({type:'gk3-engage-close'},origin)}catch{}
+ }else {const u=new URL(location.href);u.search='';location.href=u.href}
+});
+if(widget){document.body.classList.add('widget-mode');document.title=config.assistant+' | '+config.business;}
+renderProfile();renderTraining();resetSession();if(!widget){showTab('chat');updateEmbed();if(localWarning)status(localWarning,true)}
+})();
+
+</script>
+</body></html>
