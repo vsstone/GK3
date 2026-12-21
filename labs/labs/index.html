@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102a43">
-<meta name="description" content="Explore Intelligence Agent, GrowIQ, DataReady and PropertyIQ — free experimental tools for customer intelligence, geographic growth, CRM preparation and property research from GK3 Labs.">
+<meta name="description" content="Explore Intelligence Agent, GrowIQ, DataReady, PropertyIQ, Engage Agent and ReputationIQ — six free experimental tools from GK3 Labs.">
 <meta property="og:title" content="GK3 Labs — AI Agent Marketplace">
-<meta property="og:description" content="Explore Intelligence Agent, GrowIQ, DataReady and PropertyIQ — free experimental tools for customer intelligence, geographic growth, CRM preparation and property research from GK3 Labs.">
+<meta property="og:description" content="Explore Intelligence Agent, GrowIQ, DataReady, PropertyIQ, Engage Agent and ReputationIQ — six free experimental tools from GK3 Labs.">
 <link rel="canonical" href="https://g-k-3.com/labs/">
 <title>GK3 Labs — AI Agent Marketplace</title>
 <link rel="stylesheet" href="../assets/style.css">
@@ -33,6 +33,11 @@
 .live-agent.grow-card{border-top-color:var(--gold)}
 .live-agent.dataready-card{border-top-color:#37765a}
 .live-agent.property-card{border-top-color:#536e94}
+.live-agent.engage-card{border-top-color:#a97b23}
+.live-agent.engage-card .engage-copy{min-width:0;width:100%}
+.live-agent.reputation-card{border-top-color:#3b7777}
+.live-agent.reputation-card .agent-category{color:#31696b}
+.live-agent .agent-actions{margin-top:auto}
 .live-agent .agent-category{min-height:0}
 .live-agent.property-card .agent-category{color:#4d6483}
 .agent-head{display:flex;justify-content:space-between;align-items:flex-start;width:100%;gap:10px}
@@ -88,7 +93,7 @@
       <h1>Practical AI.<br>
 <em>Real business value.</em>
 </h1>
-      <p>Discover intelligent tools that help businesses understand customers, identify growth opportunities, prepare data and research real estate.</p>
+      <p>Discover intelligent tools that help businesses understand customers, identify growth opportunities, prepare data, research properties, guide visitors and evaluate business reputation.</p>
       <div class="actions">
         <a class="btn gold" href="#available">Explore free tools →</a>
         <a class="btn outline" href="../bounties/">Request a solution</a>
@@ -127,6 +132,16 @@
         <div><small>AGENT 004</small><h3>PropertyIQ</h3><span>Know the property. Understand the opportunity.</span></div>
         <span class="preview-arrow" aria-hidden="true">→</span>
       </a>
+      <a class="preview-tool" href="../engage-agent.html">
+        <div class="symbol" aria-hidden="true">✦</div>
+        <div><small>AGENT 005 · V1</small><h3>Engage Agent</h3><span>Welcome, understand and guide.</span></div>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="preview-tool" href="../reputationiq.html">
+        <div class="symbol" aria-hidden="true">★</div>
+        <div><small>AGENT 006 · V1</small><h3>ReputationIQ</h3><span>Understand your reputation. Prioritize growth.</span></div>
+        <span class="preview-arrow" aria-hidden="true">→</span>
+      </a>
       <div class="preview-foot">Start with sample data or your own authorized inputs. No GK3 account required.</div>
     </div>
   </div>
@@ -135,7 +150,7 @@
   <div class="wrap">
     <div class="sectionhead">
       <h2>Available now.</h2>
-      <p class="lead">Explore four experimental growth and intelligence tools. Free to test, with product guides and tutorials. Intelligence Agent V5 and PropertyIQ offer optional manual research handoffs to your own AI provider.</p>
+      <p class="lead">Explore six experimental growth, intelligence and engagement tools. Free to test, with product guides and tutorials. Intelligence Agent V5, PropertyIQ and ReputationIQ support optional manual AI handoffs.</p>
     </div>
     <div class="available-grid">
       <article class="card live-agent" id="agent-001">
@@ -214,9 +229,50 @@
         </ul>
         <div class="agent-actions"><a class="btn gold launch" href="propertyiq.html">Launch PropertyIQ <span aria-hidden="true">→</span></a><a class="btn ghost details" href="propertyiq-overview.html">Learn more &amp; tutorial <span aria-hidden="true">→</span></a></div>
       </article>
+      <article class="card live-agent engage-card" id="agent-005">
+        <div class="agent-head">
+          <div><div class="agent-id">Agent 005 · Developed by GK3 Labs</div><div class="symbol" aria-hidden="true">✦</div></div>
+          <span class="agent-status">Free preview · V1</span>
+        </div>
+        <div class="engage-copy">
+          <h3>Engage <span class="iq">Agent</span></h3>
+          <p class="agent-category">Conversational business engagement</p>
+          <p><strong>Welcome, understand and guide.</strong> Test a configurable website concierge trained on public GK3 knowledge, capable of recommending relevant resources and guiding visitors to the right next step.</p>
+          <ul class="agent-features">
+            <li><span aria-hidden="true">✓</span> Contextual inquiry routing and guided conversations</li>
+            <li><span aria-hidden="true">✓</span> Editable public knowledge and local session insights</li>
+            <li><span aria-hidden="true">✓</span> Website widget installer and routing tests</li>
+          </ul>
+        </div>
+        <div class="agent-actions">
+          <a class="btn navy launch" href="../engage-agent.html">Launch Engage Agent V1 <span aria-hidden="true">→</span></a>
+          <a class="btn ghost details" href="engage-agent-overview.html">Learn more &amp; V1 tutorial <span aria-hidden="true">→</span></a>
+          <button class="btn ghost details" type="button" id="engage-open-from-card">Try the website chat <span aria-hidden="true">→</span></button>
+          <details class="agent-quickstart"><summary>What this prototype can do</summary><p>V1 uses local, rule-based knowledge matching, not a live large language model. It cannot submit inquiries, access customer accounts, or collect website-wide analytics. Visitors can open the inquiry form themselves.</p></details>
+        </div>
+      </article>
+      <article class="card live-agent reputation-card" id="agent-006">
+        <div class="agent-head">
+          <div><div class="agent-id">Agent 006 · Developed by GK3 Labs</div><div class="symbol" aria-hidden="true">★</div></div>
+          <span class="agent-status">Free preview · V1</span>
+        </div>
+        <h3>Reputation<span class="iq">IQ</span></h3>
+        <p class="agent-category">Business reputation intelligence</p>
+        <p><strong>Understand your reputation. Prioritize growth.</strong> Evaluate supplied review metrics, compare selected competitors, assess website findings and turn evidence into a 30/60/90-day improvement plan.</p>
+        <ul class="agent-features">
+          <li><span aria-hidden="true">✓</span> Review momentum, response coverage &amp; feedback themes</li>
+          <li><span aria-hidden="true">✓</span> Selected-peer benchmarks, website audit &amp; evidence scoring</li>
+          <li><span aria-hidden="true">✓</span> Prioritized growth plan, printable report &amp; master AI packet</li>
+        </ul>
+        <div class="agent-actions">
+          <a class="btn navy launch" href="../reputationiq.html">Launch ReputationIQ V1 <span aria-hidden="true">→</span></a>
+          <a class="btn ghost details" href="reputationiq-overview.html">Learn more &amp; V1 tutorial <span aria-hidden="true">→</span></a>
+          <details class="agent-quickstart"><summary>What data does it need?</summary><p>Enter a business profile and dated, authorized review or competitor metrics. Optional review CSVs and PageSpeed/Lighthouse audit results add detail. Start instantly with the fictional demo. No live review or backlink scraping, automated outreach or connected AI API in V1.</p></details>
+        </div>
+      </article>
     </div>
     <div class="privacy-note">
-<strong>Local processing and optional external research.</strong> Agents 001–003 process authorized CSVs locally and do not automatically connect to your CRM. Agent 001 V5 creates one master aggregate intelligence packet with an embedded prompt, optional aliased group breakdowns and comparable snapshot changes for manual sharing with an approved AI provider. Review it for confidentiality before sharing; no external AI service is connected. PropertyIQ calculations and project data remain in the browser unless you explicitly use an external lookup, open research sources, submit a research packet to your AI provider, or export/share a file. Use only authorized, nonconfidential data. All outputs support research and decisions; they are not guarantees, forecasts or appraisals.</div>
+<strong>Local processing and optional external research.</strong> Agents 001–003 process authorized CSVs locally and do not automatically connect to your CRM. Agent 001 V5 creates one master aggregate intelligence packet with an embedded prompt, optional aliased group breakdowns and comparable snapshot changes for manual sharing with an approved AI provider. Review it for confidentiality before sharing; no external AI service is connected. PropertyIQ calculations and project data remain in the browser unless you explicitly use an external lookup, open research sources, submit a research packet to your AI provider, or export/share a file. Engage Agent V1 processes chat locally and does not transmit chat to an LLM or save conversation transcripts. Its training edits affect only the current browser unless a configured copy is exported and published. External links and forms are separate actions. ReputationIQ processes supplied data in the browser session; optional PageSpeed requests send the public website URL. Its AI packets are manually shared and omit raw review text; review the export and source permissions before sharing. Use only authorized, nonconfidential data. All outputs support research and decisions; they are not guarantees, forecasts or appraisals.</div>
   </div>
 </section>
 <section class="section cream" id="catalog">
@@ -236,8 +292,8 @@
 <article class="card agent-card" data-category="growth">
 <span class="card-tag">Concept · early access</span>
 <span class="symbol" aria-hidden="true">↗</span>
-<h3>AI receptionist</h3>
-<p>Capture incoming inquiries, answer approved questions and route to a human when needed.</p>
+<h3>Advanced AI receptionist</h3>
+<p>Explore future live-LLM, connected support and qualified inquiry workflows beyond Engage Agent V1.</p>
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
 <article class="card agent-card" data-category="growth">
@@ -269,7 +325,7 @@
 <button class="btn ghost" data-agent type="button">View concept</button>
 </article>
 </div>
-<div class="notice">Agents 001–004 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
+<div class="notice">Agents 001–006 are available to test free. Future tools may offer defined trials and subscriptions once vetted. Availability, trial scope and terms depend on the developer and pilot.</div>
 </div>
 </section>
 <section class="section " >
@@ -325,7 +381,7 @@
 <a href="../labs/">GK3 Labs</a><a href="../vetted/">GK3 Vetted</a><a href="../bounties/">GK3 Bounties</a>
 <a href="../intelligence-agent-v5.html">Intelligence Agent V5</a>
 <a href="growiq.html">GrowIQ</a><a href="dataready.html">DataReady</a>
-<a href="propertyiq.html">PropertyIQ</a>
+<a href="propertyiq.html">PropertyIQ</a><a href="../engage-agent.html">Engage Agent</a><a href="../reputationiq.html">ReputationIQ</a>
 </div>
 <div>
 <h3>Connect</h3>
@@ -359,6 +415,32 @@
 <a class="btn navy" href="https://tally.so/r/m6glkk" target="_blank" rel="noopener noreferrer" >Request early access</a>
 </dialog>
 <script src="../assets/app.js" defer>
+</script>
+<script>
+/* GK3 Engage Agent V1, same-origin widget; no chat data leaves this iframe. */
+(function(){
+  if(document.getElementById("gk3-engage-launcher"))return;
+  if(!/^https?:$/.test(location.protocol))return;
+  const url=new URL("/engage-agent.html",location.origin);
+  url.searchParams.set("widget","1");
+  url.searchParams.set("parent",location.origin);
+  const b=document.createElement("button");b.id="gk3-engage-launcher";b.type="button";
+  b.textContent="Chat with GK3";b.setAttribute("aria-expanded","false");
+  b.setAttribute("aria-controls","gk3-engage-frame");
+  b.style.cssText="position:fixed;right:18px;bottom:18px;z-index:1000;background:#102a43;color:white;border:2px solid #d4a135;border-radius:999px;padding:12px 18px;font:650 14px system-ui;cursor:pointer;box-shadow:0 6px 25px #102a4335";
+  const f=document.createElement("iframe");f.id="gk3-engage-frame";f.title="Engage Agent — GK3 website concierge";
+  f.style.cssText="display:none;position:fixed;right:12px;bottom:76px;width:min(400px,calc(100vw - 24px));height:min(650px,calc(100dvh - 100px));border:0;border-radius:15px;background:white;z-index:1000;box-shadow:0 10px 45px #102a4340";
+  f.referrerPolicy="strict-origin";
+  function openWidget(open){
+    if(open&&!f.getAttribute("src"))f.src=url.href;
+    f.style.display=open?"block":"none";b.textContent=open?"Close chat":"Chat with GK3";
+    b.setAttribute("aria-expanded",String(open));if(!open)b.focus();
+  }
+  b.addEventListener("click",()=>openWidget(b.getAttribute("aria-expanded")!=="true"));
+  window.addEventListener("message",e=>{if(e.source===f.contentWindow&&e.origin===url.origin&&e.data&&e.data.type==="gk3-engage-close")openWidget(false)});
+  document.body.append(f,b);
+  const card=document.getElementById("engage-open-from-card");if(card)card.addEventListener("click",()=>openWidget(true));
+})();
 </script>
 </body>
 </html>
