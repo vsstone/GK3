@@ -3,3 +3,8 @@
 /* Readability refinements */
 .navlinks>a:not(.btn){font-size:14px}.btn{font-size:14px}.card p,.card li{font-size:16px}.photo-caption,.feature .photo-caption{font-size:12px}.flow h3{margin-top:0}.flow p{font-size:14px}.portal p{font-size:15px}.filter{font-size:14px}.question p{font-size:15px}.offer-example span{font-size:14px}.hero .brainlabel{font-size:11px}.agent-card .card-tag{font-size:11px}.footer a:not(.wordmark){font-size:14px}.footer p{font-size:14px}.sample .status{font-size:11px}.sample .recommend{font-size:13px}.notice{font-size:14px}
 @media(max-width:1020px){.navlinks>a:not(.btn){font-size:13px}}@media(max-width:520px){.brainlabel{font-size:10px!important}.photo-caption,.feature .photo-caption{font-size:11px}}
+
+/* Partner entry remains available in both desktop and mobile navigation. */
+.navlinks {gap:20px;}
+.navlinks>a.partner-login-link {color:var(--navy);font-weight:800;}
+@media(max-width:1050px){.navlinks{display:none}.menubtn{display:block}.mobilemenu.open{display:grid;}.navinner{min-height:72px}}
